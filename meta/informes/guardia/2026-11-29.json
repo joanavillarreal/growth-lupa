@@ -1,0 +1,88 @@
+{
+  "corrida": "2026-11-29",
+  "datos_hasta": "2026-11-28",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 643872.05,
+      "gasto_total": 643872.05,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 643872.05,
+      "gasto_total": 643872.05,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 52595.11,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-11-22": 9,
+      "2026-11-23": 12,
+      "2026-11-24": 7,
+      "2026-11-25": 12,
+      "2026-11-26": 13,
+      "2026-11-27": 6,
+      "2026-11-28": 15
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-11-22": 7,
+        "2026-11-23": 10,
+        "2026-11-24": 10,
+        "2026-11-25": 6,
+        "2026-11-26": 15,
+        "2026-11-27": 5,
+        "2026-11-28": 12
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-11-22": 2,
+      "2026-11-23": 2,
+      "2026-11-24": 1,
+      "2026-11-25": 4,
+      "2026-11-26": 1,
+      "2026-11-27": 0,
+      "2026-11-28": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120255552656560427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255552656560427",
+      "entidad": "DolorMostrador | Anim30 | EntreRios | v1 | 2026-11",
+      "titulo": "DolorMostrador | Anim30 | EntreRios | v1 | 2026-11: 5.253 ARS en 4 dias sin un solo resultado (4 dias seguidos)",
+      "detalle": "Campana JY | Conversiones Entre Rios (AGENTE META) · conjunto Entre Rios | Interaccion IG 120d | Provincias. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 4,
+      "primer_aviso": "2026-11-27",
+      "motivo_aviso": "ya avisada"
+    }
+  ],
+  "se_mandan": [],
+  "silenciadas": [
+    {
+      "clave": "G2:120255552656560427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G2:120252699641370427",
+    "G2:120254957569100427",
+    "G2:120254957836200427",
+    "G2:120255552787020427",
+    "G2:120255577283510427",
+    "G2:120255577759200427",
+    "G3:cpl:120252699641360427",
+    "G3:cpl:120254876324870427"
+  ]
+}
