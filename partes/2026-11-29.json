@@ -101,6 +101,46 @@
         "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12"
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:56",
+      "resumen": "Panel de redes republicado (cuentas al 28/11). Gestión 6.200 seguidores (+40 en 7 días), engagement orgánico 10,6%; Taller 151 (+3). Leads de redes Q4: 8 (5 derivados).",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "marcas": {
+          "boxer-gestion": {
+            "seguidores": 6200,
+            "seguidores_delta_7d": 40,
+            "alcance_7d": 35410,
+            "alcance_organico_7d": 686,
+            "engagement_organico_pct": 10.6,
+            "muestra_chica": false
+          },
+          "boxer-taller": {
+            "seguidores": 151,
+            "seguidores_delta_7d": 3,
+            "alcance_7d": 14200,
+            "alcance_organico_7d": 68,
+            "engagement_organico_pct": 1.5,
+            "muestra_chica": true
+          }
+        },
+        "datos_hasta": "2026-11-28",
+        "leads_q4": {
+          "total": 8,
+          "fuente": "snapshot del funnel 2026-11-29 (panel_redes.py)",
+          "derivados": 5
+        },
+        "nota_metricool": "LinkedIn de Gestión trajo el 28/11 con valores 0/null (día recién cerrado en Metricool); se guardó tal cual vino.",
+        "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9"
+      },
+      "para": []
     }
   },
   "preparacion": {
