@@ -76,11 +76,12 @@ eventos:
                                # En el panel: "suspendido" en su dashboard.json.
 
   # Alta del 24/11/2026 como «Webinar: contenido con IA»; el 30/11 Vent pasó el nombre aprobado
-  # y los expositores (Joana Villarreal y Yamil, juntos). La planilla, el origen en Bitrix y las
-  # campañas de Meta todavía no existen. Hasta que Vent los pase, no se mide (no hay de dónde)
+  # y los expositores (Joana Villarreal y Yamil, juntos); ese mismo día Joana cambió el nombre de
+  # «Contenidos con IA para vender» a «Marketing con IA para casas de repuestos». La planilla,
+  # el origen en Bitrix y las campañas de Meta todavía no existen. Hasta que Vent los pase, no se mide (no hay de dónde)
   # y en el resumen sale como "faltan datos de Vent". La apertura es la planificada.
   2026-12-webinar-contenido-ia:
-    nombre: "Webinar: Contenidos con IA para vender"   # aprobado el 30/11/2026
+    nombre: "Webinar: Marketing con IA para casas de repuestos"   # Joana, 30/11/2026
     tipo: webinar
     fechas: [2026-12-10]
     hora: "13:00"
