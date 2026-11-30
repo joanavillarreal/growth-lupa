@@ -194,7 +194,16 @@
       },
       "para": [
         "conti"
-      ]
+      ],
+      "disparos": {
+        "conti": {
+          "estado": "fallido",
+          "hora": "08:07",
+          "trigger_id": "trig_01WJUXuorZ5W7948yNGHU85c",
+          "sesion": null,
+          "error": "no apareció ninguna herramienta que termine en __fire_trigger después de 3 búsquedas (ToolSearch 'fire_trigger', '+trigger fire', 'fire trigger remote routine'); no se disparó la rutina de Conti"
+        }
+      }
     },
     "redes_general": {
       "estado": "ok",
