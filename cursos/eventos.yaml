@@ -93,22 +93,22 @@ eventos:
       cuenta: "725901852075382"
       campanas: []                         # PENDIENTE; solo las dedicadas, nunca «JY | Cursos y Webinars»
 
-  # Alta del 24/11/2026 con datos pendientes de Vent: slug y nombre provisorios (el tema se
-  # define la semana del 30/11; mientras tanto se muestra «Webinar del 28/12»); hora, orador,
-  # planilla, origen en Bitrix y campañas de Meta todavía no están. Hasta que Vent pase planilla
-  # y source_id, no se mide. La apertura es la planificada: cuando termina el webinar del 10/12,
-  # porque usan el mismo flujo de inscripción; Vent avisa cuando abra de verdad.
+  # Alta del 24/11/2026 como «Webinar del 28/12» (slug provisorio 2026-12-webinar-28-dic);
+  # el 30/11 Vent pasó slug, nombre, hora, oradoras y origen. Dura 1 hora, por Google Meet.
+  # Planilla y campañas de Meta todavía no están: hasta que Vent pase la planilla, no se mide.
+  # La apertura es la planificada: cuando termina el webinar del 10/12, porque usan el mismo
+  # flujo de inscripción; Vent avisa cuando abra de verdad.
   # El contexto que pasó Vent para el objetivo está en memoria/cursos.md.
-  2026-12-webinar-28-dic:              # slug provisorio
-    nombre: "Webinar del 28/12"        # PENDIENTE: tema a definir la semana del 30/11
+  2026-12-webinar-cuenta-corriente-ia:
+    nombre: "Webinar: ¿Quién te debe y a quién cobrarle primero? La cuenta corriente con IA"
     tipo: webinar
     fechas: [2026-12-28]
-    hora: null                         # PENDIENTE (hora de Argentina)
+    hora: "13:00"
     apertura: 2026-12-10               # planificada (14:00)
     objetivos: {inscriptos_min: 40, derivacion_pct_min: 15}
     planilla: null                     # PENDIENTE
-    origen_crm: null                   # PENDIENTE
-    source_id: null                    # PENDIENTE
+    origen_crm: "Webinar - Cuenta corriente con IA"
+    source_id: UC_KWTGAF               # verificado en crm.status.list el 30/11/2026
     meta:
       cuenta: "725901852075382"
       campanas: []                     # PENDIENTE; solo las dedicadas, nunca «JY | Cursos y Webinars»

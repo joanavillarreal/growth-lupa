@@ -1,17 +1,17 @@
 {
-  "id": "2026-12-webinar-28-dic",
-  "titulo": "Webinar del 28/12",
+  "id": "2026-12-webinar-cuenta-corriente-ia",
+  "titulo": "Webinar: ¿Quién te debe y a quién cobrarle primero? La cuenta corriente con IA",
   "tag": "WEBINAR",
   "kind": "webinar",
   "fechas": [
     "2026-12-28"
   ],
-  "hora": "",
-  "expositor": "",
+  "hora": "13:00",
+  "expositor": "Luciana y Joana Villarreal",
   "descripcion": "",
   "sheet_url": "",
-  "origen_crm": "",
-  "origen_source_id": "",
+  "origen_crm": "Webinar - Cuenta corriente con IA",
+  "origen_source_id": "UC_KWTGAF",
   "inversion_total": null,
   "inversion_moneda": "$",
   "objetivos": {
