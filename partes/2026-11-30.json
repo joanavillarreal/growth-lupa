@@ -256,6 +256,25 @@
         }
       },
       "para": []
+    },
+    "limpieza": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:07",
+      "resumen": "3 crudos de Metricool de la W40 (más de 8 semanas) borrados, 0,0 MB.",
+      "error": null,
+      "herramientas": [],
+      "artefacto": null,
+      "datos": {
+        "borrados": [
+          "redes/data/raw/2026-W40/boxer-gestion.json",
+          "redes/data/raw/2026-W40/boxer-taller.json",
+          "redes/data/raw/2026-W40/meta-awareness.json"
+        ],
+        "motivo": "crudos de Metricool de la W40, más de 8 semanas",
+        "mb": 0.0
+      },
+      "para": []
     }
   },
   "preparacion": {
