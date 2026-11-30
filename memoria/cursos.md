@@ -14,7 +14,7 @@ es alerta se anota acá, con fecha y evento.)_
   inválido de una inscripta por ClickUp (que igual asistió) ya estaban en la planilla.
   Se avisan una vez en el parte del 05/11; si Joana dice que no importan, anotarlo acá.
 
-## Webinar: contenido con IA (2026-12-webinar-contenido-ia) — contexto que pasó Vent el 24/11/2026
+## Webinar: Contenidos con IA para vender (2026-12-webinar-contenido-ia; hasta el 30/11 «contenido con IA») — contexto que pasó Vent el 24/11/2026
 
 - Inscripción de 8 días (02/12 al 10/12 13 hs) con el fin de semana largo del 5 al 8/12 en el
   medio. Referencias: Ordenar Stock llegó a 57 con 15 días; Mostrador a 19 con 10.
@@ -22,7 +22,8 @@ es alerta se anota acá, con fecha y evento.)_
   mitad de la inscripción no está perdido.
 - Es el segundo webinar de IA en tres semanas (antecedente: «Decidí mejor con IA», 19/11).
   Joana quiere que este recupere los datos que ese no trajo (p. ej. «Asistió» sin cargar).
-- Nombre, planilla, origen en Bitrix y campañas de Meta: PENDIENTES. No estimarlos.
+- 30/11: nombre aprobado y expositores Joana Villarreal y Yamil. Planilla, origen en Bitrix,
+  campañas de Meta y apertura real: PENDIENTES. No estimarlos.
 
 ## Webinar: ¿Quién te debe y a quién cobrarle primero? La cuenta corriente con IA (2026-12-webinar-cuenta-corriente-ia) — contexto que pasó Vent el 24/11/2026
 
