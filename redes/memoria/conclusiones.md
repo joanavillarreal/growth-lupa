@@ -144,6 +144,18 @@ direcciones propuestas (para no repetirlas la semana siguiente).
 
 ---
 
+## 2026-W48 — Boxer Gestión y Boxer Taller
+
+Lectura completa en `data/2026-W48/lectura.json` y en el Panel de redes. Gestión publicó la visita a
+Casa de las Ópticas (Córdoba) en dos reels del 25/11: el de presentación, con Gabi contando la
+historia del negocio, quedó arriba (11,3%, 25 interacciones sobre 222, los 2 únicos compartidos); el adelanto de
+la visita, 4,7%. Es el mismo patrón que la entrevista de Rombo del Tejar en la W43 (la pieza con la
+persona hablando supera al recorte) y suma a "colaborativo con un negocio real" (En prueba), sin
+cerrarla: no consta que haya salido como colaboración compartida con la cuenta del negocio, y los reels
+no informan follows. Taller: dos carruseles de pregunta, 0 guardados, 0 compartidos, 0 follows.
+Prospectos de redes: 0.
+
+
 ## 2026-W47 — Boxer Gestión y Boxer Taller
 
 Sin informe propio: la lectura está en `data/2026-W47/lectura.json` y en el Panel de redes.

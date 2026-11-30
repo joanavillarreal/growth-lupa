@@ -1,0 +1,190 @@
+{
+  "semana": "2026-W48",
+  "marca": "boxer-gestion",
+  "nombre": "Boxer Gestion",
+  "modo_lectura": "optimizacion",
+  "desde": "2026-11-23",
+  "hasta": "2026-11-29",
+  "instagram": {
+    "formatos": [
+      {
+        "formato": "Reel",
+        "views": 1325,
+        "alcance": 587,
+        "interacciones": 103,
+        "engagement_pct": 17.5,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Carrusel",
+        "views": 387,
+        "alcance": 101,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      },
+      {
+        "formato": "Post",
+        "views": 65,
+        "alcance": 29,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      },
+      {
+        "formato": "Story",
+        "views": 120,
+        "alcance": 13,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      }
+    ],
+    "organico": {
+      "views": 1897,
+      "alcance": 730,
+      "interacciones": 103,
+      "engagement_pct": 14.1
+    },
+    "pauta": {
+      "views": 36630,
+      "alcance": 37073
+    },
+    "pct_views_de_pauta": 95.1,
+    "alcance_total_cuenta": 37803,
+    "audiencia": {
+      "views_seguidores": 3886,
+      "views_no_seguidores": 34629,
+      "pct_seguidores": 10.1,
+      "pct_no_seguidores": 89.9,
+      "incluye_pauta": true,
+      "advertencia": "Incluye pauta: Metricool no permite cruzar audiencia con tipo de contenido. Con pauta alta, el % de no seguidores mide la campaña, no el alcance del contenido."
+    },
+    "seguidores": {
+      "inicio": 6168,
+      "fin": 6201,
+      "delta": 33,
+      "delta_pct": 0.5
+    },
+    "publicaciones": 2,
+    "stories_publicadas": 0,
+    "piezas": [
+      {
+        "tipo": "Reel",
+        "fecha": "20261125",
+        "url": "https://www.instagram.com/reel/DgLchi8sGFO/",
+        "texto": "Les presentamos a @casadelasopticas 🚀 Un negocio que no para de crecer y buscar mejorar todos sus procesos 👨🏻‍💻\n\nCharlamos con Gabi que nos cuenta la historia del negocio y cómo fu",
+        "views": 410,
+        "alcance": 222,
+        "interacciones": 25,
+        "guardados": 1,
+        "compartidos": 2,
+        "follows": null,
+        "retencion_pct": null,
+        "view_rate_pct": 38.1,
+        "engagement_pct": 11.3
+      },
+      {
+        "tipo": "Reel",
+        "fecha": "20261125",
+        "url": "https://www.instagram.com/reel/DgK3na1hG1l/",
+        "texto": "Un poco de lo que fue la visita a @casadelasopticas 🙌🏼💙 Gracias por confiar en nosotros y por el espacio para poder entrevistarlos 🚀\n\n¡Hoy a la tarde subimos la entrevista completa",
+        "views": 492,
+        "alcance": 275,
+        "interacciones": 13,
+        "guardados": 2,
+        "compartidos": 0,
+        "follows": null,
+        "retencion_pct": null,
+        "view_rate_pct": 39.9,
+        "engagement_pct": 4.7
+      }
+    ],
+    "top_por_engagement": [
+      {
+        "tipo": "Reel",
+        "fecha": "20261125",
+        "url": "https://www.instagram.com/reel/DgLchi8sGFO/",
+        "texto": "Les presentamos a @casadelasopticas 🚀 Un negocio que no para de crecer y buscar mejorar todos sus procesos 👨🏻‍💻\n\nCharlamos con Gabi que nos cuenta la historia del negocio y cómo fu",
+        "views": 410,
+        "alcance": 222,
+        "interacciones": 25,
+        "guardados": 1,
+        "compartidos": 2,
+        "follows": null,
+        "retencion_pct": null,
+        "view_rate_pct": 38.1,
+        "engagement_pct": 11.3
+      },
+      {
+        "tipo": "Reel",
+        "fecha": "20261125",
+        "url": "https://www.instagram.com/reel/DgK3na1hG1l/",
+        "texto": "Un poco de lo que fue la visita a @casadelasopticas 🙌🏼💙 Gracias por confiar en nosotros y por el espacio para poder entrevistarlos 🚀\n\n¡Hoy a la tarde subimos la entrevista completa",
+        "views": 492,
+        "alcance": 275,
+        "interacciones": 13,
+        "guardados": 2,
+        "compartidos": 0,
+        "follows": null,
+        "retencion_pct": null,
+        "view_rate_pct": 39.9,
+        "engagement_pct": 4.7
+      }
+    ],
+    "top_por_seguidores_ganados": [],
+    "guardados_totales": 3,
+    "compartidos_totales": 2,
+    "muestra_chica": false
+  },
+  "facebook": {
+    "views_contenido": 53601,
+    "publicaciones": 2,
+    "interacciones": 1,
+    "reels_publicados": 2,
+    "views_reels": 387,
+    "seguidores": {
+      "inicio": 1004,
+      "fin": 1006,
+      "delta": 2
+    }
+  },
+  "linkedin": {
+    "impresiones": 1,
+    "publicaciones": 0,
+    "interacciones": 0,
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "clics": 0,
+    "engagement_pct_sobre_impresiones": 0.0,
+    "seguidores": {
+      "inicio": 108,
+      "fin": 108,
+      "delta": 0
+    }
+  },
+  "comparativa": {
+    "hay_semana_previa": true,
+    "semana_previa": "2026-W47",
+    "instagram": {
+      "views_organicas": 7.4,
+      "alcance_organico": 16.8,
+      "interacciones": 312.0,
+      "engagement_pct": 252.5,
+      "seguidores": 0.7,
+      "publicaciones": -33.3,
+      "guardados": 200.0
+    },
+    "facebook": {
+      "views_contenido": 20.1,
+      "interacciones": null,
+      "seguidores": 0.2
+    },
+    "linkedin": {
+      "impresiones": -50.0,
+      "interacciones": null,
+      "seguidores": 0.0
+    }
+  }
+}

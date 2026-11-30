@@ -1,0 +1,154 @@
+{
+  "semana": "2026-W48",
+  "marca": "boxer-taller",
+  "nombre": "Boxer Taller",
+  "modo_lectura": "lanzamiento",
+  "desde": "2026-11-23",
+  "hasta": "2026-11-29",
+  "instagram": {
+    "formatos": [
+      {
+        "formato": "Carrusel",
+        "views": 146,
+        "alcance": 52,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      },
+      {
+        "formato": "Post",
+        "views": 19,
+        "alcance": 0,
+        "interacciones": 5,
+        "engagement_pct": null,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Reel",
+        "views": 11,
+        "alcance": 13,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      }
+    ],
+    "organico": {
+      "views": 176,
+      "alcance": 65,
+      "interacciones": 5,
+      "engagement_pct": 7.7
+    },
+    "pauta": {
+      "views": 14359,
+      "alcance": 14022
+    },
+    "pct_views_de_pauta": 98.8,
+    "alcance_total_cuenta": 14087,
+    "audiencia": {
+      "views_seguidores": 98,
+      "views_no_seguidores": 14432,
+      "pct_seguidores": 0.7,
+      "pct_no_seguidores": 99.3,
+      "incluye_pauta": true,
+      "advertencia": "Incluye pauta: Metricool no permite cruzar audiencia con tipo de contenido. Con pauta alta, el % de no seguidores mide la campaña, no el alcance del contenido."
+    },
+    "seguidores": {
+      "inicio": 148,
+      "fin": 151,
+      "delta": 3,
+      "delta_pct": 2.0
+    },
+    "publicaciones": 2,
+    "stories_publicadas": 0,
+    "piezas": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261128",
+        "url": "https://www.instagram.com/p/DgQ6-NRod-d/",
+        "texto": "¿Pasar al sistema es dar vuelta el taller entero? No. Se empieza por la orden de trabajo y los mecánicos pueden seguir con su papel. El resto del taller sigue igual.\n\nContestá en t",
+        "views": 46,
+        "alcance": 18,
+        "interacciones": 4,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 22.2
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261124",
+        "url": "https://www.instagram.com/p/DgIPYbvFQw6/",
+        "texto": "«¿Está listo mi auto?» Y cinco minutos después: «¿Cuánto salió?» 📱\n\nEn la administración del taller, cada mensaje es una vuelta al galpón. Con la orden de trabajo a mano, la respue",
+        "views": 50,
+        "alcance": 19,
+        "interacciones": 1,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 5.3
+      }
+    ],
+    "top_por_engagement": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261128",
+        "url": "https://www.instagram.com/p/DgQ6-NRod-d/",
+        "texto": "¿Pasar al sistema es dar vuelta el taller entero? No. Se empieza por la orden de trabajo y los mecánicos pueden seguir con su papel. El resto del taller sigue igual.\n\nContestá en t",
+        "views": 46,
+        "alcance": 18,
+        "interacciones": 4,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 22.2
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261124",
+        "url": "https://www.instagram.com/p/DgIPYbvFQw6/",
+        "texto": "«¿Está listo mi auto?» Y cinco minutos después: «¿Cuánto salió?» 📱\n\nEn la administración del taller, cada mensaje es una vuelta al galpón. Con la orden de trabajo a mano, la respue",
+        "views": 50,
+        "alcance": 19,
+        "interacciones": 1,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 5.3
+      }
+    ],
+    "top_por_seguidores_ganados": [],
+    "guardados_totales": 0,
+    "compartidos_totales": 0,
+    "muestra_chica": true
+  },
+  "facebook": {
+    "views_contenido": 16274,
+    "publicaciones": 2,
+    "interacciones": 0,
+    "reels_publicados": 0,
+    "views_reels": 0,
+    "seguidores": {
+      "inicio": 3,
+      "fin": 4,
+      "delta": 1
+    }
+  },
+  "comparativa": {
+    "hay_semana_previa": true,
+    "semana_previa": "2026-W47",
+    "instagram": {
+      "views_organicas": 28.5,
+      "alcance_organico": 54.8,
+      "interacciones": 400.0,
+      "engagement_pct": 220.8,
+      "seguidores": 2.0,
+      "publicaciones": 100.0,
+      "guardados": null
+    },
+    "facebook": {
+      "views_contenido": 4.8,
+      "interacciones": null,
+      "seguidores": 33.3
+    }
+  }
+}

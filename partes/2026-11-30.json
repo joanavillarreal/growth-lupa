@@ -138,6 +138,96 @@
         "slack": "https://somosait.slack.com/archives/C0C2XKTLT9N/p1796036569488279"
       },
       "para": []
+    },
+    "redes_semana": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:07",
+      "resumen": "W48 medida y Panel de redes republicado. Gestión +33 seguidores, orgánico IG 730 de alcance (+16,8%), 14,1% eng.; Taller +3. Prospectos de redes: 0.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getBrandSettings",
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics",
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "semana": "2026-W48",
+        "titular": "Gestión publicó la visita a Casa de las Ópticas (Córdoba) en dos reels y el orgánico de Instagram subió contra la W47: 730 de alcance (+16,8%), 103 interacciones (+312%), 14,1% de engagement. Gestión +33 seguidores, Taller +3. Prospectos de redes: 0 (1 en la W47).",
+        "hallazgos": [
+          "Boxer Gestión: el reel de presentación de Casa de las Ópticas (25/11) fue la mejor pieza de la semana: 11,3% de engagement, 25 interacciones sobre 222 y los 2 únicos compartidos de la cuenta.",
+          "Boxer Gestión: Instagram orgánico arriba contra la W47: alcance 730 (+16,8%), interacciones 103 (+312%), engagement 14,1%, guardados 3 (+200%).",
+          "Boxer Gestión: +33 seguidores (6.168 a 6.201), por encima de la W47 (+31).",
+          "Boxer Taller: el carrusel del 28/11 con pregunta para contestar en tres palabras sacó 4 interacciones sobre 18 de alcance (22,2%, muestra chica)."
+        ],
+        "no_funciono": [
+          "Prospectos de redes: 0 en la semana, contra 1 en la W47.",
+          "Boxer Taller: los dos carruseles sumaron 0 guardados, 0 compartidos y 0 follows; el del 24/11 quedó en 1 interacción sobre 19.",
+          "Facebook de las dos marcas: 1 interacción en total (Gestión 1, Taller 0) con 4 publicaciones.",
+          "LinkedIn de Gestión sin publicar por sexta semana."
+        ],
+        "alertas": [
+          "Boxer Gestión: el 95,1% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
+          "Boxer Gestión: ningún post o carrusel trajo seguidores (0 follows); los reels no informan follows (sin dato, no cero).",
+          "Boxer Taller: alcance orgánico de 65 personas. Con tan poco alcance los % de engagement son ruido: no se sacan conclusiones de ellos.",
+          "Boxer Taller: el 98,8% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
+          "Boxer Taller: ninguna pieza de la semana trajo seguidores (0 follows por pieza).",
+          "Las redes no trajeron ningún prospecto al CRM esta semana."
+        ],
+        "metricas": {
+          "prospectos_redes": 0,
+          "inversion_awareness_ars": 38498.26,
+          "gestion": {
+            "seguidores": 6201,
+            "delta": 33,
+            "alcance_organico": 730,
+            "engagement_pct": 14.1
+          },
+          "taller": {
+            "seguidores": 151,
+            "delta": 3,
+            "alcance_organico": 65,
+            "engagement_pct": 7.7
+          }
+        },
+        "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9"
+      },
+      "para": [
+        "conti"
+      ]
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:07",
+      "resumen": "Cuentas al 29/11: Gestión 6.201 (+33 en 7 días, 14,1% eng.), Taller 151 (+3). Leads de redes Q4: 8.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6201,
+            "seguidores_delta_7d": 33,
+            "alcance_7d": 37803,
+            "alcance_organico_7d": 730,
+            "engagement_pct": 14.1
+          },
+          "boxer-taller": {
+            "seguidores": 151,
+            "seguidores_delta_7d": 3,
+            "alcance_7d": 14087,
+            "alcance_organico_7d": 65,
+            "engagement_pct": 7.7
+          },
+          "leads_redes_q4": 8
+        },
+        "datos_hasta": "2026-11-29",
+        "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9"
+      },
+      "para": []
     }
   },
   "preparacion": {
