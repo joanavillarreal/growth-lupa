@@ -337,6 +337,17 @@
       "conjunto": "Frio repuesteras - LAL CRM + intereses (id 120255364867800427), 5.000 ARS/dia, formulario instantaneo",
       "objetivo_leads": 50,
       "nota": "Agregada por Lupa el 2026-11-25 por aviso de Turbo (activa desde el 25/11, tarde). Lead magnet: calculadora '¿Cuanta plata perdes por fiar?' para casas de repuestos, producto Boxer Gestion (segun Turbo). 4 anuncios CalcFiado-Numero/Diagnostico/Pregunta/Costo (mismo texto, cambia la placa). SIN fecha_evento: no es un evento. Objetivo 50 leads del formulario sin duplicados (roca 'Recurso para el repuestero... con >=50 leads'), no resultados de Meta. Eventual: no entra en el CPL del nucleo. ORIGEN PENDIENTE de Joana: Turbo propone 'Lead Magnet' (UC_CT8131); ese origen tiene 2 leads viejos de otro lead magnet, asi que al confirmarlo se cuenta desde el 2026-11-25. Leads a Bitrix SIN n8n por ahora: Joana baja el formulario y Turbo los carga a mano (responsable Yamila); dias de demora Meta -> CRM no son perdida. Turbo avisa cuando este el workflow nuevo."
+    },
+    {
+      "nombre": "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+      "id_meta": "120255656510910427",
+      "grupo": "eventual",
+      "bloque": "evento",
+      "destino": "PENDIENTE",
+      "origenes_crm": "PENDIENTE",
+      "activa": true,
+      "a_confirmar": true,
+      "nota": "Agregada por Lupa el 2026-12-01: estaba en Meta y no en el mapa. Bloque sugerido por el nombre. Falta que Joana confirme producto y origen del CRM (y fecha_evento, si es un evento)."
     }
   ],
   "conjuntos_excepcion": [
