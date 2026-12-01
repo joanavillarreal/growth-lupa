@@ -1,7 +1,73 @@
 {
   "fecha": "2026-12-01",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:54",
+      "resumen": "Monitor republicado. Q4 al 01/12: 532 leads, 171 derivados, 19 cierres, CPL USD 4,26, CAC USD 119,36. Alarma con 2 métricas en rojo y 1 origen sin mapear.",
+      "error": null,
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "alertas": [
+          "% prospecto inactivo en desmejora: +8,1 pp (49,1% vs 41,0% Q3)",
+          "% win rate en desmejora: -2,2 pp (3,6% vs 5,8% Q3)",
+          "Origen sin mapear: Visitas presenciales - Lu (1 prospecto ayer)"
+        ],
+        "alarma": "**Agente Growth · Alarma de adquisición** — 1 de diciembre\n\n🔴 **% prospecto inactivo en desmejora: +8,1 pp**\nQ4 2026 a 62 días: 49,1%, contra 41,0% en el mismo tramo de Q3 2026.\n_→ Mirar Funnel general en el Monitor: razones y canal de los inactivos._\n\n🔴 **% win rate en desmejora: -2,2 pp**\nQ4 2026 a 62 días: 3,6%, contra 5,8% en el mismo tramo de Q3 2026.\n_→ Mirar Funnel general en el Monitor._\n\n🟠 **Origen sin mapear: Visitas presenciales - Lu**\n1 prospectos ayer con un origen que no pertenece a ningún canal.\n_→ Asignarlo a un canal en config/definitions.yaml._",
+        "metricas": {
+          "q": "2026-Q4",
+          "corte": "2026-12-01",
+          "generados": 532,
+          "derivados": 171,
+          "presupuestados": 94,
+          "cerrados": 19,
+          "mrr": 4156.0,
+          "gasto_usd": 2267.83,
+          "cpl": 4.26,
+          "cac": 119.36
+        },
+        "origenes_a_decidir": [
+          {
+            "id": "AGENTE_APPER",
+            "nombre": "Agente Apper",
+            "prospectos": 12
+          },
+          {
+            "id": "UC_AQMO17",
+            "nombre": "Itca 2026",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_CCDPGU",
+            "nombre": "Expomecanico",
+            "prospectos": 1
+          },
+          {
+            "id": "UC_ERP4TY",
+            "nombre": "Visitas presenciales - Lu",
+            "prospectos": 6
+          },
+          {
+            "id": "UC_KWTGAF",
+            "nombre": "Webinar - Cuenta corriente con IA",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_NCC84N",
+            "nombre": "Visitas presenciales - Santi",
+            "prospectos": 3
+          }
+        ],
+        "origenes_automaticos": [],
+        "snapshot": "2026-12-01: 2132 prospectos, 1309 negociaciones",
+        "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y"
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
