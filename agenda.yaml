@@ -143,6 +143,8 @@ analisis:
     herramientas:
       - get_values                  # Google Sheets: la planilla de inscriptos de cada evento
       - ads_get_ad_entities         # gasto de la campaña de Meta de cada evento
+      # Workshops: ArtifactData (herramienta propia de Claude Code, sin prefijo de conector)
+      # lee la «Agenda de workshops». Se busca con ToolSearch "select:ArtifactData".
     slack: null               # sin aviso aparte: las alertas van en el resumen de cierre (slack_resumen)
     disparar_despues: []
 

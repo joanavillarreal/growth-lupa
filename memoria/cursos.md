@@ -46,3 +46,33 @@ es alerta se anota acá, con fecha y evento.)_
   dashboard.json), no como evento con 0 asistentes.
 - Única derivación del origen: prospecto convertido el 18/11 (Bitrix, `DATE_CLOSED`/`MOVED_TIME`),
   antes de la fecha; al 25/11 ninguna derivación con ese origen salió de los mensajes por privado.
+
+## Workshop de IA para Casas de Repuestos (2026-12-workshop-ia-repuestos) — contexto que pasó Vent el 01/12/2026
+
+- Formato nuevo del canal: workshop recurrente, gratis, solo no clientes, grupos de hasta 10, un
+  encuentro de 1 h 30 por grupo los martes y una semana de consultas por WhatsApp con Joana
+  Villarreal y Yamila Sampedro. Se mira por grupo y acumulado.
+- Sin planilla ni n8n: el registro es la «Agenda de workshops» (artefacto con base de datos,
+  solo lectura). Ningún anotado entra solo al CRM.
+- Clientes: no entran; van a las capacitaciones exclusivas para clientes. Se cuentan aparte.
+- PENDIENTE al 01/12 (no estimar): objetivos, fecha de apertura, hora del 15/12, origen en
+  Bitrix (sin él, derivaciones y cierres no se miden), IDs del anuncio a WhatsApp (lo arma Turbo
+  con Joana). Propuesta sin aprobar: 10 por grupo (con 4 grupos, 40, el mínimo del canal) y más
+  del 15% de los anotados de cada grupo derivados a un asesor.
+- Campañas: solo la del workshop (120255656510910427). Nunca «JY | Cursos y Webinars» ni las de
+  los webinars del 10/12 y 28/12. Formulario nuevo 983399858186341 (no el de los webinars,
+  1427553552144428).
+- Primeros anotados según Vent: uno por formulario (no cliente; marcó que era cliente y no lo
+  es, lo confirmó su asesora) y uno por WhatsApp (cliente).
+- Aprendizajes para leer los números: los no clientes faltan mucho (asistió el 28% en el Curso
+  IA, 16 de 57 no clientes en la clase 1; 71% en Mostrador, 5 de 7, muestra chica): con 10
+  anotados vendrían entre 3 y 7, así que mirar por separado anotados, confirmados y asistentes de
+  cada grupo. Ningún webinar llegó al 15% de derivación (Mostrador: 1 de 19). En Meta el público
+  probado rindió mucho más que el frío (Mostrador: 11 leads a $ 2.278 contra 3 a $ 9.279).
+- Lo que encontré en el alta (01/12), para no volver a descubrirlo:
+  - La agenda tenía 3 personas, no 2: además de las dos que dijo Vent, una clienta con origen
+    «Contacto de Joana» en estado «En espera». Las 3 sin fecha asignada; las 2 clientas sin avisar.
+  - Meta contaba 2 leads del formulario; la agenda, 1 con origen «Meta · formulario».
+  - La campaña ya tenía un segundo conjunto activo, «Conjunto 2 - WhatsApp - Publico probado»
+    (120255656523380427), con $ 3.969,27, que no vino en el alta. Su gasto entra en la inversión
+    de la campaña; no lo sumé a `meta.conjuntos` hasta que Vent o Turbo lo confirmen.

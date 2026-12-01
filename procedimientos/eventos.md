@@ -37,6 +37,10 @@ y push. Mi respuesta a Vent es el **último mensaje de la sesión**; si el pedid
    - cada campaña de Meta existe en la cuenta 725901852075382 (`ads_get_ad_entities` con
      `object_ids`).
    Lo que no verifique queda escrito en la respuesta como "no verificado".
+   - **Un workshop** (`tipo: workshop`) no trae planilla: trae el `registro` (la «Agenda de
+     workshops», artefacto con base de datos). Se verifica leyéndolo con `ArtifactData`
+     `list`; el origen en Bitrix puede venir PENDIENTE y se da de alta igual (ver
+     `procedimientos/cursos.md`, «Workshops»).
 2. Sumar el bloque a `cursos/eventos.yaml`.
 3. Copiar `cursos/eventos/_plantilla/dashboard.json` a `cursos/eventos/<slug>/dashboard.json`
    y completarlo con los datos del pedido: `id` = slug, contadores en cero, `inversion_total`

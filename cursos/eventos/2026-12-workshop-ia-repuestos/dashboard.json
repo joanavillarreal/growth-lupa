@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-workshop-ia-repuestos",
+  "titulo": "Workshop de IA para Casas de Repuestos",
+  "tag": "WORKSHOP",
+  "kind": "workshop",
+  "fechas": [
+    "2026-12-15",
+    "2026-12-22",
+    "2026-12-29"
+  ],
+  "horas": {
+    "2026-12-15": null,
+    "2026-12-22": "13:00",
+    "2026-12-29": "13:00"
+  },
+  "hora": null,
+  "expositor": "Joana Villarreal y Yamila Sampedro",
+  "descripcion": "Workshop gratis para casas de repuestos que todavía no son clientes de Boxer. Grupos de hasta 10 personas, un encuentro de 1 hora y media por grupo, los martes. Después de cada encuentro, una semana de consultas por WhatsApp con Joana Villarreal y Yamila Sampedro. Los clientes no entran: se los suma a las capacitaciones exclusivas para clientes.",
+  "registro_url": "https://claude.ai/artifact/LQ33amZpqjkgV3aafku1aE",
+  "sheet_url": "",
+  "origen_crm": null,
+  "origen_source_id": null,
+  "inversion_total": 11349.97,
+  "inversion_moneda": "$",
+  "inversion_detalle": [
+    {
+      "id": "120255656523380427",
+      "nombre": "Conjunto 2 - WhatsApp - Publico probado",
+      "gasto": 3969.27,
+      "leads": 0,
+      "estado": "ACTIVE",
+      "canal": null
+    },
+    {
+      "id": "120255656522700427",
+      "nombre": "Conjunto 1 - Formulario - Publico probado",
+      "gasto": 7380.7,
+      "leads": 2,
+      "estado": "ACTIVE",
+      "canal": "formulario"
+    }
+  ],
+  "objetivos_workshop": null,
+  "objetivos_propuestos": {
+    "inscriptos_por_grupo": 10,
+    "inscriptos_canal_min": 40,
+    "derivacion_pct_min": 15,
+    "aprobados": false
+  },
+  "stats": {
+    "total": 1,
+    "clientes": 2,
+    "clientes_sin_avisar": 2,
+    "a_confirmar": 0,
+    "sin_grupo": 1,
+    "confirmaron": 0,
+    "en_espera": 0,
+    "se_bajaron": 0,
+    "asistieron": 0,
+    "no_vinieron": 0,
+    "sin_confirmar": 1,
+    "derivados_agenda": 0,
+    "en_bitrix_agenda": 0,
+    "meta_leads": 2,
+    "derivaciones": null,
+    "cierres": null
+  },
+  "grupos": [
+    {
+      "id": "2026-12-15",
+      "fecha": "2026-12-15",
+      "hora": null,
+      "cupo": 10,
+      "estado": "Abierto",
+      "anotados": 0,
+      "confirmaron": 0,
+      "en_espera": 0,
+      "se_bajaron": 0,
+      "asistieron": 0,
+      "no_vinieron": 0,
+      "sin_confirmar": 0,
+      "derivados_agenda": 0,
+      "en_bitrix_agenda": 0
+    },
+    {
+      "id": "cebi0kfuloca1h7ajsbk",
+      "fecha": "2026-12-22",
+      "hora": "13:00",
+      "cupo": 10,
+      "estado": "Abierto",
+      "anotados": 0,
+      "confirmaron": 0,
+      "en_espera": 0,
+      "se_bajaron": 0,
+      "asistieron": 0,
+      "no_vinieron": 0,
+      "sin_confirmar": 0,
+      "derivados_agenda": 0,
+      "en_bitrix_agenda": 0
+    },
+    {
+      "id": "x8svxm7eiagywa28t6nu",
+      "fecha": "2026-12-29",
+      "hora": "13:00",
+      "cupo": 10,
+      "estado": "Abierto",
+      "anotados": 0,
+      "confirmaron": 0,
+      "en_espera": 0,
+      "se_bajaron": 0,
+      "asistieron": 0,
+      "no_vinieron": 0,
+      "sin_confirmar": 0,
+      "derivados_agenda": 0,
+      "en_bitrix_agenda": 0
+    }
+  ],
+  "por_origen": {
+    "Meta · formulario": 1
+  },
+  "pendientes": [
+    "objetivos",
+    "apertura",
+    "origen en Bitrix",
+    "anuncio a WhatsApp",
+    "hora del 2026-12-15"
+  ],
+  "signups_por_dia": [
+    {
+      "fecha": "2026-12-01",
+      "nuevos": 1,
+      "acumulado": 1
+    }
+  ],
+  "agenda": []
+}

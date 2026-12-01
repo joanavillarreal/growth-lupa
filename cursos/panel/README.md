@@ -52,6 +52,7 @@ El campo `kind` decide qué pantalla se dibuja. `tag` es el cartelito de color.
 | `curso` | `CURSO` | Varias clases: mide asistencia clase por clase |
 | `webinar` | `WEBINAR` | Encuentro único: mide show rate, derivaciones y etapas en el CRM |
 | `charla` | `CHARLA` | Presencial o con terceros: mide inscriptos, pedidos de material y leads |
+| `workshop` | `WORKSHOP` | Grupos chicos recurrentes (uno por fecha): tabla por grupo y acumulado, clientes aparte, pauta y CRM. Lo arma `monitoreo.py medir-workshop` desde la agenda (sin planilla). Campos propios: `horas` (hora por fecha; `null` = PENDIENTE), `grupos`, `por_origen`, `pendientes`, `inversion_detalle`, `objetivos_workshop` (null hasta que Joana lo fije) y `objetivos_propuestos`. `derivaciones` y `cierres` en `null` se muestran como PENDIENTE |
 
 ## Eventos con objetivos (el formato nuevo)
 

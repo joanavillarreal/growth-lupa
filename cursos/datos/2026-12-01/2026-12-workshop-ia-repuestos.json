@@ -1,0 +1,138 @@
+{
+  "slug": "2026-12-workshop-ia-repuestos",
+  "nombre": "Workshop de IA para Casas de Repuestos",
+  "tipo": "workshop",
+  "estado": "inscripcion_abierta",
+  "fecha": "2026-12-01",
+  "evento": [
+    "2026-12-15",
+    "2026-12-22",
+    "2026-12-29"
+  ],
+  "stats": {
+    "total": 1,
+    "clientes": 2,
+    "clientes_sin_avisar": 2,
+    "a_confirmar": 0,
+    "sin_grupo": 1,
+    "confirmaron": 0,
+    "en_espera": 0,
+    "se_bajaron": 0,
+    "asistieron": 0,
+    "no_vinieron": 0,
+    "sin_confirmar": 1,
+    "derivados_agenda": 0,
+    "en_bitrix_agenda": 0,
+    "meta_leads": 2,
+    "derivaciones": null,
+    "cierres": null
+  },
+  "grupos": [
+    {
+      "id": "2026-12-15",
+      "fecha": "2026-12-15",
+      "hora": null,
+      "cupo": 10,
+      "estado": "Abierto",
+      "anotados": 0,
+      "confirmaron": 0,
+      "en_espera": 0,
+      "se_bajaron": 0,
+      "asistieron": 0,
+      "no_vinieron": 0,
+      "sin_confirmar": 0,
+      "derivados_agenda": 0,
+      "en_bitrix_agenda": 0
+    },
+    {
+      "id": "cebi0kfuloca1h7ajsbk",
+      "fecha": "2026-12-22",
+      "hora": "13:00",
+      "cupo": 10,
+      "estado": "Abierto",
+      "anotados": 0,
+      "confirmaron": 0,
+      "en_espera": 0,
+      "se_bajaron": 0,
+      "asistieron": 0,
+      "no_vinieron": 0,
+      "sin_confirmar": 0,
+      "derivados_agenda": 0,
+      "en_bitrix_agenda": 0
+    },
+    {
+      "id": "x8svxm7eiagywa28t6nu",
+      "fecha": "2026-12-29",
+      "hora": "13:00",
+      "cupo": 10,
+      "estado": "Abierto",
+      "anotados": 0,
+      "confirmaron": 0,
+      "en_espera": 0,
+      "se_bajaron": 0,
+      "asistieron": 0,
+      "no_vinieron": 0,
+      "sin_confirmar": 0,
+      "derivados_agenda": 0,
+      "en_bitrix_agenda": 0
+    }
+  ],
+  "por_origen": {
+    "Meta · formulario": 1
+  },
+  "inversion_total": 11349.97,
+  "inversion_detalle": [
+    {
+      "id": "120255656523380427",
+      "nombre": "Conjunto 2 - WhatsApp - Publico probado",
+      "gasto": 3969.27,
+      "leads": 0,
+      "estado": "ACTIVE",
+      "canal": null
+    },
+    {
+      "id": "120255656522700427",
+      "nombre": "Conjunto 1 - Formulario - Publico probado",
+      "gasto": 7380.7,
+      "leads": 2,
+      "estado": "ACTIVE",
+      "canal": "formulario"
+    }
+  ],
+  "signups_por_dia": [
+    {
+      "fecha": "2026-12-01",
+      "nuevos": 1,
+      "acumulado": 1
+    }
+  ],
+  "pendientes": [
+    "objetivos",
+    "apertura",
+    "origen en Bitrix",
+    "anuncio a WhatsApp",
+    "hora del 2026-12-15"
+  ],
+  "ritmo": null,
+  "alertas": [
+    "1 anotado(s) sin fecha de workshop asignada en la agenda",
+    "grupo del 2026-12-15: sin hora en la agenda",
+    "2 cliente(s) sin avisar de las capacitaciones para clientes",
+    "Meta cuenta 2 lead(s) del formulario y la agenda tiene 1 con origen «Meta · formulario» (clientes incluidos)",
+    "la campaña tiene un conjunto que no está en el alta: «Conjunto 2 - WhatsApp - Publico probado» (120255656523380427, ACTIVE), $ 3.969,27; su gasto entra en la inversión de la campaña"
+  ],
+  "linea": "1 inscripto(s) no clientes (1 sin fecha), 2 cliente(s) aparte, Meta $ 11.349,97 y 2 lead(s) del formulario",
+  "cambios": [
+    "total: 0 → 1",
+    "clientes: 0 → 2",
+    "clientes_sin_avisar: 0 → 2",
+    "sin_grupo: 0 → 1",
+    "sin_confirmar: 0 → 1",
+    "meta_leads: None → 2",
+    "inversion_total: None → 11349.97",
+    "grupos: actualizado",
+    "por_origen: actualizado",
+    "signups_por_dia: actualizado",
+    "pendientes: actualizado"
+  ]
+}

@@ -16,6 +16,13 @@ Uso:
       cursos/eventos/<slug>/dashboard.json y deja el resumen sin datos personales en
       cursos/datos/<fecha>/<slug>.json. Imprime la tarjeta del evento.
 
+  python3 cursos/monitoreo.py medir-workshop <slug> --agenda DIR [--meta M.json]
+          [--meta-conjuntos C.json] [--fecha AAAA-MM-DD]
+      Lo mismo para un workshop (tipo: workshop), que no tiene planilla: lee la «Agenda de
+      workshops» (ArtifactData list con out_dir=DIR: DIR/workshops/*.json y
+      DIR/personas/*.json). Mide por grupo (una fecha por grupo) y acumulado. Los clientes se
+      cuentan aparte. Sin origen en Bitrix, derivaciones y cierres van null (PENDIENTE).
+
   python3 cursos/monitoreo.py resumen [--fecha AAAA-MM-DD]
       Junta los resúmenes del día: el JSON para `parte.py cursos --datos` y las
       líneas para el resumen de cierre de Slack.
@@ -73,7 +80,12 @@ def estado(cfg, fecha):
 
 
 def faltan_datos(cfg):
-    """Lo que Vent todavía no pasó y sin lo cual el evento no se puede medir."""
+    """Lo que Vent todavía no pasó y sin lo cual el evento no se puede medir.
+
+    Un workshop no tiene planilla: se mide desde la agenda (`registro`). Su origen en Bitrix
+    puede faltar: se mide igual y derivaciones y cierres quedan PENDIENTE."""
+    if cfg.get("tipo") == "workshop":
+        return [] if (cfg.get("registro") or {}).get("url") else ["registro"]
     return [c for c in ("planilla", "source_id") if not cfg.get(c)]
 
 
@@ -341,6 +353,8 @@ def cmd_medir(args):
     if args.slug not in eventos:
         sys.exit(f"{args.slug} no está en cursos/eventos.yaml")
     cfg = eventos[args.slug]
+    if cfg.get("tipo") == "workshop":
+        sys.exit(f"{args.slug} es un workshop (sin planilla): usar `medir-workshop`")
     if faltan := faltan_datos(cfg):
         sys.exit(f"{args.slug}: falta {', '.join(faltan)} en cursos/eventos.yaml (lo pasa Vent); no se mide")
     filas, avisos = leer_planilla(args.planilla)
@@ -375,7 +389,7 @@ def cmd_resumen(args):
     sin_medir = [s for s in abiertos if s not in medidos and s not in sin_datos]
     datos = {
         "eventos": {s: {"estado": r["estado"], "inscriptos": r["stats"]["total"],
-                        "asistentes": r["stats"]["asistentes"],
+                        "asistentes": r["stats"].get("asistentes", r["stats"].get("asistieron")),
                         "derivaciones": r["stats"]["derivaciones"], "cierres": r["stats"]["cierres"],
                         "inversion_total": r["inversion_total"], "ritmo": r["ritmo"]}
                     for s, r in medidos.items()},
@@ -391,6 +405,11 @@ def cmd_resumen(args):
     for s, r in medidos.items():
         st = r["stats"]
         rit = r["ritmo"]
+        if r.get("linea"):
+            print(f"🎓 {r['nombre']}: {r['linea']}")
+            for a in r["alertas"]:
+                print(f"   ⚠️ {a}")
+            continue
         extra = (f", {str(rit['por_dia']).replace('.', ',')}/día, faltan {rit['faltan_dias']} días"
                  if rit else f", {st['asistentes']} asistieron, {st['derivaciones']} derivados, "
                              f"{st['cierres']} cierre(s)")
@@ -401,6 +420,234 @@ def cmd_resumen(args):
         print(f"🎓 {s}: no se midió hoy")
     for s, faltan in sin_datos.items():
         print(f"🎓 {eventos[s]['nombre']}: {abiertos[s]}, sin medir: falta {', '.join(faltan)} (lo pasa Vent)")
+
+
+# ------------------------------------------------------------------ workshops (agenda)
+
+ESTADOS_PERSONA = ["Anotado", "Confirmó", "En espera", "Se bajó", "Asistió", "No vino"]
+
+
+def leer_agenda(carpeta):
+    """Los JSON que deja ArtifactData list con out_dir: workshops/<id>.json y personas/<id>.json."""
+    carpeta = Path(carpeta)
+    out = {}
+    for col in ("workshops", "personas"):
+        docs = {}
+        for f in sorted((carpeta / col).glob("*.json")):
+            try:
+                docs[f.stem] = json.loads(f.read_text(encoding="utf-8"))
+            except json.JSONDecodeError as e:
+                sys.exit(f"agenda: {col}/{f.name} no abre como JSON ({e})")
+        if col == "workshops" and not docs:
+            sys.exit(f"agenda: no hay documentos en {carpeta / col} (¿se leyó la colección?)")
+        out[col] = docs
+    return out["workshops"], out["personas"]
+
+
+def _dia_art(iso):
+    """'2026-12-01T04:44:18.000Z' -> fecha en hora de Argentina."""
+    try:
+        return dt.datetime.fromisoformat(str(iso).replace("Z", "+00:00")).astimezone(TZ).date()
+    except ValueError:
+        return None
+
+
+def _entidades(ruta):
+    try:
+        crudo = json.loads(Path(ruta).read_text(encoding="utf-8"))
+        ent = crudo["ad_entities"]
+        return json.loads(ent) if isinstance(ent, str) else ent
+    except (OSError, KeyError, json.JSONDecodeError) as e:
+        sys.exit(f"meta: el crudo {ruta} no abre o no trae ad_entities ({e})")
+
+
+def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos, fecha):
+    st = estado(cfg, fecha)
+    meta_cfg = cfg.get("meta") or {}
+
+    clientes = [p for p in personas.values() if p.get("cliente") is True]
+    a_confirmar = [p for p in personas.values() if p.get("cliente") is not True and p.get("aConfirmar")]
+    inscriptos = [p for p in personas.values() if p.get("cliente") is not True and not p.get("aConfirmar")]
+
+    def cuenta(lista):
+        est = Counter(p.get("estado") or "(vacío)" for p in lista)
+        return {
+            "anotados": len(lista),
+            "confirmaron": est.get("Confirmó", 0), "en_espera": est.get("En espera", 0),
+            "se_bajaron": est.get("Se bajó", 0), "asistieron": est.get("Asistió", 0),
+            "no_vinieron": est.get("No vino", 0), "sin_confirmar": est.get("Anotado", 0),
+            "derivados_agenda": sum(1 for p in lista if p.get("derivado")),
+            "en_bitrix_agenda": sum(1 for p in lista if p.get("bitrix")),
+        }
+
+    grupos = []
+    ids_ws = set(workshops)
+    for wid, w in sorted(workshops.items(), key=lambda kv: (kv[1].get("fecha") or "", kv[1].get("hora") or "")):
+        de = [p for p in inscriptos if p.get("workshopId") == wid]
+        grupos.append({"id": wid, "fecha": w.get("fecha"), "hora": w.get("hora") or None,
+                       "cupo": w.get("cupo"), "estado": w.get("estado"), **cuenta(de)})
+    sin_grupo = [p for p in inscriptos if not p.get("workshopId")]
+    grupo_raro = [p for p in inscriptos if p.get("workshopId") and p.get("workshopId") not in ids_ws]
+
+    total = cuenta(inscriptos)
+    por_dia = Counter(d for p in inscriptos if (d := _dia_art(p.get("creado"))))
+    signups, acum = [], 0
+    for d in sorted(por_dia):
+        acum += por_dia[d]
+        signups.append({"fecha": d.isoformat(), "nuevos": por_dia[d], "acumulado": acum})
+
+    # ---- Meta
+    inversion, detalle, meta_leads, conjuntos_fuera = None, None, None, []
+    if meta_campana:
+        ents = {str(e["id"]): e for e in _entidades(meta_campana)}
+        faltan = [c["id"] for c in meta_cfg.get("campanas", []) if str(c["id"]) not in ents]
+        if faltan:
+            sys.exit(f"meta: la respuesta no trae las campañas {faltan}: volver a pedir")
+        inversion, meta_leads = 0.0, 0
+        for c in meta_cfg.get("campanas", []):
+            e = ents[str(c["id"])]
+            if e["amount_spent"].get("unit") != "ARS":
+                sys.exit(f"meta: la campaña {c['id']} viene en {e['amount_spent'].get('unit')}, no en ARS")
+            inversion += float(e["amount_spent"]["value"])
+            meta_leads += int(e.get("lead") or 0)
+        inversion = round(inversion, 2)
+    if meta_conjuntos:
+        declarados = {str(c["id"]): c for c in meta_cfg.get("conjuntos", [])}
+        detalle = []
+        for e in _entidades(meta_conjuntos):
+            fila = {"id": str(e["id"]), "nombre": e.get("name"),
+                    "gasto": float(e["amount_spent"]["value"]), "leads": int(e.get("lead") or 0),
+                    "estado": e.get("effective_status"),
+                    "canal": declarados.get(str(e["id"]), {}).get("canal")}
+            detalle.append(fila)
+            if str(e["id"]) not in declarados:
+                conjuntos_fuera.append(fila)
+
+    origenes = Counter(p.get("origen") or "(vacío)" for p in inscriptos)
+    form_agenda = sum(1 for p in personas.values() if p.get("origen") == "Meta · formulario")
+
+    stats = {
+        "total": len(inscriptos), "clientes": len(clientes),
+        "clientes_sin_avisar": sum(1 for p in clientes if not p.get("avisado")),
+        "a_confirmar": len(a_confirmar), "sin_grupo": len(sin_grupo),
+        **{k: v for k, v in total.items() if k != "anotados"},
+        "meta_leads": meta_leads,          # leads del formulario según Meta (todos, clientes incluidos)
+        "derivaciones": None, "cierres": None,   # PENDIENTE: sin origen en Bitrix no se miden
+    }
+
+    # ---- alertas: solo lo que se puede afirmar con lo leído
+    alertas = []
+    if sin_grupo:
+        alertas.append(f"{len(sin_grupo)} anotado(s) sin fecha de workshop asignada en la agenda")
+    if grupo_raro:
+        alertas.append(f"{len(grupo_raro)} anotado(s) con un workshopId que no está en `workshops`")
+    for g in grupos:
+        ocupan = g["anotados"] - g["se_bajaron"]
+        if g["cupo"] and ocupan > g["cupo"]:
+            alertas.append(f"grupo del {g['fecha']}: {ocupan} anotados activos para un cupo de {g['cupo']}")
+        if not g["hora"] and g["fecha"] and _fecha(g["fecha"]) >= fecha:
+            alertas.append(f"grupo del {g['fecha']}: sin hora en la agenda")
+        if g["fecha"] and _fecha(g["fecha"]) < fecha and (g["sin_confirmar"] + g["confirmaron"]):
+            alertas.append(f"grupo del {g['fecha']}: pasó y {g['sin_confirmar'] + g['confirmaron']} "
+                           "siguen sin «Asistió» / «No vino»")
+    fechas_cfg = {str(f) for f in cfg["fechas"]}
+    fechas_ag = {g["fecha"] for g in grupos}
+    if fechas_cfg != fechas_ag:
+        alertas.append("las fechas de la agenda no coinciden con el alta: agenda "
+                       + ", ".join(sorted(fechas_ag)) + " · alta " + ", ".join(sorted(fechas_cfg)))
+    if stats["clientes_sin_avisar"]:
+        alertas.append(f"{stats['clientes_sin_avisar']} cliente(s) sin avisar de las capacitaciones para clientes")
+    if a_confirmar:
+        alertas.append(f"{len(a_confirmar)} pendiente(s) de confirmar si es cliente (no se cuentan como inscriptos)")
+    if meta_leads is not None and meta_leads != form_agenda:
+        alertas.append(f"Meta cuenta {meta_leads} lead(s) del formulario y la agenda tiene {form_agenda} "
+                       "con origen «Meta · formulario» (clientes incluidos)")
+    for c in conjuntos_fuera:
+        alertas.append(f"la campaña tiene un conjunto que no está en el alta: «{c['nombre']}» ({c['id']}, "
+                       f"{c['estado']}), {plata(c['gasto'])}; su gasto entra en la inversión de la campaña")
+    if meta_campana is None and meta_cfg.get("campanas"):
+        alertas.append("no se pudo leer la inversión en Meta: queda la del último monitoreo")
+    if st == "realizado" and (fecha - max(_fecha(f) for f in cfg["fechas"])).days > DIAS_RECIEN_PASADO:
+        alertas.append("pasó el último grupo hace más de 15 días y sigue sin cerrar: falta que Vent lo cierre")
+
+    pend = [n for n, v in (("objetivos", cfg.get("objetivos")), ("apertura", cfg.get("apertura")),
+                           ("origen en Bitrix", cfg.get("source_id")),
+                           ("anuncio a WhatsApp", meta_cfg.get("whatsapp"))) if not v]
+    pend += [f"hora del {g['fecha']}" for g in grupos if not g["hora"]]
+
+    linea = (f"{len(inscriptos)} inscripto(s) no clientes ({len(sin_grupo)} sin fecha), "
+             f"{len(clientes)} cliente(s) aparte"
+             + (f", Meta {plata(inversion)} y {meta_leads} lead(s) del formulario" if inversion is not None else ""))
+    return {
+        "slug": slug, "nombre": cfg["nombre"], "tipo": "workshop", "estado": st, "fecha": fecha.isoformat(),
+        "evento": [str(f) for f in cfg["fechas"]],
+        "stats": stats, "grupos": grupos, "por_origen": dict(origenes),
+        "inversion_total": inversion, "inversion_detalle": detalle,
+        "signups_por_dia": signups, "pendientes": pend, "ritmo": None,
+        "alertas": alertas, "linea": linea,
+    }
+
+
+def aplicar_workshop(slug, r):
+    ruta = CURSOS / "eventos" / slug / "dashboard.json"
+    d = json.loads(ruta.read_text(encoding="utf-8"))
+    cambios = []
+    for k, v in r["stats"].items():
+        if d["stats"].get(k) != v:
+            cambios.append(f"{k}: {d['stats'].get(k)} → {v}")
+        d["stats"][k] = v
+    if r["inversion_total"] is not None:
+        if d.get("inversion_total") != r["inversion_total"]:
+            cambios.append(f"inversion_total: {d.get('inversion_total')} → {r['inversion_total']}")
+        d["inversion_total"] = r["inversion_total"]
+        d["inversion_detalle"] = r["inversion_detalle"]
+    for k in ("grupos", "por_origen", "signups_por_dia", "pendientes"):
+        if d.get(k) != r[k]:
+            cambios.append(f"{k}: actualizado")
+        d[k] = r[k]
+    ruta.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return cambios
+
+
+def tarjeta_workshop(r):
+    s = r["stats"]
+    l = [f"{r['nombre']} · workshop · {len(r['grupos'])} grupos ({r['estado']})",
+         f"Inscriptos     {s['total']} no clientes · confirmaron {s['confirmaron']} · en espera {s['en_espera']}"
+         f" · se bajaron {s['se_bajaron']} · sin fecha {s['sin_grupo']}",
+         f"Clientes       {s['clientes']} aparte (sin avisar {s['clientes_sin_avisar']}) · a confirmar {s['a_confirmar']}"]
+    for g in r["grupos"]:
+        l.append(f"  {g['fecha']} {g['hora'] or '[hora PENDIENTE]'} · cupo {g['cupo']} · anotados {g['anotados']}"
+                 f" · confirmaron {g['confirmaron']} · asistieron {g['asistieron']} · no vinieron {g['no_vinieron']}"
+                 f" · derivados (agenda) {g['derivados_agenda']}")
+    l.append("Derivaciones   PENDIENTE (sin origen en Bitrix) · cierres PENDIENTE"
+             f" · derivados según la agenda {s['derivados_agenda']}")
+    if r["inversion_total"] is not None:
+        l.append(f"Pauta Meta     {plata(r['inversion_total'])} · {s['meta_leads']} lead(s) del formulario")
+        for c in r["inversion_detalle"] or []:
+            l.append(f"  {c['nombre']}: {plata(c['gasto'])} · {c['leads']} lead(s)")
+    l.append("Pendiente      " + (", ".join(r["pendientes"]) or "nada"))
+    l.append("Alertas        " + ("sin alertas" if not r["alertas"] else ""))
+    l += [f"  · {a}" for a in r["alertas"]]
+    return "\n".join(l)
+
+
+def cmd_medir_workshop(args):
+    fecha = args.fecha or hoy()
+    eventos = cargar_eventos()
+    if args.slug not in eventos:
+        sys.exit(f"{args.slug} no está en cursos/eventos.yaml")
+    cfg = eventos[args.slug]
+    if cfg.get("tipo") != "workshop":
+        sys.exit(f"{args.slug} no es un workshop: usar `medir`")
+    workshops, personas = leer_agenda(args.agenda)
+    r = medir_workshop(args.slug, cfg, workshops, personas, args.meta, args.meta_conjuntos, fecha)
+    r["cambios"] = aplicar_workshop(args.slug, r)
+    salida = CURSOS / "datos" / fecha.isoformat() / f"{args.slug}.json"
+    salida.parent.mkdir(parents=True, exist_ok=True)
+    salida.write_text(json.dumps(r, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(tarjeta_workshop(r))
+    print("\nCambios en el dashboard.json: " + ("; ".join(r["cambios"]) or "ninguno"))
+    print(f"Resumen: {salida.relative_to(RAIZ)}")
 
 
 def main():
@@ -415,10 +662,17 @@ def main():
     m.add_argument("--bitrix", required=True, type=Path)
     m.add_argument("--meta", type=Path)
     m.add_argument("--fecha", type=dt.date.fromisoformat)
+    w = sub.add_parser("medir-workshop")
+    w.add_argument("slug")
+    w.add_argument("--agenda", required=True, type=Path)
+    w.add_argument("--meta", type=Path)
+    w.add_argument("--meta-conjuntos", type=Path)
+    w.add_argument("--fecha", type=dt.date.fromisoformat)
     r = sub.add_parser("resumen")
     r.add_argument("--fecha", type=dt.date.fromisoformat)
     a = p.parse_args()
-    {"estado": cmd_estado, "medir": cmd_medir, "resumen": cmd_resumen}[a.cmd](a)
+    {"estado": cmd_estado, "medir": cmd_medir, "medir-workshop": cmd_medir_workshop,
+     "resumen": cmd_resumen}[a.cmd](a)
 
 
 if __name__ == "__main__":

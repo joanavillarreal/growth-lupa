@@ -52,6 +52,30 @@ en cero. Si ya pasó la apertura y sigue sin planilla, decirlo en el resumen de 
 8. **Sin aviso aparte en Slack.** Las líneas 🎓 (inscriptos, ritmo y alertas de cada evento)
    van dentro del resumen de cierre al DM de Joana (`procedimientos/corrida.md`, paso 4).
 
+## Workshops (tipo `workshop`, desde el 01/12/2026)
+
+Un workshop **no tiene planilla ni n8n**: el registro es la «Agenda de workshops», un artefacto
+con base de datos compartida (`registro.url` en `cursos/eventos.yaml`) que cargan a mano Joana,
+Yamila y Vent. **Solo lectura**: nunca se escribe en ella. Reemplaza los pasos 1, 2 y 4:
+
+1. `ArtifactData` `action: list` de `workshops` y de `personas` (url del registro,
+   `query.limit: 1000`, `out_dir: $C/agenda-<slug>`). Los archivos tienen nombres y WhatsApp:
+   quedan en `cursos/datos/crudos/` (en `.gitignore`).
+2. Meta: la campaña (`level: campaign`, `fields: [id, name, amount_spent, effective_status,
+   start_time, lead]`) en `$C/meta-<slug>-campana.json` y sus conjuntos (`level: adset`,
+   filtro `campaign.id`, `fields: [id, name, campaign_id, amount_spent, effective_status, lead]`)
+   en `$C/meta-<slug>-conjuntos.json`, tal cual (regla 9).
+3. `python3 cursos/monitoreo.py medir-workshop <slug> --agenda $C/agenda-<slug> --meta
+   $C/meta-<slug>-campana.json --meta-conjuntos $C/meta-<slug>-conjuntos.json`.
+
+Se mide por grupo (cada documento de `workshops` es una fecha) y acumulado. Inscriptos = no
+clientes (`cliente` distinto de true y sin `aConfirmar`); los clientes y los «a confirmar» se
+cuentan aparte. Mientras no exista el origen en Bitrix (`source_id: null`), **derivaciones y
+cierres van `null` (PENDIENTE)**: no se estiman. «Derivados» de la agenda se muestra aparte,
+aclarado como marcado a mano. Los que llegan por el anuncio a WhatsApp no figuran en los leads
+del formulario de Meta: solo en la agenda (origen «Meta · WhatsApp»). Si falta `ArtifactData`
+o la lectura falla, el workshop no se mide y queda como estaba (como una planilla que no abre).
+
 ## Conectores que necesita la rutina
 
 Google Sheets (para `get_values`) y Meta Ads (`ads_get_ad_entities`), más Slack que ya usa toda

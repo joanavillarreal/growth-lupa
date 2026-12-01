@@ -238,6 +238,7 @@
   .tag.curso   { background: rgba(42,111,196,0.12);  color: #1f5ba3; }
   .tag.charla  { background: rgba(200,84,31,0.12);   color: #a8431a; }
   .tag.webinar { background: rgba(108,95,208,0.12);  color: #5246b3; }
+  .tag.workshop { background: rgba(43,138,48,0.12);   color: #23762a; }
   .cb-head { display: flex; align-items: center; gap: 7px; margin-bottom: 5px; }
   .title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 5px; }
   .title-row h1 { margin: 0; }
@@ -286,6 +287,7 @@
   .cal-chip.curso   { background: rgba(42,111,196,0.14);  color: #1f5ba3; }
   .cal-chip.charla  { background: rgba(200,84,31,0.14);   color: #a8431a; }
   .cal-chip.webinar { background: rgba(108,95,208,0.14);  color: #5246b3; }
+  .cal-chip.workshop { background: rgba(43,138,48,0.14);   color: #23762a; }
   .cal-chip.hito    { background: none; box-shadow: inset 0 0 0 1px var(--rule); color: var(--ink-2); font-weight: 500; }
   .cal-chip.past    { opacity: .55; }
 
@@ -309,6 +311,7 @@
     .cal-chip.curso { background: var(--blue); }
     .cal-chip.charla { background: var(--orange); }
     .cal-chip.webinar { background: var(--violet); }
+    .cal-chip.workshop { background: var(--good); }
     .cal-chip.hito { box-shadow: inset 0 0 0 1px var(--ink-3); }
   }
 
@@ -347,6 +350,10 @@
   .susp h3 { color: #a8311f; }
   .cal-chip.susp { text-decoration: line-through; }
   .estado.susp { color: #a8311f; font-weight: 600; }
+  .wtable td.n, .wtable th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .wtable tr.tot td { font-weight: 600; border-top: 1.5px solid var(--rule); }
+  .pend { color: var(--ink-3); font-style: italic; }
+  .twrap { overflow-x: auto; }
   .desc { font-size: 13.5px; color: var(--ink-2); line-height: 1.6; max-width: 80ch; margin: 0; }
   .tiles.five { grid-template-columns: repeat(5, minmax(0,1fr)); }
   .duo { display: grid; grid-template-columns: 1.4fr 1fr; gap: 13px; }
@@ -423,8 +430,9 @@ const eventsOf = k => courses.filter(c => evQ(c) === k)
 // Todo lo que tiene fecha: cada fecha del evento (una por clase en un curso) y los hitos de `agenda`.
 const ITEMS = courses.flatMap(c => [
   ...(c.fechas || []).map((f, k) => ({
-    fecha: f, hora: c.hora || '', ev: c, hito: false,
-    que: c.kind === 'curso' && c.fechas.length > 1 ? `Clase ${k + 1}` : ''
+    fecha: f, hora: (c.horas && f in c.horas ? c.horas[f] : c.hora) || '', ev: c, hito: false,
+    que: c.kind === 'curso' && c.fechas.length > 1 ? `Clase ${k + 1}`
+      : c.kind === 'workshop' && c.fechas.length > 1 ? `Grupo ${k + 1}` : ''
   })),
   ...(c.agenda || []).map(a => ({ fecha: a.fecha, hora: a.hora || '', ev: c, hito: true, que: a.que || '' }))
 ]).sort((a, b) => (a.fecha + a.hora).localeCompare(b.fecha + b.hora));
@@ -484,7 +492,7 @@ function drawCalendar(k) {
   const label = it => it.hito ? it.que : (it.que ? it.que + ' · ' : '') + it.ev.titulo;
   // En la celda va un texto corto; el detalle queda en el tooltip y en la lista de abajo.
   const corto = it => it.hito ? it.que
-    : it.que ? it.que.replace('Clase ', 'Cl. ') : (it.hora ? it.hora.replace(':00', ' h') : ({ webinar: 'Web', curso: 'Curso', charla: 'Charla' })[it.ev.kind] || it.ev.tag);
+    : it.que ? it.que.replace('Clase ', 'Cl. ').replace('Grupo ', 'G') : (it.hora ? it.hora.replace(':00', ' h') : ({ webinar: 'Web', curso: 'Curso', charla: 'Charla' })[it.ev.kind] || it.ev.tag);
   const chip = it => `<button class="cal-chip ${it.hito ? 'hito' : it.ev.kind}${it.fecha < HOY ? ' past' : ''}${it.ev.suspendido ? ' susp' : ''}"
     data-ev="${esc(it.ev.id)}" title="${esc((it.hora ? it.hora + ' · ' : '') + label(it) + (it.hito ? ' (' + it.ev.titulo + ')' : ''))}">${esc(corto(it))}</button>`;
 
@@ -1187,9 +1195,106 @@ function drawObjOrigin(c) {
       : 'Falta crear el origen del evento en Bitrix24. Hasta entonces no hay qué contar.'}</div>`;
 }
 
+const WORKSHOP_SHELL = `
+  <div id="desc"></div>
+  <h2 class="band">Objetivos</h2>
+  <div id="w-goals"></div>
+  <h2 class="band band-gap">Por grupo y acumulado</h2>
+  <section class="panel"><div class="twrap" id="w-grupos"></div><div class="panel-foot" id="w-grupos-foot"></div></section>
+  <h2 class="band band-gap">Inscriptos (no clientes) y clientes aparte</h2>
+  <div class="tiles five" id="tiles"></div>
+  <h2 class="band band-gap">Pauta y CRM</h2>
+  <div class="kpis" id="kpis"></div>
+  <h2 class="band band-gap">Tendencia y origen</h2>
+  <div class="duo">
+    <section class="panel">
+      <h3>Inscriptos acumulados por día</h3>
+      <svg id="line" viewBox="0 0 620 210" width="100%" height="210" role="img"
+        aria-label="Curva de inscriptos acumulados por día"></svg>
+    </section>
+    <section class="panel">
+      <h3>Cómo llegaron (no clientes)</h3>
+      <div id="origin"></div>
+    </section>
+  </div>`;
+
+const PEND = '<span class="pend">PENDIENTE</span>';
+
+function drawWorkshop(c) {
+  const s = c.stats, gs = c.grupos || [];
+  // Objetivos: no se muestran como aprobados hasta que Joana los fije.
+  const prop = c.objetivos_propuestos;
+  document.getElementById('w-goals').innerHTML = `<section class="panel">
+    <p class="desc"><b>Inscriptos por grupo:</b> ${c.objetivos_workshop && c.objetivos_workshop.inscriptos_por_grupo != null ? 'más de ' + c.objetivos_workshop.inscriptos_por_grupo : PEND}
+    · <b>Derivación:</b> ${c.objetivos_workshop && c.objetivos_workshop.derivacion_pct_min != null ? 'más del ' + c.objetivos_workshop.derivacion_pct_min + '% de cada grupo' : PEND}</p>
+    ${prop && !prop.aprobados ? `<div class="panel-foot">Propuesta sin aprobar: ${prop.inscriptos_por_grupo} por grupo (con 4 grupos, ${prop.inscriptos_canal_min}, el mínimo del canal) y más del ${prop.derivacion_pct_min}% de los anotados de cada grupo derivados a un asesor.</div>` : ''}
+  </section>`;
+
+  const fd = iso => new Date(iso + 'T00:00:00').toLocaleDateString('es-AR', { weekday: 'short', day: 'numeric', month: 'short' });
+  const cols = [['anotados','Anotados'],['confirmaron','Confirmaron'],['en_espera','En espera'],['se_bajaron','Se bajaron'],
+    ['asistieron','Asistieron'],['no_vinieron','No vinieron'],['derivados_agenda','Derivados*']];
+  const row = (g, i) => `<tr><td class="when">Grupo ${i + 1} · ${fd(g.fecha)}</td><td>${g.hora ? esc(g.hora) : PEND}</td>
+    <td class="n">${g.cupo ?? '—'}</td>${cols.map(([k]) => `<td class="n">${g[k]}</td>`).join('')}
+    <td>${g.fecha < HOY ? (g.asistieron + g.no_vinieron ? Math.round(g.asistieron / g.anotados * 100) + '% asistió' : 'Pasó') : estadoDe(g.fecha)}</td></tr>`;
+  const sum = k => gs.reduce((a, g) => a + (g[k] || 0), 0);
+  const cupo = gs.reduce((a, g) => a + (g.cupo || 0), 0);
+  document.getElementById('w-grupos').innerHTML = gs.length ? `<table class="wtable">
+    <thead><tr><th>Grupo</th><th>Hora</th><th class="n">Cupo</th>${cols.map(([, l]) => `<th class="n">${l}</th>`).join('')}<th>Estado</th></tr></thead>
+    <tbody>${gs.map(row).join('')}
+    ${s.sin_grupo ? `<tr><td class="when">Sin fecha asignada</td><td>—</td><td class="n">—</td><td class="n">${s.sin_grupo}</td>${cols.slice(1).map(() => '<td class="n">—</td>').join('')}<td></td></tr>` : ''}
+    <tr class="tot"><td>Acumulado</td><td></td><td class="n">${cupo}</td><td class="n">${s.total}</td>
+      ${cols.slice(1).map(([k]) => `<td class="n">${s[k] ?? sum(k)}</td>`).join('')}<td></td></tr>
+    </tbody></table>` : '<div class="empty">La agenda todavía no tiene fechas cargadas.</div>';
+  document.getElementById('w-grupos-foot').innerHTML =
+    'Solo no clientes. Sale de la «Agenda de workshops», que cargan a mano Joana, Yamila y Vent. ' +
+    '*Derivados: marcados a mano en la agenda; la derivación medida en Bitrix sigue pendiente hasta que exista el origen.';
+
+  const t = (label, num, note) => `<div class="tile"><div class="tile-label">${label}</div>
+    <div class="tile-num">${num}</div>${note ? `<div class="tile-note">${note}</div>` : ''}</div>`;
+  document.getElementById('tiles').innerHTML = [
+    t('Inscriptos', s.total, 'no clientes'),
+    t('Confirmaron', s.confirmaron, s.total ? `${s.confirmaron} de ${s.total}` : ''),
+    t('Asistieron', s.asistieron, s.asistieron + s.no_vinieron ? `${s.no_vinieron} no vinieron` : 'Se carga después de cada grupo'),
+    t('Clientes (aparte)', s.clientes, `van a las capacitaciones para clientes · ${s.clientes_sin_avisar} sin avisar`),
+    t('A confirmar si es cliente', s.a_confirmar, 'no se cuentan como inscriptos')
+  ].join('');
+
+  const inv = c.inversion_total, cur = c.inversion_moneda || '$';
+  const det = (c.inversion_detalle || []).map(d => `<br>${esc(d.nombre)}: ${money(d.gasto, cur)} · ${d.leads} lead${d.leads === 1 ? '' : 's'}`).join('');
+  const card = (label, glyph, tint, numHtml, noteHtml, idle) => `
+    <div class="kpi"><div class="kpi-glyph" style="background:${tint}">${glyph}</div>
+      <div class="kpi-label">${label}</div><div class="kpi-num${idle ? ' void' : ''}">${numHtml}</div>
+      <div class="kpi-note${idle ? ' idle' : ''}">${noteHtml}</div></div>`;
+  const form = (c.inversion_detalle || []).find(d => d.canal === 'formulario');
+  const cpl = form && form.leads ? form.gasto / form.leads : null;
+  document.getElementById('kpis').innerHTML = [
+    card('Inversión Meta', '$', 'rgba(217,89,38,0.17)', inv != null ? money(inv, cur) : '—',
+      inv != null ? 'campaña del workshop, todos sus conjuntos' + det : 'Sin datos de Meta todavía', inv == null),
+    card('Leads del formulario', '⟶', 'rgba(144,133,233,0.19)', s.meta_leads ?? '—',
+      cpl ? `${money(Math.round(cpl), cur)} por lead del conjunto Formulario · según Meta, clientes incluidos` : 'según Meta', s.meta_leads == null),
+    card('Derivaciones', '↗', 'rgba(57,135,229,0.17)', 'PENDIENTE',
+      'Falta crear el origen del workshop en Bitrix24', true),
+    card('Cierres', '✓', 'rgba(53,178,58,0.17)', 'PENDIENTE',
+      'Falta crear el origen del workshop en Bitrix24', true)
+  ].join('');
+
+  drawLine(c);
+  const o = c.por_origen || {}, ks = Object.keys(o).sort((a, b) => o[b] - o[a]);
+  const max = Math.max(1, ...ks.map(k => o[k]));
+  document.getElementById('origin').innerHTML = ks.length ? ks.map(k => `
+    <div class="bar"><div class="bar-name wide">${esc(k)}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${(o[k] / max * 100).toFixed(1)}%;background:var(--good)"></div></div>
+      <div class="bar-num">${o[k]}</div></div>`).join('') +
+    '<div class="panel-foot">Origen cargado en la agenda. Los que llegan por el anuncio a WhatsApp solo aparecen acá, no en los leads del formulario.</div>'
+    : '<div class="empty">Todavía no hay inscriptos.</div>';
+}
+
 function drawEvent(c) {
   const body = document.getElementById('body');
-  if (c.objetivos) {
+  if (c.kind === 'workshop') {
+    body.innerHTML = WORKSHOP_SHELL;
+    drawDesc(c); drawWorkshop(c);
+  } else if (c.objetivos) {
     body.innerHTML = OBJ_SHELL;
     drawDesc(c); drawGoals(c);
     drawKpis(c); drawObjTiles(c);

@@ -113,3 +113,35 @@ eventos:
     meta:
       cuenta: "725901852075382"
       campanas: []                     # PENDIENTE; solo las dedicadas, nunca «JY | Cursos y Webinars»
+
+  # Alta del 01/12/2026 a pedido de Vent. FORMATO NUEVO: workshop recurrente, gratis, solo no
+  # clientes, grupos de hasta 10, un encuentro de 1 h 30 por grupo (los martes) y una semana de
+  # consultas por WhatsApp con Joana Villarreal y Yamila Sampedro. Se mide por grupo y acumulado.
+  # NO tiene planilla ni n8n: el registro es la «Agenda de workshops» (artefacto con base de datos
+  # compartida), que cargan a mano Joana, Yamila y Vent. Solo lectura para Lupa (ArtifactData list
+  # de `workshops` y `personas`). Los clientes no entran: se cuentan aparte.
+  # Lo PENDIENTE no se estima. Contexto y propuestas sin aprobar en memoria/cursos.md.
+  2026-12-workshop-ia-repuestos:
+    nombre: "Workshop de IA para Casas de Repuestos"
+    tipo: workshop
+    fechas: [2026-12-15, 2026-12-22, 2026-12-29]   # una por grupo; las define Joana y pueden sumarse más
+    horas: {2026-12-15: null, 2026-12-22: "13:00", 2026-12-29: "13:00"}   # 15/12: hora PENDIENTE
+    apertura: null                     # PENDIENTE; la campaña ya corría el 01/12 (primer lead 01:44)
+    objetivos: null                    # PENDIENTE (propuesta sin aprobar: 10 por grupo y más del 15% derivados)
+    registro:
+      tipo: agenda_artifact
+      url: https://claude.ai/artifact/LQ33amZpqjkgV3aafku1aE
+      colecciones: [workshops, personas]
+    planilla: null                     # no hay planilla (el registro es la agenda)
+    origen_crm: null                   # PENDIENTE: el origen en Bitrix todavía no se creó
+    source_id: null                    # PENDIENTE; sin él, derivaciones y cierres van PENDIENTE
+    meta:
+      cuenta: "725901852075382"
+      campanas:
+        - {id: "120255656510910427", nombre: "JY | Workshop IA Casas de Repuestos (AGENTE META)"}
+      conjuntos:
+        - {id: "120255656522700427", nombre: "Conjunto 1 - Formulario - Publico probado", canal: formulario}
+      anuncios:
+        - {id: "120255656860970427", nombre: "Form | Placa | Workshop IA | v1 | 2026-12", canal: formulario}
+      formulario: {id: "983399858186341", nombre: "Workshop IA Repuestos - v1 - 2026-12"}
+      whatsapp: null                   # PENDIENTE: el anuncio a WhatsApp lo arma Turbo con Joana
