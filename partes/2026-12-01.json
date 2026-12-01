@@ -169,6 +169,33 @@
         "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9"
       },
       "para": []
+    },
+    "cursos": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:05",
+      "resumen": "Marketing con IA (10/12) y Cuenta corriente con IA (28/12): por abrir, sin medir: falta planilla (y source_id del 10/12), los pasa Vent. Cursos en Vivo republicado sin cambios (lo publicado coincidía con el repo).",
+      "error": null,
+      "herramientas": [
+        "mcp__Google-Sheets__get_values",
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": "https://claude.ai/artifact/7Vh4FWB6jmE8asFYec5w6A",
+      "datos": {
+        "eventos": {},
+        "alertas": [],
+        "sin_medir": [],
+        "sin_datos": {
+          "2026-12-webinar-contenido-ia": [
+            "planilla",
+            "source_id"
+          ],
+          "2026-12-webinar-cuenta-corriente-ia": [
+            "planilla"
+          ]
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
