@@ -130,6 +130,45 @@
         "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12"
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:05",
+      "resumen": "Panel de redes republicado. Gestión 6.212 seguidores IG (+37 en 7 días), alcance 7d 39.152, engagement orgánico 14,1%; Taller 152 (+4), 8,2% (muestra chica). Leads de redes Q4: 9.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "datos_hasta": "2026-11-30",
+          "boxer-gestion": {
+            "seguidores_ig": 6212,
+            "seguidores_delta_7d": 37,
+            "alcance_7d": 39152,
+            "alcance_organico_7d": 736,
+            "alcance_pago_7d": 38416,
+            "engagement_organico_pct": 14.1
+          },
+          "boxer-taller": {
+            "seguidores_ig": 152,
+            "seguidores_delta_7d": 4,
+            "alcance_7d": 13309,
+            "alcance_organico_7d": 73,
+            "alcance_pago_7d": 13236,
+            "engagement_organico_pct": 8.2,
+            "muestra_chica": true
+          },
+          "leads_redes_q4": 9
+        },
+        "hallazgos": [
+          "LinkedIn de Gestión: la fila del 30/11 vino de Metricool sin seguidores (null) y con ceros; el resto del mes 107-108."
+        ],
+        "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9"
+      },
+      "para": []
     }
   },
   "preparacion": {
