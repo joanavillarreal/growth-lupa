@@ -9,7 +9,7 @@
    PICTURE la grilla de 50 casilleros de la roca, uno por lead del formulario, al lado del embudo
    COLOUR fondo #f4f6fb, tarjetas blancas, tinta #0f1729, azul #2463eb, verde y rojo solo para estados
    TYPE Plus Jakarta Sans (la del Monitor)
-   LAYOUT laptop: título arriba; grilla 50 + cifras en dos columnas; embudo y diario lado a lado; tablas abajo. Teléfono: una columna */
+   LAYOUT laptop: título; roca y embudo lado a lado; costos en una fila; prospectos; anuncios en una solapa plegada. Teléfono: una columna */
 :root{color-scheme:light;--bg:#f4f6fb;--card:#fff;--soft:#f7f9fc;--line:#e9edf4;--line-2:#dce2ec;--ink:#0f1729;--ink-2:#5f6b7f;--ink-3:#98a2b3;--blue:#2463eb;--blue-2:#5b8cff;--blue-soft:#eaf0ff;--good:#16a34a;--good-bg:#e7f7ed;--bad:#dc2626;--bad-bg:#fdecec;--warn:#c2680a;--warn-bg:#fdf1e2;--flat-bg:#eef1f6;--shadow:0 1px 2px rgba(16,24,40,.04),0 4px 14px rgba(16,24,40,.04);--r:16px;--f:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;min-width:0}
 html,body{background:var(--bg)}
@@ -33,7 +33,7 @@ h2{font-size:18px;margin:0 0 4px;letter-spacing:-.01em}
 .roca i.crm{box-shadow:inset 0 0 0 3px #fff}
 .ley{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink-2)}
 .ley b{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px;background:var(--blue)}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px}
 .kpi{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px}
 .kpi .l{font-size:13px;color:var(--ink-2)}
 .kpi .v{font-size:26px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;line-height:1.2}
@@ -64,6 +64,17 @@ tr:last-child td{border-bottom:0}
 .falta{color:var(--warn);font-weight:600}
 ul.notas{margin:0;padding-left:18px;color:var(--ink-2);font-size:14px}
 ul.notas li{margin:4px 0}
+details.solapa{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+details.solapa>summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:700;font-size:16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details.solapa>summary::-webkit-details-marker{display:none}
+details.solapa>summary::after{content:"Ver";font-size:13px;font-weight:600;color:var(--blue);background:var(--blue-soft);padding:4px 12px;border-radius:999px}
+details.solapa[open]>summary::after{content:"Ocultar"}
+details.solapa>summary span{font-weight:500;color:var(--ink-2);font-size:13px;margin-left:8px}
+details.solapa .in{padding:0 20px 20px}
+details.solapa .in .card{box-shadow:none}
+.filtro{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}
+.filtro button{font:600 13px var(--f);border:1px solid var(--line-2);background:var(--card);color:var(--ink-2);border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer}
+.filtro button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--ink-3);text-align:left}}
 </style>
 
@@ -72,7 +83,7 @@ ul.notas li{margin:4px 0}
   <p class="sub" id="hallazgo"></p>
   <p class="meta" id="pie"></p>
 
-  <div class="grid g2">
+  <div class="grid g2b">
     <section class="card">
       <h2>Avance hacia la roca</h2>
       <div class="big" id="avance"></div>
@@ -80,54 +91,52 @@ ul.notas li{margin:4px 0}
       <div class="ley"><span><b></b>Lead del formulario de Meta</span><span><b style="background:var(--flat-bg);border:1px solid var(--line)"></b>Falta</span></div>
     </section>
     <section class="card">
-      <h2>Costos</h2>
-      <p class="nota">Campaña eventual con origen propio: no entra en el CPL del núcleo de Gestión.</p>
-      <div class="kpis" id="kpis"></div>
-    </section>
-  </div>
-
-  <div class="grid g2b">
-    <section class="card">
       <h2>Embudo</h2>
       <p class="nota" id="nota-embudo"></p>
       <div class="fun" id="embudo"></div>
     </section>
-    <section class="card">
-      <h2>Gasto y leads por día</h2>
-      <p class="nota">Barras: gasto en ARS. Números arriba: leads del formulario según Meta.</p>
-      <div class="fig" id="diario"></div>
-    </section>
-  </div>
-
-  <div class="grid g2b">
-    <section class="card">
-      <h2>Por anuncio</h2>
-      <p class="nota">Los 4 tienen el mismo texto; cambia la placa. Prospectos según el UTM del CRM.</p>
-      <div class="scroll"><table class="stack" id="anuncios"></table></div>
-    </section>
-    <section class="card">
-      <h2>Por tipo de negocio</h2>
-      <p class="nota">Sobre prospectos del CRM (campo Tipo de negocio).</p>
-      <div class="scroll"><table class="stack" id="grupos"></table></div>
-    </section>
   </div>
 
   <section class="card" style="margin-top:16px">
-    <h2>Prospectos inactivos</h2>
-    <p class="nota">Etapa «Prospecto inactivo»: la base para planificar la reactivación.</p>
-    <div class="scroll"><table class="stack" id="inactivos"></table></div>
+    <h2>Costos</h2>
+    <p class="nota">Campaña eventual con origen propio: no entra en el CPL del núcleo de Gestión.</p>
+    <div class="kpis" id="kpis"></div>
   </section>
 
   <section class="card" style="margin-top:16px">
     <h2>Todos los prospectos</h2>
-    <p class="nota">Etapa del CRM y último paso de la secuencia de WhatsApp (último comentario «[Lead magnet]»).</p>
+    <p class="nota">Etapa del CRM y último paso de la secuencia de WhatsApp (último comentario «[Lead magnet]»). «Inactivos» es la base para planificar la reactivación.</p>
+    <div class="filtro" id="filtro"></div>
     <div class="scroll"><table class="stack" id="prospectos"></table></div>
   </section>
 
-  <section class="card" style="margin-top:16px">
-    <h2>Cómo se mide</h2>
-    <ul class="notas" id="notas"></ul>
-  </section>
+  <details class="solapa">
+    <summary><div>Anuncios y tipo de negocio<span>gasto por día, cada anuncio y casas de repuestos contra talleres</span></div></summary>
+    <div class="in">
+      <div class="grid g2b" style="margin-top:0">
+        <section class="card">
+          <h2>Gasto y leads por día</h2>
+          <p class="nota">Barras: gasto en ARS. Números arriba: leads del formulario según Meta.</p>
+          <div class="fig" id="diario"></div>
+        </section>
+        <section class="card">
+          <h2>Por anuncio</h2>
+          <p class="nota">Los 4 tienen el mismo texto; cambia la placa. «CRM»: prospectos según el UTM.</p>
+          <div class="scroll"><table class="stack" id="anuncios"></table></div>
+        </section>
+      </div>
+      <section class="card" style="margin-top:16px">
+        <h2>Por tipo de negocio</h2>
+        <p class="nota">Sobre prospectos del CRM (campo Tipo de negocio).</p>
+        <div class="scroll"><table class="stack" id="grupos"></table></div>
+      </section>
+    </div>
+  </details>
+
+  <details class="solapa">
+    <summary><div>Cómo se mide</div></summary>
+    <div class="in"><ul class="notas" id="notas"></ul></div>
+  </details>
 </div>
 
 <script>
@@ -178,7 +187,9 @@ document.getElementById("embudo").innerHTML = [
 const s = document.getElementById("diario");
 const dias = d.diario;
 const draw = () => {
-  const W = s.clientWidth, H = s.clientHeight, ml = 46, mr = 8, mt = 22, mb = 26;
+  const W = s.clientWidth, H = s.clientHeight;
+  if (!W || !H) return;
+  const ml = 46, mr = 8, mt = 22, mb = 26;
   const max = Math.max(...dias.map(x => x.gasto), 1), paso = Math.ceil(max / 3000) * 1000 || 1000;
   const tope = paso * 3, bw = (W - ml - mr) / dias.length, y = v => mt + (H - mt - mb) * (1 - v / tope);
   let g = "";
@@ -207,12 +218,17 @@ const etapaTag = p => `<span class="tag ${p.etapa_id === "CONVERTED" ? "good" : 
 const pasoTag = p => p.paso_actual ? `<span class="tag ${p.paso_actual === "demo" ? "good" : "blue"}">${esc(PASOS[p.paso_actual] || "Otro")}</span>` : `<span class="tag warn">Antes de la secuencia</span>`;
 const cab = `<thead><tr><th>Prospecto</th><th>Negocio</th><th>Tipo de negocio</th><th>Anuncio</th><th class="r">Entró</th>`;
 const celdas = p => `<td data-l="Prospecto"><b>${esc(p.nombre || "#" + p.id)}</b><br><span class="meta">#${esc(p.id)}</span></td><td data-l="Negocio">${esc(p.negocio)}</td><td data-l="Tipo">${esc(p.tipo)}</td><td data-l="Anuncio">${esc(p.anuncio.replace("CalcFiado-", ""))}</td><td class="r" data-l="Entró">${esc(fecha(p.fecha))}</td>`;
-const inact = P.filter(p => p.etapa_id === "UC_LG671J");
-document.getElementById("inactivos").innerHTML = inact.length
-  ? cab + `</tr></thead><tbody>` + inact.map(p => `<tr>${celdas(p)}</tr>`).join("") + `</tbody>`
-  : `<tbody><tr><td>Ningún prospecto inactivo por ahora.</td></tr></tbody>`;
-document.getElementById("prospectos").innerHTML = cab + `<th>Etapa</th><th>Secuencia</th><th class="r">Llamadas</th></tr></thead><tbody>` +
-  P.slice().reverse().map(p => `<tr>${celdas(p)}<td data-l="Etapa">${etapaTag(p)}</td><td data-l="Secuencia">${pasoTag(p)}</td><td class="r" data-l="Llamadas">${p.llamar_hechas}/${p.llamar_creadas}</td></tr>`).join("") + `</tbody>`;
+const modos = [["todos", "Todos", P], ["inactivos", "Inactivos", P.filter(p => p.etapa_id === "UC_LG671J")]];
+const pintar = modo => {
+  const lista = modos.find(m => m[0] === modo)[2];
+  document.getElementById("filtro").innerHTML = modos.map(([k, l, xs]) =>
+    `<button type="button" data-k="${k}" aria-pressed="${k === modo}">${l} (${xs.length})</button>`).join("");
+  document.getElementById("prospectos").innerHTML = cab + `<th>Etapa</th><th>Secuencia</th><th class="r">Llamadas</th></tr></thead><tbody>` +
+    (lista.length ? lista.slice().reverse().map(p => `<tr>${celdas(p)}<td data-l="Etapa">${etapaTag(p)}</td><td data-l="Secuencia">${pasoTag(p)}</td><td class="r" data-l="Llamadas">${p.llamar_hechas}/${p.llamar_creadas}</td></tr>`).join("")
+      : `<tr><td colspan="8">Ningún prospecto en esta lista por ahora.</td></tr>`) + `</tbody>`;
+};
+document.getElementById("filtro").addEventListener("click", e => { const b = e.target.closest("button"); if (b) pintar(b.dataset.k); });
+pintar("todos");
 
 const notas = [
   `Leads de Meta: formularios enviados según Meta (resultados «Leads (form)»), del 25/11 a ayer. El avance hacia los ${d.objetivo} se cuenta sobre ellos, no sobre prospectos.`,
