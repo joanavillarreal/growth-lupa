@@ -65,13 +65,19 @@ Yamila y Vent. **Solo lectura**: nunca se escribe en ella. Reemplaza los pasos 1
    start_time, lead]`) en `$C/meta-<slug>-campana.json` y sus conjuntos (`level: adset`,
    filtro `campaign.id`, `fields: [id, name, campaign_id, amount_spent, effective_status, lead]`)
    en `$C/meta-<slug>-conjuntos.json`, tal cual (regla 9).
-3. `python3 cursos/monitoreo.py medir-workshop <slug> --agenda $C/agenda-<slug> --meta
-   $C/meta-<slug>-campana.json --meta-conjuntos $C/meta-<slug>-conjuntos.json`.
+3. Si tiene `source_id`: `python3 cursos/scripts/bitrix.py origen <source_id> --json
+   $C/<slug>-bitrix.json`, como en los webinars.
+4. `python3 cursos/monitoreo.py medir-workshop <slug> --agenda $C/agenda-<slug> --meta
+   $C/meta-<slug>-campana.json --meta-conjuntos $C/meta-<slug>-conjuntos.json
+   [--bitrix $C/<slug>-bitrix.json]`.
 
 Se mide por grupo (cada documento de `workshops` es una fecha) y acumulado. Inscriptos = no
 clientes (`cliente` distinto de true y sin `aConfirmar`); los clientes y los «a confirmar» se
 cuentan aparte. Mientras no exista el origen en Bitrix (`source_id: null`), **derivaciones y
-cierres van `null` (PENDIENTE)**: no se estiman. «Derivados» de la agenda se muestra aparte,
+cierres van `null` (PENDIENTE)**: no se estiman. Con origen, se cuentan por origen; como no hay
+n8n, los anotados se cargan a mano y el origen puede dar 0 aunque haya anotados (no es «no hubo
+anotados»). Los que ya estaban en Bitrix no cambian de origen (se comenta su negociación) y no
+entran en ese conteo. «Derivados» de la agenda se muestra aparte,
 aclarado como marcado a mano. Los que llegan por el anuncio a WhatsApp no figuran en los leads
 del formulario de Meta: solo en la agenda (origen «Meta · WhatsApp»). Si falta `ArtifactData`
 o la lectura falla, el workshop no se mide y queda como estaba (como una planilla que no abre).

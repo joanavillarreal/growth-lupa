@@ -76,3 +76,12 @@ es alerta se anota acá, con fecha y evento.)_
   - La campaña ya tenía un segundo conjunto activo, «Conjunto 2 - WhatsApp - Publico probado»
     (120255656523380427), con $ 3.969,27, que no vino en el alta. Su gasto entra en la inversión
     de la campaña; no lo sumé a `meta.conjuntos` hasta que Vent o Turbo lo confirmen.
+- 01/12, segundo pedido de Vent: origen en Bitrix «Workshop IA Casas de Repuestos», SOURCE_ID
+  UC_TI2G28 (verificado en crm.status.list ese día), creado el 01/12 y único para toda la serie.
+  No hay n8n: los anotados nuevos se cargan a mano con ese origen y quién los carga está
+  PENDIENTE. Mientras no se cargue ninguno, el origen da 0 prospectos: **no leerlo como «no hubo
+  anotados»** (los anotados están en la agenda). A los que ya estaban en Bitrix no se les cambia
+  el origen: se les comenta la negociación, y en la agenda cuentan como reactivación. El primero
+  es la negociación 28792 (por el formulario, no cliente, con negociación abierta de Luciana
+  Canteli), comentada el 01/12. Esos no entran en las derivaciones por origen. Al 01/12 el origen
+  tenía 0 prospectos y 0 negociaciones.

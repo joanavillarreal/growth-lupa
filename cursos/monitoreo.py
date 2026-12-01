@@ -21,7 +21,8 @@ Uso:
       Lo mismo para un workshop (tipo: workshop), que no tiene planilla: lee la «Agenda de
       workshops» (ArtifactData list con out_dir=DIR: DIR/workshops/*.json y
       DIR/personas/*.json). Mide por grupo (una fecha por grupo) y acumulado. Los clientes se
-      cuentan aparte. Sin origen en Bitrix, derivaciones y cierres van null (PENDIENTE).
+      cuentan aparte. Con `source_id`, pasar --bitrix (bitrix.py origen --json); sin él,
+      derivaciones y cierres van null (PENDIENTE).
 
   python3 cursos/monitoreo.py resumen [--fecha AAAA-MM-DD]
       Junta los resúmenes del día: el JSON para `parte.py cursos --datos` y las
@@ -461,7 +462,7 @@ def _entidades(ruta):
         sys.exit(f"meta: el crudo {ruta} no abre o no trae ad_entities ({e})")
 
 
-def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos, fecha):
+def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos, fecha, bitrix=None):
     st = estado(cfg, fecha)
     meta_cfg = cfg.get("meta") or {}
 
@@ -534,6 +535,13 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
         "meta_leads": meta_leads,          # leads del formulario según Meta (todos, clientes incluidos)
         "derivaciones": None, "cierres": None,   # PENDIENTE: sin origen en Bitrix no se miden
     }
+    if bitrix is not None:
+        # Por origen: solo los cargados con el origen del workshop. Los que ya estaban en Bitrix
+        # no cambian de origen (se les comenta la negociación): no se cuentan acá.
+        stats.update({"derivaciones": bitrix["derivaciones"], "cierres": bitrix["cierres"],
+                      "prospectos_abiertos": bitrix["prospectos_abiertos"],
+                      "leads_prospecto": bitrix["prospectos"],
+                      "leads_negociacion": bitrix["negociaciones"]})
 
     # ---- alertas: solo lo que se puede afirmar con lo leído
     alertas = []
@@ -572,6 +580,7 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
 
     pend = [n for n, v in (("objetivos", cfg.get("objetivos")), ("apertura", cfg.get("apertura")),
                            ("origen en Bitrix", cfg.get("source_id")),
+                           ("quién carga los anotados en Bitrix", cfg.get("carga_bitrix")),
                            ("anuncio a WhatsApp", meta_cfg.get("whatsapp"))) if not v]
     pend += [f"hora del {g['fecha']}" for g in grupos if not g["hora"]]
 
@@ -584,7 +593,9 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
         "stats": stats, "grupos": grupos, "por_origen": dict(origenes),
         "inversion_total": inversion, "inversion_detalle": detalle,
         "signups_por_dia": signups, "pendientes": pend, "ritmo": None,
+        "etapas_crm": bitrix["etapas_crm"] if bitrix else None,
         "alertas": alertas, "linea": linea,
+        "origen_crm": cfg.get("origen_crm"), "origen_source_id": cfg.get("source_id"),
     }
 
 
@@ -601,7 +612,9 @@ def aplicar_workshop(slug, r):
             cambios.append(f"inversion_total: {d.get('inversion_total')} → {r['inversion_total']}")
         d["inversion_total"] = r["inversion_total"]
         d["inversion_detalle"] = r["inversion_detalle"]
-    for k in ("grupos", "por_origen", "signups_por_dia", "pendientes"):
+    d["origen_crm"] = r.get("origen_crm")
+    d["origen_source_id"] = r.get("origen_source_id")
+    for k in ("grupos", "por_origen", "signups_por_dia", "pendientes", "etapas_crm"):
         if d.get(k) != r[k]:
             cambios.append(f"{k}: actualizado")
         d[k] = r[k]
@@ -619,8 +632,13 @@ def tarjeta_workshop(r):
         l.append(f"  {g['fecha']} {g['hora'] or '[hora PENDIENTE]'} · cupo {g['cupo']} · anotados {g['anotados']}"
                  f" · confirmaron {g['confirmaron']} · asistieron {g['asistieron']} · no vinieron {g['no_vinieron']}"
                  f" · derivados (agenda) {g['derivados_agenda']}")
-    l.append("Derivaciones   PENDIENTE (sin origen en Bitrix) · cierres PENDIENTE"
-             f" · derivados según la agenda {s['derivados_agenda']}")
+    if s["derivaciones"] is None:
+        l.append("Derivaciones   PENDIENTE (sin origen en Bitrix) · cierres PENDIENTE"
+                 f" · derivados según la agenda {s['derivados_agenda']}")
+    else:
+        l.append(f"Bitrix         con el origen: prospectos {s['leads_prospecto']} · negociaciones "
+                 f"{s['leads_negociacion']} · derivaciones {s['derivaciones']} · cierres {s['cierres']}"
+                 f" · derivados según la agenda {s['derivados_agenda']}")
     if r["inversion_total"] is not None:
         l.append(f"Pauta Meta     {plata(r['inversion_total'])} · {s['meta_leads']} lead(s) del formulario")
         for c in r["inversion_detalle"] or []:
@@ -640,7 +658,17 @@ def cmd_medir_workshop(args):
     if cfg.get("tipo") != "workshop":
         sys.exit(f"{args.slug} no es un workshop: usar `medir`")
     workshops, personas = leer_agenda(args.agenda)
-    r = medir_workshop(args.slug, cfg, workshops, personas, args.meta, args.meta_conjuntos, fecha)
+    bitrix = None
+    if cfg.get("source_id"):
+        if not args.bitrix:
+            sys.exit(f"{args.slug} tiene origen en Bitrix ({cfg['source_id']}): pasar --bitrix")
+        try:
+            bitrix = json.loads(Path(args.bitrix).read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as e:
+            sys.exit(f"bitrix: el resumen no abre ({e})")
+        if bitrix.get("source_id") != cfg["source_id"]:
+            sys.exit(f"bitrix: el resumen es de {bitrix.get('source_id')}, no de {cfg['source_id']}")
+    r = medir_workshop(args.slug, cfg, workshops, personas, args.meta, args.meta_conjuntos, fecha, bitrix)
     r["cambios"] = aplicar_workshop(args.slug, r)
     salida = CURSOS / "datos" / fecha.isoformat() / f"{args.slug}.json"
     salida.parent.mkdir(parents=True, exist_ok=True)
@@ -667,6 +695,7 @@ def main():
     w.add_argument("--agenda", required=True, type=Path)
     w.add_argument("--meta", type=Path)
     w.add_argument("--meta-conjuntos", type=Path)
+    w.add_argument("--bitrix", type=Path)
     w.add_argument("--fecha", type=dt.date.fromisoformat)
     r = sub.add_parser("resumen")
     r.add_argument("--fecha", type=dt.date.fromisoformat)

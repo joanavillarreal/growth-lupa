@@ -18,8 +18,8 @@
   "descripcion": "Workshop gratis para casas de repuestos que todavía no son clientes de Boxer. Grupos de hasta 10 personas, un encuentro de 1 hora y media por grupo, los martes. Después de cada encuentro, una semana de consultas por WhatsApp con Joana Villarreal y Yamila Sampedro. Los clientes no entran: se los suma a las capacitaciones exclusivas para clientes.",
   "registro_url": "https://claude.ai/artifact/LQ33amZpqjkgV3aafku1aE",
   "sheet_url": "",
-  "origen_crm": null,
-  "origen_source_id": null,
+  "origen_crm": "Workshop IA Casas de Repuestos",
+  "origen_source_id": "UC_TI2G28",
   "inversion_total": 11349.97,
   "inversion_moneda": "$",
   "inversion_detalle": [
@@ -62,8 +62,11 @@
     "derivados_agenda": 0,
     "en_bitrix_agenda": 0,
     "meta_leads": 2,
-    "derivaciones": null,
-    "cierres": null
+    "derivaciones": 0,
+    "cierres": 0,
+    "prospectos_abiertos": 0,
+    "leads_prospecto": 0,
+    "leads_negociacion": 0
   },
   "grupos": [
     {
@@ -121,7 +124,7 @@
   "pendientes": [
     "objetivos",
     "apertura",
-    "origen en Bitrix",
+    "quién carga los anotados en Bitrix",
     "anuncio a WhatsApp",
     "hora del 2026-12-15"
   ],
@@ -132,5 +135,6 @@
       "acumulado": 1
     }
   ],
-  "agenda": []
+  "agenda": [],
+  "etapas_crm": []
 }

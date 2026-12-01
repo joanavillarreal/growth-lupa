@@ -133,8 +133,12 @@ eventos:
       url: https://claude.ai/artifact/LQ33amZpqjkgV3aafku1aE
       colecciones: [workshops, personas]
     planilla: null                     # no hay planilla (el registro es la agenda)
-    origen_crm: null                   # PENDIENTE: el origen en Bitrix todavía no se creó
-    source_id: null                    # PENDIENTE; sin él, derivaciones y cierres van PENDIENTE
+    origen_crm: "Workshop IA Casas de Repuestos"   # Vent, 01/12/2026: uno solo para toda la serie
+    source_id: UC_TI2G28               # verificado en crm.status.list el 01/12/2026
+    carga_bitrix: null                 # PENDIENTE quién carga a mano los anotados (no hay n8n). Hasta que
+                                       # se cargue alguno, el origen da 0: no es «no hubo anotados».
+                                       # Los que ya estaban en Bitrix no cambian de origen: se comenta
+                                       # su negociación (la 1ª, la 28792, el 01/12) y no se cuentan acá.
     meta:
       cuenta: "725901852075382"
       campanas:
