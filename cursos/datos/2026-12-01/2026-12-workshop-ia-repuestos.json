@@ -22,6 +22,9 @@
     "no_vinieron": 0,
     "sin_confirmar": 1,
     "derivados_agenda": 0,
+    "reactivaciones": 1,
+    "nuevos": 0,
+    "sin_dato_existente": 0,
     "en_bitrix_agenda": 0,
     "meta_leads": 2,
     "derivaciones": 0,
@@ -45,6 +48,9 @@
       "no_vinieron": 0,
       "sin_confirmar": 0,
       "derivados_agenda": 0,
+      "reactivaciones": 0,
+      "nuevos": 0,
+      "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     },
     {
@@ -61,6 +67,9 @@
       "no_vinieron": 0,
       "sin_confirmar": 0,
       "derivados_agenda": 0,
+      "reactivaciones": 0,
+      "nuevos": 0,
+      "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     },
     {
@@ -77,26 +86,29 @@
       "no_vinieron": 0,
       "sin_confirmar": 0,
       "derivados_agenda": 0,
+      "reactivaciones": 0,
+      "nuevos": 0,
+      "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     }
   ],
   "por_origen": {
     "Meta · formulario": 1
   },
-  "inversion_total": 11349.97,
+  "inversion_total": 11405.54,
   "inversion_detalle": [
     {
       "id": "120255656523380427",
       "nombre": "Conjunto 2 - WhatsApp - Publico probado",
-      "gasto": 3969.27,
+      "gasto": 3997.19,
       "leads": 0,
       "estado": "ACTIVE",
-      "canal": null
+      "canal": "whatsapp"
     },
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 7380.7,
+      "gasto": 7408.35,
       "leads": 2,
       "estado": "ACTIVE",
       "canal": "formulario"
@@ -113,7 +125,6 @@
     "objetivos",
     "apertura",
     "quién carga los anotados en Bitrix",
-    "anuncio a WhatsApp",
     "hora del 2026-12-15"
   ],
   "ritmo": null,
@@ -122,19 +133,17 @@
     "1 anotado(s) sin fecha de workshop asignada en la agenda",
     "grupo del 2026-12-15: sin hora en la agenda",
     "2 cliente(s) sin avisar de las capacitaciones para clientes",
-    "Meta cuenta 2 lead(s) del formulario y la agenda tiene 1 con origen «Meta · formulario» (clientes incluidos)",
-    "la campaña tiene un conjunto que no está en el alta: «Conjunto 2 - WhatsApp - Publico probado» (120255656523380427, ACTIVE), $ 3.969,27; su gasto entra en la inversión de la campaña"
+    "Meta cuenta 2 lead(s) del formulario y la agenda tiene 1 con origen «Meta · formulario» (clientes incluidos)"
   ],
-  "linea": "1 inscripto(s) no clientes (1 sin fecha), 2 cliente(s) aparte, Meta $ 11.349,97 y 2 lead(s) del formulario",
+  "linea": "1 inscripto(s) no clientes (1 sin fecha), 2 cliente(s) aparte, Meta $ 11.405,54 y 2 lead(s) del formulario",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
   "cambios": [
-    "derivaciones: None → 0",
-    "cierres: None → 0",
-    "prospectos_abiertos: None → 0",
-    "leads_prospecto: None → 0",
-    "leads_negociacion: None → 0",
-    "pendientes: actualizado",
-    "etapas_crm: actualizado"
+    "reactivaciones: None → 1",
+    "nuevos: None → 0",
+    "sin_dato_existente: None → 0",
+    "inversion_total: 11349.97 → 11405.54",
+    "grupos: actualizado",
+    "pendientes: actualizado"
   ]
 }

@@ -85,3 +85,14 @@ es alerta se anota acá, con fecha y evento.)_
   es la negociación 28792 (por el formulario, no cliente, con negociación abierta de Luciana
   Canteli), comentada el 01/12. Esos no entran en las derivaciones por origen. Al 01/12 el origen
   tenía 0 prospectos y 0 negociaciones.
+- 01/12, tercer pedido de Vent (respuestas a lo abierto):
+  - El conjunto «Conjunto 2 - WhatsApp - Publico probado» (120255656523380427) y su anuncio «Nuevo
+    anuncio de Clientes potenciales» (120255656917420427, nombre genérico de Meta) son el anuncio a
+    WhatsApp del workshop. Verificados en Meta el 01/12 (activos, $ 3.997,19). Se cuentan los dos
+    conjuntos de la campaña y nada más. Si renombran el anuncio, avisa Vent.
+  - La clienta de «Contacto de Joana» la cargó Joana a las 11:53 del 01/12: es legítima, llegó
+    después del pedido. Es cliente: va aparte aunque figure «En espera».
+  - 2 leads en Meta y 1 en la agenda: Joana bajó el CSV cuando había uno solo; el segundo está
+    PENDIENTE de carga en la agenda (no es un error). La alerta sigue hasta que se cargue.
+  - La agenda tiene un campo nuevo, `existente` («Ya estaba en Bitrix (reactivación)»). Entre los
+    no clientes: true = reactivación, false = nuevo. Los clientes no cuentan como reactivación.

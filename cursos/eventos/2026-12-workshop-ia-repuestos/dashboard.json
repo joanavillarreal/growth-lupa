@@ -20,21 +20,21 @@
   "sheet_url": "",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
-  "inversion_total": 11349.97,
+  "inversion_total": 11405.54,
   "inversion_moneda": "$",
   "inversion_detalle": [
     {
       "id": "120255656523380427",
       "nombre": "Conjunto 2 - WhatsApp - Publico probado",
-      "gasto": 3969.27,
+      "gasto": 3997.19,
       "leads": 0,
       "estado": "ACTIVE",
-      "canal": null
+      "canal": "whatsapp"
     },
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 7380.7,
+      "gasto": 7408.35,
       "leads": 2,
       "estado": "ACTIVE",
       "canal": "formulario"
@@ -66,7 +66,10 @@
     "cierres": 0,
     "prospectos_abiertos": 0,
     "leads_prospecto": 0,
-    "leads_negociacion": 0
+    "leads_negociacion": 0,
+    "reactivaciones": 1,
+    "nuevos": 0,
+    "sin_dato_existente": 0
   },
   "grupos": [
     {
@@ -83,6 +86,9 @@
       "no_vinieron": 0,
       "sin_confirmar": 0,
       "derivados_agenda": 0,
+      "reactivaciones": 0,
+      "nuevos": 0,
+      "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     },
     {
@@ -99,6 +105,9 @@
       "no_vinieron": 0,
       "sin_confirmar": 0,
       "derivados_agenda": 0,
+      "reactivaciones": 0,
+      "nuevos": 0,
+      "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     },
     {
@@ -115,6 +124,9 @@
       "no_vinieron": 0,
       "sin_confirmar": 0,
       "derivados_agenda": 0,
+      "reactivaciones": 0,
+      "nuevos": 0,
+      "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     }
   ],
@@ -125,7 +137,6 @@
     "objetivos",
     "apertura",
     "quién carga los anotados en Bitrix",
-    "anuncio a WhatsApp",
     "hora del 2026-12-15"
   ],
   "signups_por_dia": [

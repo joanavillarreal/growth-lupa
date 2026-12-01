@@ -478,6 +478,10 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
             "se_bajaron": est.get("Se bajó", 0), "asistieron": est.get("Asistió", 0),
             "no_vinieron": est.get("No vino", 0), "sin_confirmar": est.get("Anotado", 0),
             "derivados_agenda": sum(1 for p in lista if p.get("derivado")),
+            # `existente` (agenda, desde el 01/12): ya estaba en Bitrix = reactivación
+            "reactivaciones": sum(1 for p in lista if p.get("existente") is True),
+            "nuevos": sum(1 for p in lista if p.get("existente") is False),
+            "sin_dato_existente": sum(1 for p in lista if "existente" not in p),
             "en_bitrix_agenda": sum(1 for p in lista if p.get("bitrix")),
         }
 
@@ -570,6 +574,9 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
     if meta_leads is not None and meta_leads != form_agenda:
         alertas.append(f"Meta cuenta {meta_leads} lead(s) del formulario y la agenda tiene {form_agenda} "
                        "con origen «Meta · formulario» (clientes incluidos)")
+    if stats["sin_dato_existente"]:
+        alertas.append(f"{stats['sin_dato_existente']} inscripto(s) sin «existente» en la agenda: "
+                       "no se sabe si son datos nuevos o reactivaciones")
     for c in conjuntos_fuera:
         alertas.append(f"la campaña tiene un conjunto que no está en el alta: «{c['nombre']}» ({c['id']}, "
                        f"{c['estado']}), {plata(c['gasto'])}; su gasto entra en la inversión de la campaña")
@@ -627,6 +634,7 @@ def tarjeta_workshop(r):
     l = [f"{r['nombre']} · workshop · {len(r['grupos'])} grupos ({r['estado']})",
          f"Inscriptos     {s['total']} no clientes · confirmaron {s['confirmaron']} · en espera {s['en_espera']}"
          f" · se bajaron {s['se_bajaron']} · sin fecha {s['sin_grupo']}",
+         f"Nuevos/react.  nuevos {s['nuevos']} · reactivaciones {s['reactivaciones']} · sin dato {s['sin_dato_existente']}",
          f"Clientes       {s['clientes']} aparte (sin avisar {s['clientes_sin_avisar']}) · a confirmar {s['a_confirmar']}"]
     for g in r["grupos"]:
         l.append(f"  {g['fecha']} {g['hora'] or '[hora PENDIENTE]'} · cupo {g['cupo']} · anotados {g['anotados']}"

@@ -1252,7 +1252,8 @@ function drawWorkshop(c) {
   const t = (label, num, note) => `<div class="tile"><div class="tile-label">${label}</div>
     <div class="tile-num">${num}</div>${note ? `<div class="tile-note">${note}</div>` : ''}</div>`;
   document.getElementById('tiles').innerHTML = [
-    t('Inscriptos', s.total, 'no clientes'),
+    t('Inscriptos', s.total, s.reactivaciones == null ? 'no clientes'
+      : `no clientes · ${s.nuevos} nuevo${s.nuevos === 1 ? '' : 's'}, ${s.reactivaciones} reactivaci${s.reactivaciones === 1 ? 'ón' : 'ones'}${s.sin_dato_existente ? `, ${s.sin_dato_existente} sin dato` : ''}`),
     t('Confirmaron', s.confirmaron, s.total ? `${s.confirmaron} de ${s.total}` : ''),
     t('Asistieron', s.asistieron, s.asistieron + s.no_vinieron ? `${s.no_vinieron} no vinieron` : 'Se carga después de cada grupo'),
     t('Clientes (aparte)', s.clientes, `van a las capacitaciones para clientes · ${s.clientes_sin_avisar} sin avisar`),

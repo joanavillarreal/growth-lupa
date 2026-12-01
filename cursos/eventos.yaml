@@ -143,9 +143,11 @@ eventos:
       cuenta: "725901852075382"
       campanas:
         - {id: "120255656510910427", nombre: "JY | Workshop IA Casas de Repuestos (AGENTE META)"}
-      conjuntos:
+      conjuntos:                       # Vent, 01/12: se cuentan los dos conjuntos de la campaña y nada más
         - {id: "120255656522700427", nombre: "Conjunto 1 - Formulario - Publico probado", canal: formulario}
+        - {id: "120255656523380427", nombre: "Conjunto 2 - WhatsApp - Publico probado", canal: whatsapp}
       anuncios:
         - {id: "120255656860970427", nombre: "Form | Placa | Workshop IA | v1 | 2026-12", canal: formulario}
+        - {id: "120255656917420427", nombre: "Nuevo anuncio de Clientes potenciales", canal: whatsapp}  # nombre genérico de Meta
       formulario: {id: "983399858186341", nombre: "Workshop IA Repuestos - v1 - 2026-12"}
-      whatsapp: null                   # PENDIENTE: el anuncio a WhatsApp lo arma Turbo con Joana
+      whatsapp: {conjunto: "120255656523380427", anuncio: "120255656917420427"}   # Vent, 01/12; verificado en Meta
