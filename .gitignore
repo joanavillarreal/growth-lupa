@@ -14,3 +14,7 @@ meta/datos/crm/**/*-raw.csv
 # Cursos: las respuestas de las planillas de inscriptos traen nombres, teléfonos y emails.
 # Se guardan tal cual vinieron (regla 9) pero no se commitean: la base vive en Drive.
 cursos/datos/crudos/
+
+# Lead magnet: crudos de Bitrix y el panel armado traen nombres y empresas. El panel vive en su artefacto.
+leadmagnet/crudos/
+leadmagnet/panel/index.html

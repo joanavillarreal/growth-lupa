@@ -1,0 +1,227 @@
+<title>Lead Magnet Fiado</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE trabajo: tablero para Joana y el equipo de adquisición
+   IDEA el Monitor de Growth en modo claro: tarjetas blancas, reglas finas, un azul que manda
+   PICTURE la grilla de 50 casilleros de la roca, uno por lead del formulario, al lado del embudo
+   COLOUR fondo #f4f6fb, tarjetas blancas, tinta #0f1729, azul #2463eb, verde y rojo solo para estados
+   TYPE Plus Jakarta Sans (la del Monitor)
+   LAYOUT laptop: título arriba; grilla 50 + cifras en dos columnas; embudo y diario lado a lado; tablas abajo. Teléfono: una columna */
+:root{color-scheme:light;--bg:#f4f6fb;--card:#fff;--soft:#f7f9fc;--line:#e9edf4;--line-2:#dce2ec;--ink:#0f1729;--ink-2:#5f6b7f;--ink-3:#98a2b3;--blue:#2463eb;--blue-2:#5b8cff;--blue-soft:#eaf0ff;--good:#16a34a;--good-bg:#e7f7ed;--bad:#dc2626;--bad-bg:#fdecec;--warn:#c2680a;--warn-bg:#fdf1e2;--flat-bg:#eef1f6;--shadow:0 1px 2px rgba(16,24,40,.04),0 4px 14px rgba(16,24,40,.04);--r:16px;--f:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:15px/1.55 var(--f);overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding-block:28px 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 8px;font-weight:800}
+h2{font-size:18px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--ink-2);margin:0 0 4px;max-width:70ch;font-size:16px}
+.meta{color:var(--ink-3);font-size:13px;margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:20px}
+.card p.nota{color:var(--ink-2);font-size:13px;margin:4px 0 14px}
+.grid{display:grid;gap:16px;margin-top:16px}
+.g2{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.g2b{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:820px){.g2,.g2b{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(44px,6vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.big small{font-size:22px;color:var(--ink-3);font-weight:600;letter-spacing:0}
+.roca{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:18px 0 10px}
+.roca i{aspect-ratio:1;border-radius:6px;background:var(--flat-bg);border:1px solid var(--line)}
+.roca i.on{background:var(--blue);border-color:var(--blue)}
+.roca i.crm{box-shadow:inset 0 0 0 3px #fff}
+.ley{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink-2)}
+.ley b{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px;background:var(--blue)}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kpi{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi .l{font-size:13px;color:var(--ink-2)}
+.kpi .v{font-size:26px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;line-height:1.2}
+.kpi .d{font-size:12.5px;color:var(--ink-3)}
+.kpi.par{background:var(--blue-soft);border-color:#d3e0ff}
+.fun{display:grid;grid-template-columns:minmax(9em,auto) minmax(0,1fr) 3em;gap:8px 12px;align-items:center;font-size:14px}
+.fun .bar{height:22px;background:var(--flat-bg);border-radius:6px;overflow:hidden}
+.fun .bar span{display:block;height:100%;background:var(--blue);border-radius:6px}
+.fun .bar span.alt{background:var(--blue-2)}
+.fun .bar span.ok{background:var(--good)}
+.fun .bar span.no{background:#c3ccd9}
+.fun .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.fun .sep{grid-column:1/-1;border-top:1px dashed var(--line-2);margin:2px 0}
+.fig{position:relative;min-height:340px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:12.5px var(--f);fill:var(--ink-2);paint-order:stroke;stroke:#fff;stroke-width:4px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-weight:600;color:var(--ink-2);text-align:left;font-size:13px;border-bottom:1px solid var(--line-2);padding:8px 8px}
+td{border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--flat-bg);color:var(--ink-2);white-space:nowrap}
+.tag.bad{background:var(--bad-bg);color:var(--bad)}
+.tag.good{background:var(--good-bg);color:var(--good)}
+.tag.blue{background:var(--blue-soft);color:var(--blue)}
+.tag.warn{background:var(--warn-bg);color:var(--warn)}
+.falta{color:var(--warn);font-weight:600}
+ul.notas{margin:0;padding-left:18px;color:var(--ink-2);font-size:14px}
+ul.notas li{margin:4px 0}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--ink-3);text-align:left}}
+</style>
+
+<div class="wrap">
+  <h1>Lead magnet · Calculadora de fiado</h1>
+  <p class="sub" id="hallazgo"></p>
+  <p class="meta" id="pie"></p>
+
+  <div class="grid g2">
+    <section class="card">
+      <h2>Avance hacia la roca</h2>
+      <div class="big" id="avance"></div>
+      <div class="roca" id="roca" aria-label="50 casilleros, uno por lead"></div>
+      <div class="ley"><span><b></b>Lead del formulario de Meta</span><span><b style="background:var(--flat-bg);border:1px solid var(--line)"></b>Falta</span></div>
+    </section>
+    <section class="card">
+      <h2>Costos</h2>
+      <p class="nota">Campaña eventual con origen propio: no entra en el CPL del núcleo de Gestión.</p>
+      <div class="kpis" id="kpis"></div>
+    </section>
+  </div>
+
+  <div class="grid g2b">
+    <section class="card">
+      <h2>Embudo</h2>
+      <p class="nota" id="nota-embudo"></p>
+      <div class="fun" id="embudo"></div>
+    </section>
+    <section class="card">
+      <h2>Gasto y leads por día</h2>
+      <p class="nota">Barras: gasto en ARS. Números arriba: leads del formulario según Meta.</p>
+      <div class="fig" id="diario"></div>
+    </section>
+  </div>
+
+  <div class="grid g2b">
+    <section class="card">
+      <h2>Por anuncio</h2>
+      <p class="nota">Los 4 tienen el mismo texto; cambia la placa. Prospectos según el UTM del CRM.</p>
+      <div class="scroll"><table class="stack" id="anuncios"></table></div>
+    </section>
+    <section class="card">
+      <h2>Por tipo de negocio</h2>
+      <p class="nota">Sobre prospectos del CRM (campo Tipo de negocio).</p>
+      <div class="scroll"><table class="stack" id="grupos"></table></div>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Prospectos inactivos</h2>
+    <p class="nota">Etapa «Prospecto inactivo»: la base para planificar la reactivación.</p>
+    <div class="scroll"><table class="stack" id="inactivos"></table></div>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Todos los prospectos</h2>
+    <p class="nota">Etapa del CRM y último paso de la secuencia de WhatsApp (último comentario «[Lead magnet]»).</p>
+    <div class="scroll"><table class="stack" id="prospectos"></table></div>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Cómo se mide</h2>
+    <ul class="notas" id="notas"></ul>
+  </section>
+</div>
+
+<script>
+{
+const D = /*DATOS*/null;
+const d = D.datos, P = D.prospectos, PASOS = D.pasos;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ars = v => v == null ? "—" : "$" + Math.round(v).toLocaleString("es-AR");
+const pct = v => v == null ? "—" : v.toLocaleString("es-AR", {maximumFractionDigits: 1}) + "%";
+const fecha = s => { const [y, m, dd] = s.slice(0, 10).split("-"); return dd + "/" + m; };
+const E = d.embudo;
+
+document.getElementById("hallazgo").textContent =
+  `${d.leads_meta} de ${d.objetivo} leads en ${d.diario.filter(x => x.gasto > 0).length} días de pauta, a ${ars(d.cpl_meta)} cada uno según Meta. ` +
+  `${d.prospectos} llegaron al CRM; ${E.demo} pidieron la demo y ${E.derivados} se derivaron.`;
+document.getElementById("pie").textContent =
+  `Meta del 25/11 al ${fecha(d.meta_hasta)} (guardia del ${fecha(d.guardia)}) · CRM al ${fecha(d.fecha)} · origen Lead Magnet desde el 25/11/2026`;
+
+document.getElementById("avance").innerHTML = `${d.leads_meta}<small> / ${d.objetivo} leads · ${pct(100 * d.leads_meta / d.objetivo)}</small>`;
+document.getElementById("roca").innerHTML = Array.from({length: d.objetivo}, (_, i) => `<i class="${i < d.leads_meta ? "on" : ""}"></i>`).join("");
+
+const K = [
+  ["Gasto", ars(d.gasto), `${d.clics} clics al anuncio`, true],
+  ["Clics → formulario", pct(d.ctr_form), `${d.leads_meta} formularios de ${d.clics} clics`],
+  ["CPL Meta", ars(d.cpl_meta), `gasto / ${d.leads_meta} leads de Meta`, true],
+  ["CPL real", ars(d.cpl_real), `gasto / ${d.prospectos} prospectos del CRM`, true],
+  ["Costo por «quiere demo»", ars(d.costo_demo), `${E.demo} tocaron «Quiero ver la demo»`],
+  ["Costo por derivado", ars(d.costo_derivado), `${E.derivados} derivados (Convertido)`],
+];
+document.getElementById("kpis").innerHTML = K.map(([l, v, s, par]) =>
+  `<div class="kpi${par ? " par" : ""}"><div class="l">${esc(l)}</div><div class="v">${esc(v)}</div><div class="d">${esc(s)}</div></div>`).join("");
+
+document.getElementById("nota-embudo").textContent =
+  `${d.en_secuencia} de ${d.prospectos} prospectos ya tienen pasos de la secuencia. Los primeros 4 (26/11 al 30/11) entraron antes de que existiera.`;
+const top = Math.max(E.leads_meta, E.prospectos, 1);
+const fila = (l, n, cls = "") => `<span>${esc(l)}</span><div class="bar"><span class="${cls}" style="width:${100 * n / top}%"></span></div><span class="n">${n}</span>`;
+document.getElementById("embudo").innerHTML = [
+  fila("Leads de Meta", E.leads_meta), fila("Prospectos en el CRM", E.prospectos),
+  `<div class="sep"></div>`,
+  fila("Mensaje 1", E.m1, "alt"), fila("Mensaje 2", E.m2, "alt"), fila("Mensaje 3", E.m3, "alt"),
+  `<div class="sep"></div>`,
+  fila("Quiere ver la demo", E.demo, "ok"), fila("Ahora no", E.ahora_no, "no"), fila("Sin respuesta a los 3", E.sin_resp, "no"),
+  fila("Dijo que ya es cliente", E.cliente, "no"),
+  `<div class="sep"></div>`,
+  fila("Llamados por Yamila", E.llamados), fila("Derivados", E.derivados, "ok"),
+].join("");
+
+const s = document.getElementById("diario");
+const dias = d.diario;
+const draw = () => {
+  const W = s.clientWidth, H = s.clientHeight, ml = 46, mr = 8, mt = 22, mb = 26;
+  const max = Math.max(...dias.map(x => x.gasto), 1), paso = Math.ceil(max / 3000) * 1000 || 1000;
+  const tope = paso * 3, bw = (W - ml - mr) / dias.length, y = v => mt + (H - mt - mb) * (1 - v / tope);
+  let g = "";
+  for (let t = 0; t <= tope; t += paso)
+    g += `<line x1="${ml}" x2="${W - mr}" y1="${y(t)}" y2="${y(t)}" stroke="#e9edf4"/><text x="${ml - 6}" y="${y(t) + 4}" text-anchor="end">${t / 1000}k</text>`;
+  dias.forEach((x, i) => {
+    const cx = ml + bw * i + bw / 2, w = Math.min(bw * .62, 46);
+    g += `<rect x="${cx - w / 2}" y="${y(x.gasto)}" width="${w}" height="${y(0) - y(x.gasto)}" rx="4" fill="${x.leads_meta ? "#2463eb" : "#b9cbf7"}"/>`;
+    if (x.leads_meta) g += `<text x="${cx}" y="${y(x.gasto) - 6}" text-anchor="middle" style="fill:#0f1729;font-weight:700">${x.leads_meta}</text>`;
+    if (W > 420 || i % 2 === 0) g += `<text x="${cx}" y="${H - 8}" text-anchor="middle">${fecha(x.fecha)}</text>`;
+  });
+  s.innerHTML = `<svg role="img" aria-label="Gasto y leads por día">${g}</svg>`;
+};
+const ro = new ResizeObserver(draw); ro.observe(s);
+
+document.getElementById("anuncios").innerHTML =
+  `<thead><tr><th>Anuncio</th><th class="r">Gasto</th><th class="r">Clics</th><th class="r">Leads</th><th class="r">Clic→form</th><th class="r">CPL</th><th class="r">CRM</th></tr></thead><tbody>` +
+  d.anuncios.map(a => `<tr><td data-l="Anuncio"><b>${esc(a.corto.replace("CalcFiado-", ""))}</b></td><td class="r" data-l="Gasto">${ars(a.gasto)}</td><td class="r" data-l="Clics">${a.clics}</td><td class="r" data-l="Leads Meta">${a.leads_meta}</td><td class="r" data-l="Clic→form">${pct(a.ctr_form)}</td><td class="r" data-l="CPL Meta">${ars(a.cpl_meta)}</td><td class="r" data-l="En CRM">${a.prospectos}</td></tr>`).join("") +
+  (P.some(p => p.anuncio === "Sin anuncio") ? `<tr><td data-l="Anuncio" style="color:var(--ink-2)">Sin anuncio en el UTM</td><td class="r" data-l="Gasto">—</td><td class="r" data-l="Clics">—</td><td class="r" data-l="Leads Meta">—</td><td class="r" data-l="Clic→form">—</td><td class="r" data-l="CPL Meta">—</td><td class="r" data-l="En CRM">${P.filter(p => p.anuncio === "Sin anuncio").length}</td></tr>` : "") + `</tbody>`;
+
+document.getElementById("grupos").innerHTML =
+  `<thead><tr><th>Grupo</th><th>Tipos</th><th class="r">Prospectos</th><th class="r">Quiere demo</th><th class="r">Derivados</th></tr></thead><tbody>` +
+  d.grupos.map(g => `<tr><td data-l="Grupo"><b>${esc(g.grupo)}</b></td><td data-l="Tipos">${Object.entries(g.tipos).map(([t, n]) => esc(t) + " (" + n + ")").join(", ")}</td><td class="r" data-l="Prospectos">${g.prospectos}</td><td class="r" data-l="Quiere demo">${g.demo}</td><td class="r" data-l="Derivados">${g.derivados}</td></tr>`).join("") + `</tbody>`;
+
+const etapaTag = p => `<span class="tag ${p.etapa_id === "CONVERTED" ? "good" : p.etapa_id === "UC_LG671J" || p.etapa_id === "JUNK" ? "bad" : ""}">${esc(p.etapa)}</span>`;
+const pasoTag = p => p.paso_actual ? `<span class="tag ${p.paso_actual === "demo" ? "good" : "blue"}">${esc(PASOS[p.paso_actual] || "Otro")}</span>` : `<span class="tag warn">Antes de la secuencia</span>`;
+const cab = `<thead><tr><th>Prospecto</th><th>Negocio</th><th>Tipo de negocio</th><th>Anuncio</th><th class="r">Entró</th>`;
+const celdas = p => `<td data-l="Prospecto"><b>${esc(p.nombre || "#" + p.id)}</b><br><span class="meta">#${esc(p.id)}</span></td><td data-l="Negocio">${esc(p.negocio)}</td><td data-l="Tipo">${esc(p.tipo)}</td><td data-l="Anuncio">${esc(p.anuncio.replace("CalcFiado-", ""))}</td><td class="r" data-l="Entró">${esc(fecha(p.fecha))}</td>`;
+const inact = P.filter(p => p.etapa_id === "UC_LG671J");
+document.getElementById("inactivos").innerHTML = inact.length
+  ? cab + `</tr></thead><tbody>` + inact.map(p => `<tr>${celdas(p)}</tr>`).join("") + `</tbody>`
+  : `<tbody><tr><td>Ningún prospecto inactivo por ahora.</td></tr></tbody>`;
+document.getElementById("prospectos").innerHTML = cab + `<th>Etapa</th><th>Secuencia</th><th class="r">Llamadas</th></tr></thead><tbody>` +
+  P.slice().reverse().map(p => `<tr>${celdas(p)}<td data-l="Etapa">${etapaTag(p)}</td><td data-l="Secuencia">${pasoTag(p)}</td><td class="r" data-l="Llamadas">${p.llamar_hechas}/${p.llamar_creadas}</td></tr>`).join("") + `</tbody>`;
+
+const notas = [
+  `Leads de Meta: formularios enviados según Meta (resultados «Leads (form)»), del 25/11 a ayer. El avance hacia los ${d.objetivo} se cuenta sobre ellos, no sobre prospectos.`,
+  `CPL Meta = gasto / leads de Meta. CPL real = gasto / prospectos que llegaron al CRM. Costo por demo y por derivado, sobre el mismo gasto.`,
+  `CRM: prospectos con origen «Lead Magnet» (UC_CT8131) creados desde el 25/11/2026. Los 2 anteriores son de otro lead magnet y no se cuentan.`,
+  `<span class="falta">[FALTA]</span> Quienes ya estaban en el CRM no crean prospecto: sus pasos quedan en el contacto. Todavía no los cuento, así que la diferencia entre leads de Meta y prospectos puede incluirlos.`,
+  `Secuencia: último comentario «[Lead magnet]» del prospecto. Llamados: actividades «Llamar: …» completadas (hechas / creadas).`,
+  `Derivados: etapa «Convertido». Hasta que exista el workflow completo puede haber días de demora entre Meta y el CRM.`,
+];
+document.getElementById("notas").innerHTML = notas.map(n => `<li>${n}</li>`).join("");
+}
+</script>
