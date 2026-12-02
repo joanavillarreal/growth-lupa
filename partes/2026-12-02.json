@@ -174,6 +174,49 @@
         "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9"
       },
       "para": []
+    },
+    "cursos": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:05",
+      "resumen": "Cursos en Vivo republicado. Workshop IA: 2 inscriptos no clientes (2 reactivaciones, 1 sin fecha), 2 clientes aparte, Meta $ 19.935,75 y 4 leads del formulario. Webinars del 10/12 y 28/12 sin medir: falta planilla (y source_id del 10/12), los pasa Vent.",
+      "error": null,
+      "herramientas": [
+        "mcp__Google-Sheets__get_values",
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "ArtifactData"
+      ],
+      "artefacto": "https://claude.ai/artifact/7Vh4FWB6jmE8asFYec5w6A",
+      "datos": {
+        "eventos": {
+          "2026-12-workshop-ia-repuestos": {
+            "estado": "inscripcion_abierta",
+            "inscriptos": 2,
+            "asistentes": 0,
+            "derivaciones": 0,
+            "cierres": 0,
+            "inversion_total": 19935.75,
+            "ritmo": null
+          }
+        },
+        "alertas": [
+          "Workshop de IA para Casas de Repuestos: 1 anotado(s) sin fecha de workshop asignada en la agenda",
+          "Workshop de IA para Casas de Repuestos: grupo del 2026-12-15: sin hora en la agenda",
+          "Workshop de IA para Casas de Repuestos: 2 cliente(s) sin avisar de las capacitaciones para clientes",
+          "Workshop de IA para Casas de Repuestos: Meta cuenta 4 lead(s) del formulario y la agenda tiene 1 con origen «Meta · formulario» (clientes incluidos)"
+        ],
+        "sin_medir": [],
+        "sin_datos": {
+          "2026-12-webinar-contenido-ia": [
+            "planilla",
+            "source_id"
+          ],
+          "2026-12-webinar-cuenta-corriente-ia": [
+            "planilla"
+          ]
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
