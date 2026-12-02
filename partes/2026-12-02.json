@@ -67,6 +67,78 @@
         "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y"
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:02",
+      "resumen": "Panel Meta Ads republicado. Gasto 01/12: 51.924 ARS; la guardia detectó 2 alertas nuevas (CPR en subida en JY | Conversiones y Clientes potenciales Taller), no se envían por regla.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "alertas_detectadas_no_enviadas": [
+          "G3:cpl:120252699641360427",
+          "G3:cpl:120255330571790427"
+        ],
+        "silenciadas": 1,
+        "resueltas": [
+          "G2:120254261331160427",
+          "G2:120254957791250427",
+          "G2:120255577772090427",
+          "G3:cpl:120252700778930427"
+        ],
+        "gasto_ayer_ars": 51924,
+        "conciliacion": {
+          "leads_meta_ayer": 7,
+          "crm_ayer": 6,
+          "avisados_slack": 1,
+          "faltan": 0
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)"
+        ],
+        "campanas_json": {
+          "nuevas": [],
+          "a_confirmar": [
+            "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+            "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
+            "JY | Workshop IA Casas de Repuestos (AGENTE META)"
+          ]
+        },
+        "cambios_actividad": "5 en la respuesta (2 cambios), 0 nuevos",
+        "anuncios_sin_drive": [
+          "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11",
+          "CalcFiado-Diagnostico | Img | Frio-Repuesteras | v1 | 2026-11",
+          "CalcFiado-Numero | Img | Frio-Repuesteras | v1 | 2026-11",
+          "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11",
+          "Nuevo anuncio de Clientes potenciales - Copia",
+          "Nuevo anuncio de Clientes potenciales",
+          "Video Lu - Actualización de precios y stock",
+          "ControlNegocio | Video35 | LAL-VideoProducto | v1 | 2026-11",
+          "DemoStock | Video35 | LAL-VideoProducto | v1 | 2026-11",
+          "Entradas Expomecanico",
+          "Meme reel - IA",
+          "Como tener 2 novias",
+          "Remarketing - Casos de éxito - JUL26",
+          "Conocimiento - Funcionalidad - Precios y proveedores",
+          "Conocimiento - Estado del rubro",
+          "Nuevo anuncio de Clientes potenciales",
+          "Form | Placa | Workshop IA | v1 | 2026-12"
+        ],
+        "nota": "Registro de actividad pedido desde 30/11 17:00 (no desde el 29/11): la respuesta desde el 29/11 vino entera en el texto (~30 KB) y transcribirla a mano arriesgaba la regla 9; el último cambio guardado era del 30/11 17:24, así que no se pierde nada. Creativos: ninguno faltante, no se llamó #11. #12 no hizo falta.",
+        "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12"
+      },
+      "para": []
     }
   },
   "preparacion": {

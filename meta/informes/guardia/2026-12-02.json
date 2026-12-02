@@ -1,0 +1,111 @@
+{
+  "corrida": "2026-12-02",
+  "datos_hasta": "2026-12-01",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 634137.06,
+      "gasto_total": 634137.06,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 634137.06,
+      "gasto_total": 634137.06,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 51924.07,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-11-25": 12,
+      "2026-11-26": 13,
+      "2026-11-27": 6,
+      "2026-11-28": 15,
+      "2026-11-29": 6,
+      "2026-11-30": 4,
+      "2026-12-01": 7
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-11-25": 6,
+        "2026-11-26": 15,
+        "2026-11-27": 5,
+        "2026-11-28": 12,
+        "2026-11-29": 5,
+        "2026-11-30": 10,
+        "2026-12-01": 6
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-11-25": 4,
+      "2026-11-26": 1,
+      "2026-11-27": 0,
+      "2026-11-28": 1,
+      "2026-11-29": 0,
+      "2026-11-30": 0,
+      "2026-12-01": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G3:cpl:120252699641360427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120252699641360427",
+      "entidad": "JY | Conversiones",
+      "titulo": "JY | Conversiones: el costo por resultado sube hace 3 dias",
+      "detalle": "2026-11-29: 4.410 ARS/lead · 2026-11-30: 5.283 ARS/lead · 2026-12-01: 3.968 ARS/lead — contra un promedio de 2.639 ARS/lead en los 7 dias previos. Subio y no volvio a bajar. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 3,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-02"
+    },
+    {
+      "clave": "G3:cpl:120255330571790427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120255330571790427",
+      "entidad": "JY | Clientes potenciales Boxer Taller (AGENTE META)",
+      "titulo": "JY | Clientes potenciales Boxer Taller (AGENTE META): el costo por resultado sube hace 3 dias",
+      "detalle": "2026-11-29: 2.533 ARS/lead · 2026-11-30: sin leads ese dia · 2026-12-01: 2.036 ARS/lead — contra un promedio de 1.397 ARS/lead en los 7 dias previos. Subio y no volvio a bajar. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 3,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-02"
+    },
+    {
+      "clave": "G4b:120255552656560427",
+      "tipo": "publico_quemado",
+      "nivel": "anuncio",
+      "entidad_id": "120255552656560427",
+      "entidad": "DolorMostrador | Anim30 | EntreRios | v1 | 2026-11",
+      "titulo": "DolorMostrador | Anim30 | EntreRios | v1 | 2026-11: frecuencia 5.4 — le pega a la misma gente",
+      "detalle": "Campana JY | Conversiones Entre Rios (AGENTE META). 7.834 ARS en la ventana para mostrarle el mismo anuncio 5.4 veces a cada persona (techo 5). Se arregla rotando creativo o ampliando publico, NO subiendo presupuesto.",
+      "valor": 5.4,
+      "primer_aviso": "2026-11-30",
+      "motivo_aviso": "ya avisada"
+    }
+  ],
+  "se_mandan": [
+    "G3:cpl:120252699641360427",
+    "G3:cpl:120255330571790427"
+  ],
+  "silenciadas": [
+    {
+      "clave": "G4b:120255552656560427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G2:120254261331160427",
+    "G2:120254957791250427",
+    "G2:120255577772090427",
+    "G3:cpl:120252700778930427"
+  ]
+}
