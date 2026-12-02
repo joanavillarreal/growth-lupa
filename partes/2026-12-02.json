@@ -1,7 +1,74 @@
 {
   "fecha": "2026-12-02",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "Monitor republicado. Q4 al 01/12: 539 leads, 173 derivados, 19 cierres, CPL USD 4,27, CAC USD 121,19. Alarma sin novedades (no se mandó).",
+      "error": null,
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "alertas": [],
+        "alarma": null,
+        "metricas": {
+          "q": "2026-Q4",
+          "corte": "2026-12-02",
+          "generados": 539,
+          "derivados": 173,
+          "presupuestados": 98,
+          "cerrados": 19,
+          "mrr": 4156.0,
+          "gasto_usd": 2302.7,
+          "cpl": 4.27,
+          "cac": 121.19
+        },
+        "origenes_a_decidir": [
+          {
+            "id": "AGENTE_APPER",
+            "nombre": "Agente Apper",
+            "prospectos": 12
+          },
+          {
+            "id": "UC_AQMO17",
+            "nombre": "Itca 2026",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_CCDPGU",
+            "nombre": "Expomecanico",
+            "prospectos": 1
+          },
+          {
+            "id": "UC_ERP4TY",
+            "nombre": "Visitas presenciales - Lu",
+            "prospectos": 6
+          },
+          {
+            "id": "UC_KWTGAF",
+            "nombre": "Webinar - Cuenta corriente con IA",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_NCC84N",
+            "nombre": "Visitas presenciales - Santi",
+            "prospectos": 3
+          },
+          {
+            "id": "UC_TI2G28",
+            "nombre": "Workshop IA Casas de Repuestos",
+            "prospectos": 0
+          }
+        ],
+        "origenes_automaticos": [],
+        "snapshot": "2026-12-02: 2139 prospectos, 1311 negociaciones",
+        "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y"
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
