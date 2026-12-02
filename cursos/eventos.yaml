@@ -77,8 +77,9 @@ eventos:
 
   # Alta del 24/11/2026 como «Webinar: contenido con IA»; el 30/11 Vent pasó el nombre aprobado
   # y los expositores (Joana Villarreal y Yamil, juntos); ese mismo día Joana cambió el nombre de
-  # «Contenidos con IA para vender» a «Marketing con IA para casas de repuestos». La planilla,
-  # el origen en Bitrix y las campañas de Meta todavía no existen. Hasta que Vent los pase, no se mide (no hay de dónde)
+  # «Contenidos con IA para vender» a «Marketing con IA para casas de repuestos». El 02/12 pasó
+  # la planilla y el link de Meet. El origen en Bitrix y las campañas de Meta todavía no
+  # existen. Hasta que Vent pase el source_id, no se mide (no hay de dónde)
   # y en el resumen sale como "faltan datos de Vent". La apertura es la planificada.
   2026-12-webinar-contenido-ia:
     nombre: "Webinar: Marketing con IA para casas de repuestos"   # Joana, 30/11/2026
@@ -87,7 +88,8 @@ eventos:
     hora: "13:00"
     apertura: 2026-12-02                   # planificada; Vent avisa cuando abra de verdad
     objetivos: {inscriptos_min: 40, derivacion_pct_min: 15}
-    planilla: null                         # PENDIENTE
+    planilla: 19fbl1Ag9Yo-rZq1oeORRooFJEopXTtgpnZw2kYEvA0c   # Vent, 02/12; encabezados verificados ese día
+    ingreso: https://meet.google.com/smq-yzix-vrq           # link de Meet (Vent, 02/12)
     origen_crm: null                       # PENDIENTE
     source_id: null                        # PENDIENTE
     meta:
