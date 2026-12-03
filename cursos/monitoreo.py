@@ -90,6 +90,20 @@ def faltan_datos(cfg):
     return [c for c in ("planilla", "source_id") if not cfg.get(c)]
 
 
+def campanas_publicadas(cfg):
+    """Campañas de Meta del evento que ya existen en vivo. Una marcada `borrador: true` todavía
+    no se publicó: ads_get_ad_entities no la devuelve, no tiene gasto y no se pide."""
+    return [c for c in (cfg.get("meta") or {}).get("campanas") or [] if not c.get("borrador")]
+
+
+def sin_prueba(filas, cfg):
+    """Saca las filas de prueba que Vent marcó en `filas_prueba` (nombre y apellido)."""
+    prueba = {(f["nombre"].strip().lower(), f["apellido"].strip().lower())
+              for f in cfg.get("filas_prueba") or []}
+    quedan = [f for f in filas if (f["Nombre"].lower(), f["Apellido"].lower()) not in prueba]
+    return quedan, len(filas) - len(quedan)
+
+
 def eventos_abiertos(fecha=None):
     """Lo que usa que_toca_hoy.py: {slug: estado} de los que no están cerrados."""
     fecha = fecha or hoy()
@@ -256,7 +270,7 @@ def medir(slug, cfg, filas, avisos_planilla, bitrix, meta, fecha):
                        f"en la planilla (IDs {', '.join(fuera)}): entraron por otro lado; avisar, no tocar")
     if st == "realizado" and (fecha - ultima).days > DIAS_RECIEN_PASADO:
         alertas.append(f"pasó hace {(fecha - ultima).days} días y sigue sin cerrar: falta que Vent lo cierre")
-    if meta is None and cfg.get("meta", {}).get("campanas"):
+    if meta is None and campanas_publicadas(cfg):
         alertas.append("no se pudo leer la inversión en Meta: queda la del último monitoreo")
     alertas += [f"planilla: {a}" for a in avisos_planilla]
 
@@ -359,6 +373,9 @@ def cmd_medir(args):
     if faltan := faltan_datos(cfg):
         sys.exit(f"{args.slug}: falta {', '.join(faltan)} en cursos/eventos.yaml (lo pasa Vent); no se mide")
     filas, avisos = leer_planilla(args.planilla)
+    filas, n_prueba = sin_prueba(filas, cfg)
+    if n_prueba:
+        print(f"(se excluyeron {n_prueba} fila(s) de prueba marcadas en filas_prueba)")
     try:
         bitrix = json.loads(Path(args.bitrix).read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as e:
@@ -366,9 +383,10 @@ def cmd_medir(args):
     if bitrix.get("source_id") != cfg["source_id"]:
         sys.exit(f"bitrix: el resumen es de {bitrix.get('source_id')}, no de {cfg['source_id']}")
     meta = None
-    if args.meta:
-        meta = leer_meta(args.meta, cfg["meta"]["campanas"])
+    if args.meta and campanas_publicadas(cfg):
+        meta = leer_meta(args.meta, campanas_publicadas(cfg))
     r = medir(args.slug, cfg, filas, avisos, bitrix, meta, fecha)
+    r["filas_prueba_excluidas"] = n_prueba
     r["cambios"] = aplicar(args.slug, r)
     salida = CURSOS / "datos" / fecha.isoformat() / f"{args.slug}.json"
     salida.parent.mkdir(parents=True, exist_ok=True)

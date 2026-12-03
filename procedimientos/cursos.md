@@ -29,7 +29,8 @@ en cero. Si ya pasó la apertura y sigue sin planilla, decirlo en el resumen de 
    tiene filas, se mide igual (todo en cero).
 2. **Bitrix** (webhook): `python3 cursos/scripts/bitrix.py origen <source_id> --json
    $C/<slug>-bitrix.json`. Nunca se imprime la URL del webhook.
-3. **Meta**, si el evento tiene `meta.campanas`: una sola llamada a `ads_get_ad_entities` para
+3. **Meta**, si el evento tiene `meta.campanas` publicadas (las marcadas `borrador: true` no
+   se piden: todavía no existen en vivo, no tienen gasto y la inversión queda `null`): una sola llamada a `ads_get_ad_entities` para
    todas las campañas de los eventos abiertos (`level: campaign`, `object_ids`, `fields: [id,
    name, amount_spent]`, `date_preset: maximum`, cuenta `725901852075382`). Guardarla tal cual en
    `$C/meta.json`. Solo campañas dedicadas al evento: nunca «JY | Cursos y Webinars» ni otras
@@ -37,6 +38,7 @@ en cero. Si ya pasó la apertura y sigue sin planilla, decirlo en el resumen de 
 4. `python3 cursos/monitoreo.py medir <slug> --planilla $C/<slug>-planilla.json --bitrix
    $C/<slug>-bitrix.json [--meta $C/meta.json]`. Valida los crudos (si no abren o falta una
    campaña, corta con el error: se vuelve a pedir una vez y, si sigue, ese evento no se mide),
+   saca las filas de prueba que Vent marcó en `filas_prueba` del evento (nombre y apellido),
    actualiza `cursos/eventos/<slug>/dashboard.json`, deja el resumen sin datos personales en
    `cursos/datos/<hoy>/<slug>.json` e imprime la tarjeta con ritmo y alertas.
 5. Con todos medidos: `python3 cursos/monitoreo.py resumen` → `cursos/datos/<hoy>/parte.json`

@@ -44,8 +44,6 @@
     "necesario_por_dia": 5.9
   },
   "alertas": [],
-  "cambios": [
-    "prospectos_abiertos: None → 0",
-    "etapas_crm: actualizado"
-  ]
+  "filas_prueba_excluidas": 1,
+  "cambios": []
 }

@@ -91,9 +91,15 @@ eventos:
     ingreso: https://meet.google.com/smq-yzix-vrq           # link de Meet (Vent, 02/12)
     origen_crm: "Webinar - Marketing con IA"
     source_id: UC_8CUC9U                   # Vent, 03/12; verificado en crm.status.list el 03/12/2026
+    filas_prueba:                          # prueba de ClickUp del 03/12 9:40 (Vent): no es inscripto
+      - {nombre: Joa, apellido: test}
     meta:
       cuenta: "725901852075382"
-      campanas: []                         # PENDIENTE; solo las dedicadas, nunca «JY | Cursos y Webinars»
+      campanas:                            # solo esta; nunca «JY | Cursos y Webinars»
+        # Borrador al 03/12 (verificado: draft validado, sin publicar, conjuntos
+        # 120255710426020427 «Conjunto 1 - Publico Probado» y 120255710427270427 «Conjunto 2 -
+        # Similares», en pausa). Sacar `borrador` cuando Vent avise que se activó la pauta.
+        - {id: "120255710425210427", nombre: "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)", borrador: true}
 
   # Alta del 24/11/2026 como «Webinar del 28/12» (slug provisorio 2026-12-webinar-28-dic);
   # el 30/11 Vent pasó slug, nombre, hora, oradoras y origen. Dura 1 hora, por Google Meet.
