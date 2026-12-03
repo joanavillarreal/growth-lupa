@@ -163,3 +163,4 @@ eventos:
         - {id: "120255656917420427", nombre: "Nuevo anuncio de Clientes potenciales", canal: whatsapp}  # nombre genérico de Meta
       formulario: {id: "983399858186341", nombre: "Workshop IA Repuestos - v1 - 2026-12"}
       whatsapp: {conjunto: "120255656523380427", anuncio: "120255656917420427"}   # Vent, 01/12; verificado en Meta
+                                       # Desde el 03/12 va a la línea de Yamila (antes, la de Joana); lo cambió Joana.

@@ -132,3 +132,7 @@ es alerta se anota acá, con fecha y evento.)_
   ese día), no el conteo de Meta (8). No se avisa la diferencia ni queda como pendiente
   (`leads_fuente: agenda`). Los inscriptos salen de la agenda. El conteo de Meta se muestra solo
   para el costo por lead, con la aclaración de que puede no coincidir con los anotados.
+- 03/12, Vent: desde ese día el anuncio a WhatsApp (conjunto 120255656523380427) va a la **línea de
+  Yamila**, no a la de Joana; lo cambió Joana en el conjunto. Los que escriben por ahí se siguen
+  cargando en la agenda con origen «Meta · WhatsApp». No cambia cómo se mide. No lo verifiqué en
+  Meta: el destino del anuncio no está entre los campos que leo.
