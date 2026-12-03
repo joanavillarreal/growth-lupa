@@ -9,7 +9,7 @@
     "2026-12-29"
   ],
   "horas": {
-    "2026-12-15": null,
+    "2026-12-15": "13:00",
     "2026-12-22": "13:00",
     "2026-12-29": "13:00"
   },
@@ -60,7 +60,7 @@
     "clientes": 4,
     "clientes_sin_avisar": 4,
     "a_confirmar": 0,
-    "sin_grupo": 3,
+    "sin_grupo": 2,
     "confirmaron": 0,
     "en_espera": 0,
     "se_bajaron": 0,
@@ -83,19 +83,19 @@
     {
       "id": "2026-12-15",
       "fecha": "2026-12-15",
-      "hora": null,
+      "hora": "13:00",
       "cupo": 10,
       "estado": "Abierto",
-      "anotados": 2,
+      "anotados": 3,
       "confirmaron": 0,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
-      "sin_confirmar": 2,
+      "sin_confirmar": 3,
       "derivados_agenda": 0,
       "reactivaciones": 2,
-      "nuevos": 0,
+      "nuevos": 1,
       "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     },
@@ -145,8 +145,7 @@
   "pendientes": [
     "objetivos",
     "apertura",
-    "quién carga los anotados en Bitrix",
-    "hora del 2026-12-15"
+    "quién carga los anotados en Bitrix"
   ],
   "signups_por_dia": [
     {

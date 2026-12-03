@@ -151,3 +151,7 @@ es alerta se anota acá, con fecha y evento.)_
   (hora Argentina) es Victor Rodríguez; lo movió alguien del equipo (Joana o Yamila), así que se
   toma como decisión de ellas. Igual que Saúl, cuenta en el grupo «sin confirmación registrada»
   mientras siga en «Anotado».
+- 03/12, Vent: el grupo del 15/12 es a las 13:00 (Joana). Verificado en la agenda, que además ya
+  tiene cargado el link del encuentro. Ya no está PENDIENTE. Al remedir había 3 no clientes en el 15/12, todos en
+  «Anotado»: Saúl, Victor Rodríguez y un dato nuevo por formulario (movido entre las 18:17 y las
+  18:44 UTC). Quedaban 2 sin grupo.
