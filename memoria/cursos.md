@@ -114,3 +114,10 @@ es alerta se anota acá, con fecha y evento.)_
   es alguien con grupo en estado «Anotado». Al remedir quedaba uno así: el no cliente que entró por
   «Meta · WhatsApp» (reactivación, sin `aCargo`), en el 15/12. También por decisión de Joana, por
   ahora los anotados **no se cargan en Bitrix**: el origen UC_TI2G28 en 0 es esperable.
+- 03/12, Vent: el no cliente que quedó en el 15/12 sin confirmar lo cargó Joana el 01/12
+  directamente en ese grupo. Es una reactivación: prospecto 5182 del Webinar Ordenar Stock, en
+  «Prospecto inactivo» (verificado en Bitrix el 03/12). Vent le puso `aCargo` Yamila (verificado en la agenda)
+  y le preguntó a Joana si queda en el 15/12 o pasa a «a definir». Hasta que conteste, queda donde
+  lo puso ella y **el aviso de «en un grupo sin haber confirmado» sigue saliendo**.
+  Las 2 clientas con `avisado` false es correcto: Yamila todavía no les mandó el link. El aviso
+  sigue. Los 2 leads del formulario que faltan en la agenda: Vent ya se los pidió a Joana.
