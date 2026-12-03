@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-webinar-contenido-ia",
+  "nombre": "Webinar: Marketing con IA para casas de repuestos",
+  "estado": "inscripcion_abierta",
+  "fecha": "2026-12-03",
+  "evento": [
+    "2026-12-10"
+  ],
+  "stats": {
+    "total": 0,
+    "clientes_si": 0,
+    "clientes_no": 0,
+    "asistentes": 0,
+    "meta_leads": 0,
+    "derivaciones": 0,
+    "cierres": 0,
+    "leads_prospecto": 0,
+    "leads_negociacion": 0,
+    "prospectos_abiertos": 0
+  },
+  "inversion_total": null,
+  "inversion_detalle": null,
+  "signups_por_dia": [],
+  "etapas_crm": [],
+  "composicion": {
+    "estado_crm": {},
+    "tipo_bitrix": {},
+    "fuente": {},
+    "asistentes_por_estado_crm": {}
+  },
+  "bitrix": {
+    "prospectos": 0,
+    "negociaciones": 0,
+    "derivaciones": 0,
+    "prospectos_abiertos": 0,
+    "cierres": 0
+  },
+  "ritmo": {
+    "objetivo": "más de 40",
+    "dias_corridos": 2,
+    "faltan_dias": 7,
+    "por_dia": 0.0,
+    "faltan_inscriptos": 41,
+    "necesario_por_dia": 5.9
+  },
+  "alertas": [],
+  "cambios": [
+    "prospectos_abiertos: None → 0",
+    "etapas_crm: actualizado"
+  ]
+}
