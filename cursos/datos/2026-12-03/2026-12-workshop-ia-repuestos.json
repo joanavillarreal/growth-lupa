@@ -14,7 +14,7 @@
     "clientes": 2,
     "clientes_sin_avisar": 2,
     "a_confirmar": 2,
-    "sin_grupo": 0,
+    "sin_grupo": 4,
     "confirmaron": 0,
     "en_espera": 0,
     "se_bajaron": 0,
@@ -40,16 +40,16 @@
       "hora": null,
       "cupo": 10,
       "estado": "Abierto",
-      "anotados": 5,
+      "anotados": 1,
       "confirmaron": 0,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
-      "sin_confirmar": 5,
+      "sin_confirmar": 1,
       "derivados_agenda": 0,
-      "reactivaciones": 3,
-      "nuevos": 2,
+      "reactivaciones": 1,
+      "nuevos": 0,
       "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     },
@@ -136,24 +136,17 @@
   "ritmo": null,
   "etapas_crm": [],
   "alertas": [
+    "1 en un grupo sin haber confirmado (estado «Anotado»); la regla es que nadie entra a un grupo hasta confirmar con Yamila",
     "grupo del 2026-12-15: sin hora en la agenda",
     "2 cliente(s) sin avisar de las capacitaciones para clientes",
     "2 pendiente(s) de confirmar si es cliente (no se cuentan como inscriptos)",
     "Meta cuenta 8 lead(s) del formulario y la agenda tiene 6 con origen «Meta · formulario» (clientes incluidos)"
   ],
-  "linea": "5 inscripto(s) no clientes (0 sin fecha), 2 cliente(s) aparte, Meta $ 26.786,89 y 8 lead(s) del formulario",
+  "linea": "5 inscripto(s) no clientes (4 sin grupo, a definir), 2 cliente(s) aparte, Meta $ 26.786,89 y 8 lead(s) del formulario",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
   "cambios": [
-    "total: 2 → 5",
-    "a_confirmar: 0 → 2",
-    "sin_grupo: 1 → 0",
-    "sin_confirmar: 2 → 5",
-    "reactivaciones: 2 → 3",
-    "nuevos: 0 → 2",
-    "inversion_total: 26411.92 → 26786.89",
-    "grupos: actualizado",
-    "por_origen: actualizado",
-    "signups_por_dia: actualizado"
+    "sin_grupo: 0 → 4",
+    "grupos: actualizado"
   ]
 }

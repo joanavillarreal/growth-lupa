@@ -549,8 +549,15 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
 
     # ---- alertas: solo lo que se puede afirmar con lo leído
     alertas = []
-    if sin_grupo:
+    solo_conf = cfg.get("grupo_solo_confirmados")
+    if sin_grupo and not solo_conf:
         alertas.append(f"{len(sin_grupo)} anotado(s) sin fecha de workshop asignada en la agenda")
+    if solo_conf:
+        # Regla de Joana (03/12): en un grupo solo entran los que confirmaron con Yamila.
+        sin_conf = [p for p in inscriptos if p.get("workshopId") and p.get("estado") == "Anotado"]
+        if sin_conf:
+            alertas.append(f"{len(sin_conf)} en un grupo sin haber confirmado (estado «Anotado»); la regla "
+                           "es que nadie entra a un grupo hasta confirmar con Yamila")
     if grupo_raro:
         alertas.append(f"{len(grupo_raro)} anotado(s) con un workshopId que no está en `workshops`")
     for g in grupos:
@@ -591,7 +598,7 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
                            ("anuncio a WhatsApp", meta_cfg.get("whatsapp"))) if not v]
     pend += [f"hora del {g['fecha']}" for g in grupos if not g["hora"]]
 
-    linea = (f"{len(inscriptos)} inscripto(s) no clientes ({len(sin_grupo)} sin fecha), "
+    linea = (f"{len(inscriptos)} inscripto(s) no clientes ({len(sin_grupo)} sin grupo, a definir), "
              f"{len(clientes)} cliente(s) aparte"
              + (f", Meta {plata(inversion)} y {meta_leads} lead(s) del formulario" if inversion is not None else ""))
     return {

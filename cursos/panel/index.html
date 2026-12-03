@@ -1241,12 +1241,13 @@ function drawWorkshop(c) {
   document.getElementById('w-grupos').innerHTML = gs.length ? `<table class="wtable">
     <thead><tr><th>Grupo</th><th>Hora</th><th class="n">Cupo</th>${cols.map(([, l]) => `<th class="n">${l}</th>`).join('')}<th>Estado</th></tr></thead>
     <tbody>${gs.map(row).join('')}
-    ${s.sin_grupo ? `<tr><td class="when">Sin fecha asignada</td><td>—</td><td class="n">—</td><td class="n">${s.sin_grupo}</td>${cols.slice(1).map(() => '<td class="n">—</td>').join('')}<td></td></tr>` : ''}
+    ${s.sin_grupo ? `<tr><td class="when">Sin grupo · a definir</td><td>—</td><td class="n">—</td><td class="n">${s.sin_grupo}</td>${cols.slice(1).map(() => '<td class="n">—</td>').join('')}<td></td></tr>` : ''}
     <tr class="tot"><td>Acumulado</td><td></td><td class="n">${cupo}</td><td class="n">${s.total}</td>
       ${cols.slice(1).map(([k]) => `<td class="n">${s[k] ?? sum(k)}</td>`).join('')}<td></td></tr>
     </tbody></table>` : '<div class="empty">La agenda todavía no tiene fechas cargadas.</div>';
   document.getElementById('w-grupos-foot').innerHTML =
     'Solo no clientes. Sale de la «Agenda de workshops», que cargan a mano Joana, Yamila y Vent. ' +
+    (c.grupo_solo_confirmados ? 'Nadie entra a un grupo hasta confirmar con Yamila que puede en esa fecha: antes queda «a definir». ' : '') +
     (s.derivaciones == null ? '*Derivados: marcados a mano en la agenda; la derivación medida en Bitrix sigue pendiente hasta que exista el origen.' : '*Derivados: marcados a mano en la agenda. La derivación medida en Bitrix, por origen, está en «Pauta y CRM».');
 
   const t = (label, num, note) => `<div class="tile"><div class="tile-label">${label}</div>

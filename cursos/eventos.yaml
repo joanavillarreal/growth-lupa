@@ -137,7 +137,10 @@ eventos:
     planilla: null                     # no hay planilla (el registro es la agenda)
     origen_crm: "Workshop IA Casas de Repuestos"   # Vent, 01/12/2026: uno solo para toda la serie
     source_id: UC_TI2G28               # verificado en crm.status.list el 01/12/2026
-    carga_bitrix: null                 # PENDIENTE quién carga a mano los anotados (no hay n8n). Hasta que
+    grupo_solo_confirmados: true       # Joana, 03/12 (vía Vent): nadie entra a un grupo hasta confirmar
+                                       # con Yamila que puede en esa fecha; antes queda sin grupo, «a definir».
+    carga_bitrix: null                 # PENDIENTE quién carga a mano los anotados (no hay n8n). Joana, 03/12:
+                                       # por ahora no se cargan en Bitrix. Hasta que
                                        # se cargue alguno, el origen da 0: no es «no hubo anotados».
                                        # Los que ya estaban en Bitrix no cambian de origen: se comenta
                                        # su negociación (la 1ª, la 28792, el 01/12) y no se cuentan acá.

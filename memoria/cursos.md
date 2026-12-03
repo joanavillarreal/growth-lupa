@@ -107,3 +107,10 @@ es alerta se anota acá, con fecha y evento.)_
     «Meta · WhatsApp», es reactivación y no tiene `aCargo`). Meta 8 leads del formulario, la
     agenda 6 con ese origen: faltan 2 (se le avisó a Vent). Las dos clientas siguen con
     `avisado` false en la agenda.
+- 03/12, corrección de Vent (decisión de Joana): **nadie entra a un grupo hasta confirmar con
+  Yamila que puede en esa fecha**; antes queda sin grupo (`workshopId` vacío, «a definir»). Los
+  cuatro no clientes que Vent había puesto en el 15/12 quedaron sin grupo; el 15/12 tiene 0
+  confirmados. `grupo_solo_confirmados: true` en eventos.yaml: «sin grupo» ya no es alerta, y sí lo
+  es alguien con grupo en estado «Anotado». Al remedir quedaba uno así: el no cliente que entró por
+  «Meta · WhatsApp» (reactivación, sin `aCargo`), en el 15/12. También por decisión de Joana, por
+  ahora los anotados **no se cargan en Bitrix**: el origen UC_TI2G28 en 0 es esperable.

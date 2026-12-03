@@ -52,7 +52,7 @@
     "clientes": 2,
     "clientes_sin_avisar": 2,
     "a_confirmar": 2,
-    "sin_grupo": 0,
+    "sin_grupo": 4,
     "confirmaron": 0,
     "en_espera": 0,
     "se_bajaron": 0,
@@ -78,16 +78,16 @@
       "hora": null,
       "cupo": 10,
       "estado": "Abierto",
-      "anotados": 5,
+      "anotados": 1,
       "confirmaron": 0,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
-      "sin_confirmar": 5,
+      "sin_confirmar": 1,
       "derivados_agenda": 0,
-      "reactivaciones": 3,
-      "nuevos": 2,
+      "reactivaciones": 1,
+      "nuevos": 0,
       "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     },
@@ -153,5 +153,6 @@
     }
   ],
   "agenda": [],
-  "etapas_crm": []
+  "etapas_crm": [],
+  "grupo_solo_confirmados": true
 }
