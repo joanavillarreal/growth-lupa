@@ -162,6 +162,7 @@ eventos:
       anuncios:
         - {id: "120255656860970427", nombre: "Form | Placa | Workshop IA | v1 | 2026-12", canal: formulario}
         - {id: "120255656917420427", nombre: "Nuevo anuncio de Clientes potenciales", canal: whatsapp}  # nombre genérico de Meta; conjunto pausado
+        - {id: "120255714097710427", nombre: "WA | Video | Workshop IA | v1 | 2026-12", canal: whatsapp}      # conjunto viejo (pausado); Vent, 03/12
         - {id: "120255713848730427", nombre: "Form | Video | Workshop IA | v1 | 2026-12", canal: formulario}   # desde el 03/12
         - {id: "120255714135670427", nombre: "WA | Placa | Workshop IA | v1 | 2026-12", canal: whatsapp}      # conjunto nuevo, 03/12
         - {id: "120255714135680427", nombre: "WA | Video | Workshop IA | v1 | 2026-12", canal: whatsapp}      # conjunto nuevo, 03/12

@@ -146,3 +146,8 @@ es alerta se anota acá, con fecha y evento.)_
   gasto. Un conjunto sin gasto no trae `amount_spent` en Meta: se toma como 0.
   En la agenda, a las 18:01 UTC, otro no cliente (reactivación, por formulario) pasó al 15/12 en
   estado «Anotado»: hay 2 en ese grupo sin confirmación registrada.
+- 03/12, Vent: el «WA | Video» 120255714097710427 es del conjunto viejo de WhatsApp: se cargó antes del
+  cambio de número y quedó pausado con el conjunto. El no cliente que pasó al 15/12 a las 15:01
+  (hora Argentina) es Victor Rodríguez; lo movió alguien del equipo (Joana o Yamila), así que se
+  toma como decisión de ellas. Igual que Saúl, cuenta en el grupo «sin confirmación registrada»
+  mientras siga en «Anotado».
