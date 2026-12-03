@@ -142,6 +142,75 @@
         }
       },
       "para": []
+    },
+    "inversion": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:57",
+      "resumen": "Cargados 6 registros al SPA 1052 (30/11 a 02/12): Meta USD 101,34, Google USD 28,44, total USD 129,78. Tabla enviada al canal.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": null,
+      "datos": {
+        "desde": "2026-11-29",
+        "hasta": "2026-12-02",
+        "cotizacion": 1500,
+        "creados": [
+          {
+            "dia": "2026-11-30",
+            "canal": "Google Ads",
+            "ars": 10357.33,
+            "usd": 6.9,
+            "id": 980
+          },
+          {
+            "dia": "2026-11-30",
+            "canal": "Meta Ads",
+            "ars": 52948.16,
+            "usd": 35.3,
+            "id": 974
+          },
+          {
+            "dia": "2026-12-01",
+            "canal": "Google Ads",
+            "ars": 17268.98,
+            "usd": 11.51,
+            "id": 982
+          },
+          {
+            "dia": "2026-12-01",
+            "canal": "Meta Ads",
+            "ars": 52090.98,
+            "usd": 34.73,
+            "id": 976
+          },
+          {
+            "dia": "2026-12-02",
+            "canal": "Google Ads",
+            "ars": 15039.87,
+            "usd": 10.03,
+            "id": 984
+          },
+          {
+            "dia": "2026-12-02",
+            "canal": "Meta Ads",
+            "ars": 46966.38,
+            "usd": 31.31,
+            "id": 978
+          }
+        ],
+        "salteados": [
+          "Meta Ads 2026-11-29 (id 966)"
+        ],
+        "sin_gasto": [
+          "Google Ads 2026-11-29"
+        ],
+        "total_usd": 129.78,
+        "slack": "C0C2XKTLT9N ts 1796295415.512059"
+      },
+      "para": []
     }
   },
   "preparacion": {
