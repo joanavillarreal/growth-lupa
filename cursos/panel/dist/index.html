@@ -1273,7 +1273,8 @@ function drawWorkshop(c) {
     card('Inversión Meta', '$', 'rgba(217,89,38,0.17)', inv != null ? money(inv, cur) : '—',
       inv != null ? 'campaña del workshop, todos sus conjuntos' + det : 'Sin datos de Meta todavía', inv == null),
     card('Leads del formulario', '⟶', 'rgba(144,133,233,0.19)', s.meta_leads ?? '—',
-      cpl ? `${money(Math.round(cpl), cur)} por lead del conjunto Formulario · según Meta, clientes incluidos` : 'según Meta', s.meta_leads == null),
+      (cpl ? `${money(Math.round(cpl), cur)} por lead del conjunto Formulario · según Meta, clientes incluidos` : 'según Meta') +
+        '<br>Puede no coincidir con los anotados: los inscriptos salen de la agenda.', s.meta_leads == null),
     s.derivaciones == null
       ? card('Derivaciones', '↗', 'rgba(57,135,229,0.17)', 'PENDIENTE', 'Falta crear el origen del workshop en Bitrix24', true)
       : card('Derivaciones', '↗', 'rgba(57,135,229,0.17)', s.derivaciones,

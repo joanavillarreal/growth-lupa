@@ -138,15 +138,10 @@
   "alertas": [
     "1 en un grupo con estado «Anotado»: sin confirmación registrada en la agenda",
     "grupo del 2026-12-15: sin hora en la agenda",
-    "4 cliente(s) sin avisar de las capacitaciones para clientes",
-    "Meta cuenta 8 lead(s) del formulario y la agenda tiene 6 con origen «Meta · formulario» (clientes incluidos)"
+    "4 cliente(s) sin avisar de las capacitaciones para clientes"
   ],
   "linea": "5 inscripto(s) no clientes (4 sin grupo, a definir), 4 cliente(s) aparte, Meta $ 26.786,89 y 8 lead(s) del formulario",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
-  "cambios": [
-    "clientes: 2 → 4",
-    "clientes_sin_avisar: 2 → 4",
-    "a_confirmar: 2 → 0"
-  ]
+  "cambios": []
 }

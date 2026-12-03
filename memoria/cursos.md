@@ -128,3 +128,7 @@ es alerta se anota acá, con fecha y evento.)_
   - **Es cliente todo el que dijo «sí» en el formulario**, sin esperar a Bitrix. Los 2 que estaban
     con `aConfirmar` pasaron a `cliente` true (verificado en la agenda el 03/12). Quedan 4 clientes
     aparte. Bianchi sigue como no cliente porque Luciana lo confirmó.
+- 03/12, Joana (vía Vent): **los anotados por el formulario son los que pasó Joana a la agenda** (6
+  ese día), no el conteo de Meta (8). No se avisa la diferencia ni queda como pendiente
+  (`leads_fuente: agenda`). Los inscriptos salen de la agenda. El conteo de Meta se muestra solo
+  para el costo por lead, con la aclaración de que puede no coincidir con los anotados.

@@ -578,7 +578,7 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
         alertas.append(f"{stats['clientes_sin_avisar']} cliente(s) sin avisar de las capacitaciones para clientes")
     if a_confirmar:
         alertas.append(f"{len(a_confirmar)} pendiente(s) de confirmar si es cliente (no se cuentan como inscriptos)")
-    if meta_leads is not None and meta_leads != form_agenda:
+    if meta_leads is not None and meta_leads != form_agenda and cfg.get("leads_fuente") != "agenda":
         alertas.append(f"Meta cuenta {meta_leads} lead(s) del formulario y la agenda tiene {form_agenda} "
                        "con origen «Meta · formulario» (clientes incluidos)")
     if stats["sin_dato_existente"]:

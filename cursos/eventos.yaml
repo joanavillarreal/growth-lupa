@@ -137,6 +137,8 @@ eventos:
     planilla: null                     # no hay planilla (el registro es la agenda)
     origen_crm: "Workshop IA Casas de Repuestos"   # Vent, 01/12/2026: uno solo para toda la serie
     source_id: UC_TI2G28               # verificado en crm.status.list el 01/12/2026
+    leads_fuente: agenda               # Joana, 03/12 (vía Vent): los anotados por formulario son los de la
+                                       # agenda; no se compara contra el conteo de Meta ni se avisa la diferencia.
     grupo_solo_confirmados: true       # Joana, 03/12 (vía Vent): nadie entra a un grupo hasta confirmar
                                        # con Yamila que puede en esa fecha; antes queda sin grupo, «a definir».
     carga_bitrix: null                 # PENDIENTE quién carga a mano los anotados (no hay n8n). Joana, 03/12:
