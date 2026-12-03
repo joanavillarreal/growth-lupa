@@ -136,3 +136,13 @@ es alerta se anota acá, con fecha y evento.)_
   Yamila**, no a la de Joana; lo cambió Joana en el conjunto. Los que escriben por ahí se siguen
   cargando en la agenda con origen «Meta · WhatsApp». No cambia cómo se mide. No lo verifiqué en
   Meta: el destino del anuncio no está entre los campos que leo.
+- 03/12 tarde, Vent: cambió la campaña (verificado en Meta ese día). Se suma un conjunto nuevo de
+  WhatsApp, «Conjunto 2 - WhatsApp - Publico probado - Copia» (120255714135690427), activo, con
+  $ 4.000 por día y a la línea de Yamila. Sus anuncios WA Placa (…670427) y WA Video (…680427) estaban
+  en revisión según Vent; Meta los mostraba como ACTIVE y todavía sin gasto. El conjunto anterior de WhatsApp
+  (…523380427) quedó pausado el 03/12 a las 15:02: cuenta lo que gastó. Al formulario se le sumó
+  el anuncio «Form | Video» (…848730427). La inversión suma los tres conjuntos de la campaña.
+  En el conjunto pausado hay además un «WA | Video» (120255714097710427) que Vent no nombró, sin
+  gasto. Un conjunto sin gasto no trae `amount_spent` en Meta: se toma como 0.
+  En la agenda, a las 18:01 UTC, otro no cliente (reactivación, por formulario) pasó al 15/12 en
+  estado «Anotado»: hay 2 en ese grupo sin confirmación registrada.

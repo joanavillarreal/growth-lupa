@@ -14,7 +14,7 @@
     "clientes": 4,
     "clientes_sin_avisar": 4,
     "a_confirmar": 0,
-    "sin_grupo": 4,
+    "sin_grupo": 3,
     "confirmaron": 0,
     "en_espera": 0,
     "se_bajaron": 0,
@@ -40,15 +40,15 @@
       "hora": null,
       "cupo": 10,
       "estado": "Abierto",
-      "anotados": 1,
+      "anotados": 2,
       "confirmaron": 0,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
-      "sin_confirmar": 1,
+      "sin_confirmar": 2,
       "derivados_agenda": 0,
-      "reactivaciones": 1,
+      "reactivaciones": 2,
       "nuevos": 0,
       "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
@@ -96,12 +96,12 @@
     "Meta · WhatsApp": 1,
     "Meta · formulario": 4
   },
-  "inversion_total": 26786.89,
+  "inversion_total": 28888.31,
   "inversion_detalle": [
     {
-      "id": "120255656523380427",
-      "nombre": "Conjunto 2 - WhatsApp - Publico probado",
-      "gasto": 13391.9,
+      "id": "120255714135690427",
+      "nombre": "Conjunto 2 - WhatsApp - Publico probado - Copia",
+      "gasto": 0.0,
       "leads": 0,
       "estado": "ACTIVE",
       "canal": "whatsapp"
@@ -109,10 +109,18 @@
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 13394.99,
+      "gasto": 14700.09,
       "leads": 8,
       "estado": "ACTIVE",
       "canal": "formulario"
+    },
+    {
+      "id": "120255656523380427",
+      "nombre": "Conjunto 2 - WhatsApp - Publico probado",
+      "gasto": 14188.22,
+      "leads": 0,
+      "estado": "PAUSED",
+      "canal": "whatsapp"
     }
   ],
   "signups_por_dia": [
@@ -136,12 +144,16 @@
   "ritmo": null,
   "etapas_crm": [],
   "alertas": [
-    "1 en un grupo con estado «Anotado»: sin confirmación registrada en la agenda",
+    "2 en un grupo con estado «Anotado»: sin confirmación registrada en la agenda",
     "grupo del 2026-12-15: sin hora en la agenda",
     "4 cliente(s) sin avisar de las capacitaciones para clientes"
   ],
-  "linea": "5 inscripto(s) no clientes (4 sin grupo, a definir), 4 cliente(s) aparte, Meta $ 26.786,89 y 8 lead(s) del formulario",
+  "linea": "5 inscripto(s) no clientes (3 sin grupo, a definir), 4 cliente(s) aparte, Meta $ 28.888,31 y 8 lead(s) del formulario",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
-  "cambios": []
+  "cambios": [
+    "sin_grupo: 4 → 3",
+    "inversion_total: 26786.89 → 28888.31",
+    "grupos: actualizado"
+  ]
 }

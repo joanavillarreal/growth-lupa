@@ -545,7 +545,8 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
         detalle = []
         for e in _entidades(meta_conjuntos):
             fila = {"id": str(e["id"]), "nombre": e.get("name"),
-                    "gasto": float(e["amount_spent"]["value"]), "leads": int(e.get("lead") or 0),
+                    # Meta no trae amount_spent en un conjunto que todavía no gastó: es 0, no un error.
+                    "gasto": float((e.get("amount_spent") or {}).get("value") or 0), "leads": int(e.get("lead") or 0),
                     "estado": e.get("effective_status"),
                     "canal": declarados.get(str(e["id"]), {}).get("canal")}
             detalle.append(fila)

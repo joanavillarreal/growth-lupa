@@ -157,10 +157,15 @@ eventos:
         - {id: "120255656510910427", nombre: "JY | Workshop IA Casas de Repuestos (AGENTE META)"}
       conjuntos:                       # Vent, 01/12: se cuentan los dos conjuntos de la campaña y nada más
         - {id: "120255656522700427", nombre: "Conjunto 1 - Formulario - Publico probado", canal: formulario}
-        - {id: "120255656523380427", nombre: "Conjunto 2 - WhatsApp - Publico probado", canal: whatsapp}
+        - {id: "120255656523380427", nombre: "Conjunto 2 - WhatsApp - Publico probado", canal: whatsapp}   # pausado el 03/12 15:02; cuenta lo que gastó
+        - {id: "120255714135690427", nombre: "Conjunto 2 - WhatsApp - Publico probado - Copia", canal: whatsapp}  # desde el 03/12, línea de Yamila, $ 4.000/día
       anuncios:
         - {id: "120255656860970427", nombre: "Form | Placa | Workshop IA | v1 | 2026-12", canal: formulario}
-        - {id: "120255656917420427", nombre: "Nuevo anuncio de Clientes potenciales", canal: whatsapp}  # nombre genérico de Meta
+        - {id: "120255656917420427", nombre: "Nuevo anuncio de Clientes potenciales", canal: whatsapp}  # nombre genérico de Meta; conjunto pausado
+        - {id: "120255713848730427", nombre: "Form | Video | Workshop IA | v1 | 2026-12", canal: formulario}   # desde el 03/12
+        - {id: "120255714135670427", nombre: "WA | Placa | Workshop IA | v1 | 2026-12", canal: whatsapp}      # conjunto nuevo, 03/12
+        - {id: "120255714135680427", nombre: "WA | Video | Workshop IA | v1 | 2026-12", canal: whatsapp}      # conjunto nuevo, 03/12
       formulario: {id: "983399858186341", nombre: "Workshop IA Repuestos - v1 - 2026-12"}
-      whatsapp: {conjunto: "120255656523380427", anuncio: "120255656917420427"}   # Vent, 01/12; verificado en Meta
+      whatsapp: {conjunto: "120255714135690427", anuncios: ["120255714135670427", "120255714135680427"],
+                 anterior: {conjunto: "120255656523380427", anuncio: "120255656917420427", pausado: "2026-12-03 15:02"}}   # Vent, 03/12; verificado en Meta
                                        # Desde el 03/12 va a la línea de Yamila (antes, la de Joana); lo cambió Joana.
