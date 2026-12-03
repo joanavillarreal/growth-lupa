@@ -96,3 +96,14 @@ es alerta se anota acá, con fecha y evento.)_
     PENDIENTE de carga en la agenda (no es un error). La alerta sigue hasta que se cargue.
   - La agenda tiene un campo nuevo, `existente` («Ya estaba en Bitrix (reactivación)»). Entre los
     no clientes: true = reactivación, false = nuevo. Los clientes no cuentan como reactivación.
+- 03/12, Vent: la agenda cambió ese día (después de la corrida de las 07:58; remedí a pedido de
+  Vent y se republicó el panel). Cinco leads más del formulario; los no clientes van al grupo del
+  15/12. Dos dijeron ser clientes y en Bitrix no figuran: `aConfirmar` true y sin grupo hasta que
+  Clientes confirme. Clientes confirmadas: dos, reciben el link de las capacitaciones para
+  clientes. Todo pasó a cargo de Yamila (el WhatsApp de marketing de Joana no funciona). Los datos
+  nuevos siguen sin cargar en Bitrix con UC_TI2G28 (quién carga: PENDIENTE). Vent pidió que le
+  avise si Meta tiene más leads del formulario que la agenda.
+  - Medido el 03/12: grupo del 15/12 con **5** no clientes (Vent nombró 4; el quinto entró por
+    «Meta · WhatsApp», es reactivación y no tiene `aCargo`). Meta 8 leads del formulario, la
+    agenda 6 con ese origen: faltan 2 (se le avisó a Vent). Las dos clientas siguen con
+    `avisado` false en la agenda.
