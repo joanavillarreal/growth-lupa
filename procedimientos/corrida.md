@@ -67,6 +67,7 @@ Uno solo por corrida, aunque no haya tocado nada, al DM `slack_resumen`. Formato
 <si aplica: Gasto de Meta sin actualizar desde dd/mm>
 <si aplica: Orígenes nuevos sin canal (decidís vos): <nombre (id)>; y los que sumé solos a Viajes Comerciales>
 <si corrió cursos: las líneas 🎓 de `cursos/monitoreo.py resumen`, una por evento con sus ⚠️ alertas>
+<si corrió lead_magnet: 🧮 Lead magnet fiado — <leads>/50 leads · CPL Meta $<x> · CPL real $<y> · <n> quieren demo · <n> derivados>
 Paneles: <links que se publicaron hoy>
 Parte: partes/<AAAA-MM-DD>.json
 Arranque: <contenido de .git/lupa-arranque, ej. "17c7a51 (= origin/main)">

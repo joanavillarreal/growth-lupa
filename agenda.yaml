@@ -148,6 +148,18 @@ analisis:
     slack: null               # sin aviso aparte: las alertas van en el resumen de cierre (slack_resumen)
     disparar_despues: []
 
+  lead_magnet:
+    descripcion: Tablero del lead magnet Calculadora de fiado (Meta + prospectos y secuencia de WhatsApp en Bitrix)
+    # Pedido de Joana (vía Turbo, 30/11 y 01/12); diseño y origen confirmados el 03/12/2026.
+    # Corre DESPUÉS de `meta`: usa el anuncio-diario.json que la guardia de hoy guardó.
+    dias: todos
+    artefacto: lead_magnet_fiado
+    procedimiento: procedimientos/lead_magnet.md
+    entorno: [BITRIX_WEBHOOK_URL]   # Bitrix por webhook, solo lectura
+    herramientas: []
+    slack: null               # sin aviso aparte: una línea 🧮 en el resumen de cierre
+    disparar_despues: []
+
   limpieza:
     descripcion: Limpieza del histórico (crudos 8 semanas; fotos diarias del CRM 90 días y después una por semana)
     dias: [lunes]

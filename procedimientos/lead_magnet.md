@@ -1,0 +1,37 @@
+# Análisis `lead_magnet` — tablero de la Calculadora de fiado (todos los días, después de `meta`)
+
+Pedido de Joana (llegó por Turbo el 30/11 y el 01/12/2026). Diseño aprobado y origen confirmado
+el 03/12/2026. **Solo medición:** Bitrix por webhook, solo lectura; no se escribe nada en ningún
+lado. Campaña eventual con origen propio: **no entra en el CPL del núcleo de Gestión**.
+
+- Campaña: `JY | Lead Magnet Calculadora Fiado (AGENTE META)` (id 120255364860950427), 4 anuncios
+  `CalcFiado-*`. Objetivo de la roca: **50 leads del formulario de Meta** (no prospectos).
+- CRM: prospectos con origen `Lead Magnet` (`UC_CT8131`) **creados desde el 25/11/2026** (los 2
+  anteriores, de mayo y agosto, son de otro lead magnet).
+- Secuencia de WhatsApp: el paso de cada prospecto sale de su **último comentario `[Lead magnet]`**
+  (los escribe n8n). «Ya es cliente» también se toma de la marca en el título del prospecto.
+- Llamados: actividades «Llamar: …» (secuencia) y «Volver a intentar por llamado» (a mano)
+  completadas.
+
+## Pasos
+
+1. Correr **después de `meta`**: el script no llama a Meta, suma `anuncio-diario.json` de todas
+   las guardias (`meta/datos/meta-ads/guardia/*/mcp/`), y la de hoy trae hasta ayer. Si `meta`
+   falló hoy, el tablero se arma igual con la última guardia y el pie dice hasta qué día llega Meta.
+2. `python3 leadmagnet/tablero.py`. Valida que la suma diaria cuadre con `campana-total.json` de
+   la última guardia (mientras la campaña tenga ≤14 días); si no cuadra corta con «NO CUADRA» y
+   el análisis es fallido (regla 9). Escribe `leadmagnet/datos/<hoy>.json` (sin datos
+   personales), `leadmagnet/crudos/<hoy>.json` y `leadmagnet/panel/index.html` (estos dos traen
+   nombres: están en `.gitignore`).
+3. Leer el panel (`Artifact` read de https://claude.ai/artifact/779bS3z1LbyxgviD6Ug12K, regla 7) y
+   republicar `leadmagnet/panel/index.html` en ese mismo link.
+4. `python3 parte.py lead_magnet ok --resumen "..." --datos leadmagnet/datos/<hoy>.json`.
+   Commit de `leadmagnet/datos/` y `partes/`; push a `main`.
+5. **Sin aviso aparte en Slack:** una línea 🧮 en el resumen de cierre
+   (`procedimientos/corrida.md`, paso 4).
+
+Si aparece un comentario `[Lead magnet]` que el script no reconoce, el prospecto sale con el paso
+«Otro»: revisar el texto y sumar el patrón en `PASOS` de `leadmagnet/tablero.py`.
+
+[FALTA] Los leads que ya estaban en el CRM no crean prospecto (sus pasos quedan en el contacto):
+todavía no se cuentan.

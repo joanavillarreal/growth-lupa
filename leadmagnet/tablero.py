@@ -143,7 +143,9 @@ def medir_bitrix():
         secuencia = sorted([c for c in com if c.get("COMMENT", "").lstrip().startswith("[Lead magnet]")],
                            key=lambda c: c["CREATED"])
         pasos = [paso_de(c["COMMENT"]) for c in secuencia]
-        llamar = [a for a in act if (a.get("SUBJECT") or "").lower().startswith("llamar")]
+        # Llamadas: las «Llamar: …» de la secuencia y las «Volver a intentar por llamado» que Yamila
+        # cargó a mano a los primeros 4 (antes de la secuencia).
+        llamar = [a for a in act if re.match(r"llamar|.*por llamado", (a.get("SUBJECT") or "").lower())]
         t = l.get(CAMPO_TIPO) or ""
         nombre = " ".join(x for x in [l.get("NAME"), l.get("LAST_NAME")] if x) or l.get("TITLE") or ""
         prospectos.append({
@@ -154,6 +156,8 @@ def medir_bitrix():
             "anuncio": (l.get("UTM_CONTENT") or "").split(" |")[0] or "Sin anuncio",
             "etapa_id": l["STATUS_ID"], "etapa": etapas.get(l["STATUS_ID"], l["STATUS_ID"]),
             "pasos": pasos, "paso_actual": pasos[-1] if pasos else None,
+            # «Ya es cliente»: por el comentario de la secuencia o por la marca que se pone en el título.
+            "ya_cliente": "cliente" in pasos or "ya es cliente" in (l.get("TITLE") or "").lower(),
             "llamar_creadas": len(llamar), "llamar_hechas": sum(a.get("COMPLETED") == "Y" for a in llamar),
         })
     return prospectos, crudo
@@ -186,7 +190,7 @@ def resumir(anuncios, diario, prospectos, hoy, ultima, control):
         "ctr_form": div(100 * leads_meta, clics), "prospectos": n,
         "cpl_meta": div(gasto, leads_meta), "cpl_real": div(gasto, n),
         "embudo": {"leads_meta": leads_meta, "prospectos": n, "m1": tiene("m1"), "m2": tiene("m2"), "m3": tiene("m3"),
-                   "demo": demo, "ahora_no": tiene("ahora_no"), "sin_resp": tiene("sin_resp"), "cliente": tiene("cliente"),
+                   "demo": demo, "ahora_no": tiene("ahora_no"), "sin_resp": tiene("sin_resp"), "cliente": sum(p["ya_cliente"] for p in prospectos),
                    "llamados": llamados, "derivados": derivados},
         "en_secuencia": sum(bool(p["pasos"]) for p in prospectos),
         "costo_demo": div(gasto, demo), "costo_derivado": div(gasto, derivados),

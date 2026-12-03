@@ -22,6 +22,7 @@ terminar, así que **todo lo que tenga que perdurar va al repo y se pushea a `ma
 | redes_general | todos los días | Panel de redes (números al día y leads del Q) | DM D0BRVS7A4A3 | Conti (futuro) |
 | redes_semana  | solo lunes     | Panel de redes (conclusiones de la semana cerrada) | DM D0BRVS7A4A3 | Conti (se dispara su rutina si sale ok) |
 | cursos   | todos los días, solo si hay eventos abiertos | Cursos en Vivo | sin aviso aparte: van en el resumen al DM D0BRVS7A4A3 | — |
+| lead_magnet | todos los días, después de meta | Lead magnet · Calculadora de fiado | sin aviso aparte: una línea en el resumen al DM D0BRVS7A4A3 | — |
 | limpieza | solo lunes, al final | — | DM D0BRVS7A4A3 | — |
 
 **Qué toca hoy no lo decido yo.** Lo decide `python3 que_toca_hoy.py` (lee `agenda.yaml`, la
@@ -40,7 +41,7 @@ fecha en hora de Argentina y el parte del día). Hago exactamente lo que devuelv
 - `parte.py` — registra el resultado de un análisis o una preparación en `partes/AAAA-MM-DD.json`.
 - `partes/` — un parte por día. Es lo que leen los agentes que vienen después.
 - `procedimientos/` — los pasos de cada análisis y preparación (`gasto_meta.md`, `meta.md`,
-  `inversion.md`, `redes_semana.md`, `redes_general.md`, `cursos.md`; el funnel está más abajo
+  `inversion.md`, `redes_semana.md`, `redes_general.md`, `cursos.md`, `lead_magnet.md`; el funnel está más abajo
   en este archivo). `eventos.md`: cómo doy de alta y cierro los eventos que me pasa Vent.
 - `comparar.py` — en ensayo, compara mis paneles y mi guardia contra los de las rutinas viejas.
 - `memoria/` — lo que ya revisamos con Joana y no hay que volver a marcar. **Leer el archivo
@@ -171,7 +172,8 @@ no lo asigno yo.
 ## Lo que es mío (Joana, 08/10/2026)
 
 - **Mis paneles son solo míos**: el Monitor de Growth, el Panel Meta Ads, el Panel de redes y,
-  desde el 05/11/2026, Cursos en Vivo.
+  desde el 05/11/2026, Cursos en Vivo, y desde el 03/12/2026 el tablero del lead magnet
+  Calculadora de fiado.
   Nadie más los publica. Lo que otro agente quiera mostrar ahí me llega por su parte y lo sumo
   en mi corrida siguiente.
 - **Los experimentos son míos, para siempre**: los cargo, los sigo y los cierro en el Monitor

@@ -215,7 +215,8 @@ document.getElementById("grupos").innerHTML =
   d.grupos.map(g => `<tr><td data-l="Grupo"><b>${esc(g.grupo)}</b></td><td data-l="Tipos">${Object.entries(g.tipos).map(([t, n]) => esc(t) + " (" + n + ")").join(", ")}</td><td class="r" data-l="Prospectos">${g.prospectos}</td><td class="r" data-l="Quiere demo">${g.demo}</td><td class="r" data-l="Derivados">${g.derivados}</td></tr>`).join("") + `</tbody>`;
 
 const etapaTag = p => `<span class="tag ${p.etapa_id === "CONVERTED" ? "good" : p.etapa_id === "UC_LG671J" || p.etapa_id === "JUNK" ? "bad" : ""}">${esc(p.etapa)}</span>`;
-const pasoTag = p => p.paso_actual ? `<span class="tag ${p.paso_actual === "demo" ? "good" : "blue"}">${esc(PASOS[p.paso_actual] || "Otro")}</span>` : `<span class="tag warn">Antes de la secuencia</span>`;
+const pasoTag = p => (p.paso_actual ? `<span class="tag ${p.paso_actual === "demo" ? "good" : "blue"}">${esc(PASOS[p.paso_actual] || "Otro")}</span>` : `<span class="tag warn">Antes de la secuencia</span>`)
+  + (p.ya_cliente && p.paso_actual !== "cliente" ? ` <span class="tag">Dice que ya es cliente</span>` : "");
 const cab = `<thead><tr><th>Prospecto</th><th>Negocio</th><th>Tipo de negocio</th><th>Anuncio</th><th class="r">Entró</th>`;
 const celdas = p => `<td data-l="Prospecto"><b>${esc(p.nombre || "#" + p.id)}</b><br><span class="meta">#${esc(p.id)}</span></td><td data-l="Negocio">${esc(p.negocio)}</td><td data-l="Tipo">${esc(p.tipo)}</td><td data-l="Anuncio">${esc(p.anuncio.replace("CalcFiado-", ""))}</td><td class="r" data-l="Entró">${esc(fecha(p.fecha))}</td>`;
 const modos = [["todos", "Todos", P], ["inactivos", "Inactivos", P.filter(p => p.etapa_id === "UC_LG671J")]];
@@ -235,7 +236,7 @@ const notas = [
   `CPL Meta = gasto / leads de Meta. CPL real = gasto / prospectos que llegaron al CRM. Costo por demo y por derivado, sobre el mismo gasto.`,
   `CRM: prospectos con origen «Lead Magnet» (UC_CT8131) creados desde el 25/11/2026. Los 2 anteriores son de otro lead magnet y no se cuentan.`,
   `<span class="falta">[FALTA]</span> Quienes ya estaban en el CRM no crean prospecto: sus pasos quedan en el contacto. Todavía no los cuento, así que la diferencia entre leads de Meta y prospectos puede incluirlos.`,
-  `Secuencia: último comentario «[Lead magnet]» del prospecto. Llamados: actividades «Llamar: …» completadas (hechas / creadas).`,
+  `Secuencia: último comentario «[Lead magnet]» del prospecto. «Ya es cliente»: por ese comentario o por la marca en el título del prospecto. Llamados: actividades «Llamar: …» y «Volver a intentar por llamado» completadas (hechas / creadas).`,
   `Derivados: etapa «Convertido». Hasta que exista el workflow completo puede haber días de demora entre Meta y el CRM.`,
 ];
 document.getElementById("notas").innerHTML = notas.map(n => `<li>${n}</li>`).join("");

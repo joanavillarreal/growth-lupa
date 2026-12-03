@@ -35,3 +35,8 @@ paneles:
     link: https://claude.ai/artifact/7Vh4FWB6jmE8asFYec5w6A   # el de siempre: lo publicaba Vent hasta el 05/11/2026
     archivo: cursos/panel/dist/index.html
     en_ensayo: comparar        # desde el 05/11/2026 lo publica solo Lupa (análisis cursos)
+  lead_magnet_fiado:
+    nombre: Lead magnet · Calculadora de fiado
+    link: https://claude.ai/artifact/779bS3z1LbyxgviD6Ug12K   # creado el 01/12/2026; diseño aprobado por Joana el 03/12
+    archivo: leadmagnet/panel/index.html   # no se commitea (trae nombres); se rearma en cada corrida
+    en_ensayo: publicar

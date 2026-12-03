@@ -288,6 +288,184 @@
         }
       },
       "para": []
+    },
+    "lead_magnet": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "15:41",
+      "resumen": "8/50 leads de Meta (25/11 al 02/12), 8 prospectos (4 inactivos, 4 en la secuencia: 2 en mensaje 2), CPL Meta y real $6.218, 0 demos y 0 derivados. Primera corrida: diseño y origen confirmados por Joana (vía Turbo).",
+      "error": null,
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/779bS3z1LbyxgviD6Ug12K",
+      "datos": {
+        "fecha": "2026-12-03",
+        "meta_hasta": "2026-12-02",
+        "guardia": "2026-12-03",
+        "control_meta": {
+          "guardia": "2026-12-03",
+          "gasto": 49741.37,
+          "leads_meta": 8,
+          "clics": 182
+        },
+        "objetivo": 50,
+        "gasto": 49741.37,
+        "leads_meta": 8,
+        "clics": 182,
+        "ctr_form": 4.4,
+        "prospectos": 8,
+        "cpl_meta": 6217.67,
+        "cpl_real": 6217.67,
+        "embudo": {
+          "leads_meta": 8,
+          "prospectos": 8,
+          "m1": 4,
+          "m2": 2,
+          "m3": 0,
+          "demo": 0,
+          "ahora_no": 0,
+          "sin_resp": 0,
+          "cliente": 1,
+          "llamados": 3,
+          "derivados": 0
+        },
+        "en_secuencia": 4,
+        "costo_demo": null,
+        "costo_derivado": null,
+        "etapas": {
+          "Formularios Meta": 4,
+          "Prospecto inactivo": 4
+        },
+        "anuncios": [
+          {
+            "anuncio": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11",
+            "corto": "CalcFiado-Costo",
+            "id": "120255577783830427",
+            "gasto": 21603.57,
+            "impresiones": 6409,
+            "clics": 98,
+            "leads_meta": 5,
+            "prospectos": 3,
+            "cpl_meta": 4320.71,
+            "ctr_form": 5.1
+          },
+          {
+            "anuncio": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11",
+            "corto": "CalcFiado-Pregunta",
+            "id": "120255577772090427",
+            "gasto": 13819.84,
+            "impresiones": 3863,
+            "clics": 46,
+            "leads_meta": 2,
+            "prospectos": 1,
+            "cpl_meta": 6909.92,
+            "ctr_form": 4.35
+          },
+          {
+            "anuncio": "CalcFiado-Numero | Img | Frio-Repuesteras | v1 | 2026-11",
+            "corto": "CalcFiado-Numero",
+            "id": "120255577283510427",
+            "gasto": 7588.77,
+            "impresiones": 2006,
+            "clics": 22,
+            "leads_meta": 1,
+            "prospectos": 1,
+            "cpl_meta": 7588.77,
+            "ctr_form": 4.55
+          },
+          {
+            "anuncio": "CalcFiado-Diagnostico | Img | Frio-Repuesteras | v1 | 2026-11",
+            "corto": "CalcFiado-Diagnostico",
+            "id": "120255577759200427",
+            "gasto": 6729.19,
+            "impresiones": 1745,
+            "clics": 16,
+            "leads_meta": 0,
+            "prospectos": 0,
+            "cpl_meta": null,
+            "ctr_form": 0.0
+          }
+        ],
+        "diario": [
+          {
+            "fecha": "2026-11-25",
+            "gasto": 1383.11,
+            "clics": 5,
+            "leads_meta": 0
+          },
+          {
+            "fecha": "2026-11-26",
+            "gasto": 8641.5,
+            "clics": 16,
+            "leads_meta": 1
+          },
+          {
+            "fecha": "2026-11-27",
+            "gasto": 8741.98,
+            "clics": 34,
+            "leads_meta": 2
+          },
+          {
+            "fecha": "2026-11-28",
+            "gasto": 8517.1,
+            "clics": 26,
+            "leads_meta": 0
+          },
+          {
+            "fecha": "2026-11-29",
+            "gasto": 6506.02,
+            "clics": 30,
+            "leads_meta": 1
+          },
+          {
+            "fecha": "2026-11-30",
+            "gasto": 5693.7,
+            "clics": 31,
+            "leads_meta": 1
+          },
+          {
+            "fecha": "2026-12-01",
+            "gasto": 5832.96,
+            "clics": 22,
+            "leads_meta": 2
+          },
+          {
+            "fecha": "2026-12-02",
+            "gasto": 4425.0,
+            "clics": 18,
+            "leads_meta": 1
+          }
+        ],
+        "grupos": [
+          {
+            "grupo": "Talleres",
+            "prospectos": 4,
+            "demo": 0,
+            "derivados": 0,
+            "tipos": {
+              "Taller mecánico": 4
+            }
+          },
+          {
+            "grupo": "Casas de repuestos",
+            "prospectos": 2,
+            "demo": 0,
+            "derivados": 0,
+            "tipos": {
+              "Casa de Repuestos de Autos": 2
+            }
+          },
+          {
+            "grupo": "Otros",
+            "prospectos": 2,
+            "demo": 0,
+            "derivados": 0,
+            "tipos": {
+              "Distribuidora": 2
+            }
+          }
+        ]
+      },
+      "para": []
     }
   },
   "preparacion": {

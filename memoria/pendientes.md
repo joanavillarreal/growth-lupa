@@ -22,15 +22,3 @@ Decidido con Joana el 08/10/2026.
 ## Hechos
 
 (nada todavía)
-
-## Tablero del lead magnet Calculadora de fiado (01/12/2026) — esperando a Joana
-
-Pedido de Joana que llegó por Turbo (30/11 y 01/12). Primera versión publicada el 01/12:
-https://claude.ai/artifact/779bS3z1LbyxgviD6Ug12K (script `leadmagnet/tablero.py`, plantilla
-`leadmagnet/panel/plantilla.html`; datos agregados en `leadmagnet/datos/`, crudos y panel armado fuera
-del repo porque traen nombres). **Todavía no está en `agenda.yaml` ni en `paneles.yaml`.** Falta:
-1. Que Joana apruebe el diseño (modo claro, estética del Monitor).
-2. Que confirme el origen `Lead Magnet` (UC_CT8131) desde el 25/11 en `meta/config/campanas.json`
-   (hoy sigue `a_confirmar`).
-3. Con eso: sumarlo como panel mío y que se actualice en la corrida diaria.
-[FALTA] los leads que ya existían en el CRM (quedan en el contacto, no crean prospecto): no se cuentan todavía.
