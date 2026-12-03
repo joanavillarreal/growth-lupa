@@ -155,3 +155,5 @@ es alerta se anota acá, con fecha y evento.)_
   tiene cargado el link del encuentro. Ya no está PENDIENTE. Al remedir había 3 no clientes en el 15/12, todos en
   «Anotado»: Saúl, Victor Rodríguez y un dato nuevo por formulario (movido entre las 18:17 y las
   18:44 UTC). Quedaban 2 sin grupo.
+- 03/12, Vent: el tercero del 15/12 es Maury Leiva. Lo pasó alguien del equipo desde la agenda,
+  igual que a Victor, así que se toma como decisión de ellas. Vent solo le cargó el negocio.
