@@ -79,13 +79,13 @@ eventos:
   # y los expositores (Joana Villarreal y Yamil, juntos); ese mismo día Joana cambió el nombre de
   # «Contenidos con IA para vender» a «Marketing con IA para casas de repuestos». El 02/12 pasó
   # la planilla y el link de Meet; el 03/12, el origen en Bitrix (UC_8CUC9U). Desde ahí se
-  # mide. Las campañas de Meta todavía no existen (inversión null). La apertura es la planificada.
+  # mide. El 03/12 se activó la pauta (campaña abajo) y abrió la inscripción.
   2026-12-webinar-contenido-ia:
     nombre: "Webinar: Marketing con IA para casas de repuestos"   # Joana, 30/11/2026
     tipo: webinar
     fechas: [2026-12-10]
     hora: "13:00"
-    apertura: 2026-12-02                   # planificada; Vent avisa cuando abra de verdad
+    apertura: 2026-12-03                   # real (Vent, 03/12: se activó la pauta); la planificada era 02/12
     objetivos: {inscriptos_min: 40, derivacion_pct_min: 15}
     planilla: 19fbl1Ag9Yo-rZq1oeORRooFJEopXTtgpnZw2kYEvA0c   # Vent, 02/12; encabezados verificados ese día
     ingreso: https://meet.google.com/smq-yzix-vrq           # link de Meet (Vent, 02/12)
@@ -96,10 +96,10 @@ eventos:
     meta:
       cuenta: "725901852075382"
       campanas:                            # solo esta; nunca «JY | Cursos y Webinars»
-        # Borrador al 03/12 (verificado: draft validado, sin publicar, conjuntos
+        # Publicada y activa desde el 03/12 (verificado en vivo ese día): conjuntos
         # 120255710426020427 «Conjunto 1 - Publico Probado» y 120255710427270427 «Conjunto 2 -
-        # Similares», en pausa). Sacar `borrador` cuando Vent avise que se activó la pauta.
-        - {id: "120255710425210427", nombre: "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)", borrador: true}
+        # Similares», los dos ACTIVE, $ 4.000 por día cada uno según Vent.
+        - {id: "120255710425210427", nombre: "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"}
 
   # Alta del 24/11/2026 como «Webinar del 28/12» (slug provisorio 2026-12-webinar-28-dic);
   # el 30/11 Vent pasó slug, nombre, hora, oradoras y origen. Dura 1 hora, por Google Meet.

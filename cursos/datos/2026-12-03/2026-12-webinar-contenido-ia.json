@@ -19,7 +19,13 @@
     "prospectos_abiertos": 0
   },
   "inversion_total": null,
-  "inversion_detalle": null,
+  "inversion_detalle": [
+    {
+      "id": "120255710425210427",
+      "nombre": "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)",
+      "gasto": null
+    }
+  ],
   "signups_por_dia": [],
   "etapas_crm": [],
   "composicion": {
@@ -37,7 +43,7 @@
   },
   "ritmo": {
     "objetivo": "más de 40",
-    "dias_corridos": 2,
+    "dias_corridos": 1,
     "faltan_dias": 7,
     "por_dia": 0.0,
     "faltan_inscriptos": 41,

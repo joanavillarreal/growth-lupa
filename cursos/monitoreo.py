@@ -165,12 +165,18 @@ def leer_meta(ruta, campanas):
         sys.exit(f"meta: la respuesta no trae las campañas {faltan}: volver a pedir")
     total, detalle = 0.0, []
     for c in campanas:
-        gasto = por_id[str(c["id"])]["amount_spent"]
+        gasto = por_id[str(c["id"])].get("amount_spent")
+        if gasto is None:
+            # Recién publicada: Meta no devuelve amount_spent hasta que gasta algo.
+            detalle.append({"id": c["id"], "nombre": por_id[str(c["id"])].get("name"), "gasto": None})
+            continue
         if gasto.get("unit") != "ARS":
             sys.exit(f"meta: la campaña {c['id']} viene en {gasto.get('unit')}, no en ARS")
         total += float(gasto["value"])
         detalle.append({"id": c["id"], "nombre": por_id[str(c["id"])].get("name"),
                         "gasto": float(gasto["value"])})
+    if all(d["gasto"] is None for d in detalle):
+        return None, detalle          # sin gasto todavía: la inversión queda null, no 0
     return round(total, 2), detalle
 
 
