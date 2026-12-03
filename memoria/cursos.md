@@ -121,3 +121,10 @@ es alerta se anota acá, con fecha y evento.)_
   lo puso ella y **el aviso de «en un grupo sin haber confirmado» sigue saliendo**.
   Las 2 clientas con `avisado` false es correcto: Yamila todavía no les mandó el link. El aviso
   sigue. Los 2 leads del formulario que faltan en la agenda: Vent ya se los pidió a Joana.
+- 03/12, decisiones de Joana (vía Vent):
+  - Saúl queda en el grupo del 15/12 («está bien, dejalo ahí»). Lo puso ella, así que no se le
+    aplica la regla de «sin grupo hasta confirmar». Su estado sigue «Anotado». El aviso ahora dice
+    solo «con estado Anotado: sin confirmación registrada», no que esté mal ubicado.
+  - **Es cliente todo el que dijo «sí» en el formulario**, sin esperar a Bitrix. Los 2 que estaban
+    con `aConfirmar` pasaron a `cliente` true (verificado en la agenda el 03/12). Quedan 4 clientes
+    aparte. Bianchi sigue como no cliente porque Luciana lo confirmó.

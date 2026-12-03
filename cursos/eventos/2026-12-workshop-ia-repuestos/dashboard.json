@@ -49,9 +49,9 @@
   },
   "stats": {
     "total": 5,
-    "clientes": 2,
-    "clientes_sin_avisar": 2,
-    "a_confirmar": 2,
+    "clientes": 4,
+    "clientes_sin_avisar": 4,
+    "a_confirmar": 0,
     "sin_grupo": 4,
     "confirmaron": 0,
     "en_espera": 0,

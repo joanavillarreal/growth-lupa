@@ -556,8 +556,8 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
         # Regla de Joana (03/12): en un grupo solo entran los que confirmaron con Yamila.
         sin_conf = [p for p in inscriptos if p.get("workshopId") and p.get("estado") == "Anotado"]
         if sin_conf:
-            alertas.append(f"{len(sin_conf)} en un grupo sin haber confirmado (estado «Anotado»); la regla "
-                           "es que nadie entra a un grupo hasta confirmar con Yamila")
+            alertas.append(f"{len(sin_conf)} en un grupo con estado «Anotado»: sin confirmación registrada "
+                           "en la agenda")
     if grupo_raro:
         alertas.append(f"{len(grupo_raro)} anotado(s) con un workshopId que no está en `workshops`")
     for g in grupos:
