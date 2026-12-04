@@ -157,3 +157,10 @@ es alerta se anota acá, con fecha y evento.)_
   18:44 UTC). Quedaban 2 sin grupo.
 - 03/12, Vent: el tercero del 15/12 es Maury Leiva. Lo pasó alguien del equipo desde la agenda,
   igual que a Victor, así que se toma como decisión de ellas. Vent solo le cargó el negocio.
+- 04/12, Vent: entró Adriana Izquierdo por el formulario. No es cliente, es dato nuevo, queda sin
+  grupo y a cargo de Joana. Eze Duarte volvió a completar el formulario y no se cargó dos veces
+  (verificado: no hay nombre, negocio ni WhatsApp repetidos en la agenda).
+  Al remedir (después de la corrida de las 07:58) había además otro no cliente que Vent no nombró:
+  entró por «Meta · WhatsApp» a las 09:08 (hora Argentina), dato nuevo, ya asignado al 15/12 en «Anotado» y sin
+  `aCargo`. Se le preguntó a Vent. El conjunto de WhatsApp pausado subió de $ 14.188,22 (03/12, 15:17
+  hora Argentina) a $ 14.216,54 estando pausado desde las 15:02; no sé la causa.
