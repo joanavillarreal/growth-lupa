@@ -1,7 +1,82 @@
 {
   "fecha": "2026-12-04",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "Q4 al 04/12: 550 generados, 178 derivados, 20 cierres; CPL USD 4,36, CAC USD 119,82. Alarma: Google sin prospectos 2 días; origen nuevo Webinar - Marketing con IA.",
+      "error": null,
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "alertas": [
+          "Google Ads sin prospectos 2 días seguidos (2026-12-02 a 2026-12-03)",
+          "Origen sin mapear: Webinar - Marketing con IA (2 prospectos ayer)"
+        ],
+        "alarma": "enviada a C0C2XKTLT9N (ts 1796381620.504859)",
+        "metricas": {
+          "q": "2026-Q4",
+          "corte": "2026-12-04",
+          "generados": 550,
+          "derivados": 178,
+          "presupuestados": 102,
+          "cerrados": 20,
+          "mrr": 4384.44,
+          "gasto_usd": 2396.44,
+          "cpl": 4.36,
+          "cac": 119.82
+        },
+        "origenes_a_decidir": [
+          {
+            "id": "AGENTE_APPER",
+            "nombre": "Agente Apper",
+            "prospectos": 12
+          },
+          {
+            "id": "UC_8CUC9U",
+            "nombre": "Webinar - Marketing con IA",
+            "prospectos": 3
+          },
+          {
+            "id": "UC_AQMO17",
+            "nombre": "Itca 2026",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_CCDPGU",
+            "nombre": "Expomecanico",
+            "prospectos": 1
+          },
+          {
+            "id": "UC_ERP4TY",
+            "nombre": "Visitas presenciales - Lu",
+            "prospectos": 6
+          },
+          {
+            "id": "UC_KWTGAF",
+            "nombre": "Webinar - Cuenta corriente con IA",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_NCC84N",
+            "nombre": "Visitas presenciales - Santi",
+            "prospectos": 3
+          },
+          {
+            "id": "UC_TI2G28",
+            "nombre": "Workshop IA Casas de Repuestos",
+            "prospectos": 0
+          }
+        ],
+        "origenes_automaticos": [],
+        "snapshot": "2026-12-04: 2150 prospectos, 1316 negociaciones",
+        "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y"
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
