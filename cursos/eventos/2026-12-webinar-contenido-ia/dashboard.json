@@ -12,25 +12,41 @@
   "sheet_url": "https://docs.google.com/spreadsheets/d/19fbl1Ag9Yo-rZq1oeORRooFJEopXTtgpnZw2kYEvA0c/edit",
   "origen_crm": "Webinar - Marketing con IA",
   "origen_source_id": "UC_8CUC9U",
-  "inversion_total": null,
+  "inversion_total": 8768.57,
   "inversion_moneda": "$",
   "objetivos": {
     "inscriptos_min": 40,
     "derivacion_pct_min": 15
   },
   "stats": {
-    "total": 0,
-    "clientes_si": 0,
-    "clientes_no": 0,
+    "total": 5,
+    "clientes_si": 2,
+    "clientes_no": 3,
     "asistentes": 0,
-    "meta_leads": 0,
+    "meta_leads": 5,
     "derivaciones": 0,
     "cierres": 0,
-    "leads_prospecto": 0,
-    "leads_negociacion": 0,
-    "prospectos_abiertos": 0
+    "leads_prospecto": 3,
+    "leads_negociacion": 1,
+    "prospectos_abiertos": 3
   },
-  "signups_por_dia": [],
+  "signups_por_dia": [
+    {
+      "fecha": "2026-12-03",
+      "nuevos": 4,
+      "acumulado": 4
+    },
+    {
+      "fecha": "2026-12-04",
+      "nuevos": 1,
+      "acumulado": 5
+    }
+  ],
   "agenda": [],
-  "etapas_crm": []
+  "etapas_crm": [
+    {
+      "nombre": "Webinars",
+      "n": 3
+    }
+  ]
 }
