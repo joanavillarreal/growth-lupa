@@ -75,8 +75,8 @@
     "prospectos_abiertos": 0,
     "leads_prospecto": 0,
     "leads_negociacion": 0,
-    "reactivaciones": 3,
-    "nuevos": 4,
+    "reactivaciones": 4,
+    "nuevos": 3,
     "sin_dato_existente": 0
   },
   "grupos": [
@@ -94,8 +94,8 @@
       "no_vinieron": 0,
       "sin_confirmar": 4,
       "derivados_agenda": 0,
-      "reactivaciones": 2,
-      "nuevos": 2,
+      "reactivaciones": 3,
+      "nuevos": 1,
       "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     },

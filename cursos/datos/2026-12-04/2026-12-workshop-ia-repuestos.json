@@ -22,8 +22,8 @@
     "no_vinieron": 0,
     "sin_confirmar": 7,
     "derivados_agenda": 0,
-    "reactivaciones": 3,
-    "nuevos": 4,
+    "reactivaciones": 4,
+    "nuevos": 3,
     "sin_dato_existente": 0,
     "en_bitrix_agenda": 0,
     "meta_leads": 9,
@@ -48,8 +48,8 @@
       "no_vinieron": 0,
       "sin_confirmar": 4,
       "derivados_agenda": 0,
-      "reactivaciones": 2,
-      "nuevos": 2,
+      "reactivaciones": 3,
+      "nuevos": 1,
       "sin_dato_existente": 0,
       "en_bitrix_agenda": 0
     },
@@ -155,13 +155,8 @@
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
   "cambios": [
-    "total: 5 → 7",
-    "sin_grupo: 2 → 3",
-    "sin_confirmar: 5 → 7",
-    "nuevos: 2 → 4",
-    "inversion_total: 33903.1 → 34028.26",
-    "grupos: actualizado",
-    "por_origen: actualizado",
-    "signups_por_dia: actualizado"
+    "reactivaciones: 3 → 4",
+    "nuevos: 4 → 3",
+    "grupos: actualizado"
   ]
 }

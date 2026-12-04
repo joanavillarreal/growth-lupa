@@ -164,3 +164,10 @@ es alerta se anota acá, con fecha y evento.)_
   entró por «Meta · WhatsApp» a las 09:08 (hora Argentina), dato nuevo, ya asignado al 15/12 en «Anotado» y sin
   `aCargo`. Se le preguntó a Vent. El conjunto de WhatsApp pausado subió de $ 14.188,22 (03/12, 15:17
   hora Argentina) a $ 14.216,54 estando pausado desde las 15:02; no sé la causa.
+- 04/12, Vent: el registro de las 09:08 es una reactivación, no un dato nuevo. Es el contacto 21240
+  (origen Automechanika 2026), con la negociación 27876 en BBDD 2.0, «Reactivar Ventas» (verificado
+  en Bitrix el 04/12; el responsable figura como usuario 12, no verifiqué que sea Yamil Di Nocco).
+  Llegó por WhatsApp, a la línea de Yamila, y la puso en el 15/12 alguien del equipo: se toma como
+  decisión de ellas. Vent le corrigió `existente` a true y le puso `aCargo` Yamila (verificado).
+  Quedan 3 datos nuevos y 4 reactivaciones. Según Vent, los $ 28,32 que sumó el conjunto pausado
+  son gasto que Meta imputa con atraso; si sigue subiendo en los próximos días, avisarle.
