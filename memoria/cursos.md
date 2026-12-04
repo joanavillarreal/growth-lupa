@@ -171,3 +171,10 @@ es alerta se anota acá, con fecha y evento.)_
   decisión de ellas. Vent le corrigió `existente` a true y le puso `aCargo` Yamila (verificado).
   Quedan 3 datos nuevos y 4 reactivaciones. Según Vent, los $ 28,32 que sumó el conjunto pausado
   son gasto que Meta imputa con atraso; si sigue subiendo en los próximos días, avisarle.
+- 04/12, Vent: **cambió la decisión del 03/12 de no cargar en Bitrix.** A pedido de Joana, Vent cargó
+  los 3 datos nuevos no clientes como contacto + prospecto, con origen UC_TI2G28, etapa «Webinars» y
+  responsable 38: los prospectos 6050, 6052 y 6054 (verificado en Bitrix el 04/12; contactos 25528,
+  25530 y 25532). En la agenda tienen `bitrix` true y `bitrixLead` con el número (verificado). La
+  carga ya no está PENDIENTE: los nuevos no clientes los carga Vent cuando Joana lo pide; los
+  clientes no se cargan y a las reactivaciones no se les cambia el origen. Desde ese día el
+  script avisa si un `bitrixLead` de la agenda no tiene el origen en Bitrix, o al revés.

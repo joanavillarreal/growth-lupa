@@ -609,6 +609,17 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
     if stats["sin_dato_existente"]:
         alertas.append(f"{stats['sin_dato_existente']} inscripto(s) sin «existente» en la agenda: "
                        "no se sabe si son datos nuevos o reactivaciones")
+    if bitrix is not None:
+        # Cruce agenda ↔ Bitrix: el número de prospecto que la agenda anota (`bitrixLead`) contra
+        # los prospectos con el origen del workshop.
+        en_bitrix = {str(i) for i in bitrix.get("ids_prospectos", [])}
+        en_agenda = {str(p.get("bitrixLead")) for p in personas.values() if p.get("bitrixLead")}
+        if en_agenda - en_bitrix:
+            alertas.append("la agenda anota prospecto(s) que no tienen el origen del workshop en Bitrix: "
+                           + ", ".join(sorted(en_agenda - en_bitrix)))
+        if en_bitrix - en_agenda:
+            alertas.append("prospecto(s) con el origen del workshop en Bitrix que la agenda no anota: "
+                           + ", ".join(sorted(en_bitrix - en_agenda)))
     for c in conjuntos_fuera:
         alertas.append(f"la campaña tiene un conjunto que no está en el alta: «{c['nombre']}» ({c['id']}, "
                        f"{c['estado']}), {plata(c['gasto'])}; su gasto entra en la inversión de la campaña")

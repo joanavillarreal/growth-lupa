@@ -79,7 +79,9 @@ cuentan aparte. Mientras no exista el origen en Bitrix (`source_id: null`), **de
 cierres van `null` (PENDIENTE)**: no se estiman. Con origen, se cuentan por origen; como no hay
 n8n, los anotados se cargan a mano y el origen puede dar 0 aunque haya anotados (no es «no hubo
 anotados»). Los que ya estaban en Bitrix no cambian de origen (se comenta su negociación) y no
-entran en ese conteo. «Derivados» de la agenda se muestra aparte,
+entran en ese conteo. Desde el 04/12 los datos nuevos no clientes los carga Vent en Bitrix cuando
+Joana lo pide, y la agenda anota el número en `bitrixLead`. El script cruza esos números con los
+prospectos del origen y avisa si alguno está de un lado y no del otro. «Derivados» de la agenda se muestra aparte,
 aclarado como marcado a mano. Los que llegan por el anuncio a WhatsApp no figuran en los leads
 del formulario de Meta: solo en la agenda (origen «Meta · WhatsApp»). Si falta `ArtifactData`
 o la lectura falla, el workshop no se mide y queda como estaba (como una planilla que no abre).
