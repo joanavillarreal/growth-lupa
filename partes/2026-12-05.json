@@ -130,6 +130,41 @@
         "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12"
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:57",
+      "resumen": "Panel de redes republicado. Gestión 6.227 seguidores IG (+27 en 7 días), alcance 7d 31.630, engagement orgánico 12,9%; Taller 156 (+5), 9,8% (muestra chica). Leads de redes Q4: 10.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "datos_hasta": "2026-12-04",
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6227,
+            "seguidores_delta_7d": 27,
+            "alcance_7d": 31630,
+            "alcance_organico_7d": 613,
+            "engagement_pct": 12.9,
+            "muestra_chica": false
+          },
+          "boxer-taller": {
+            "seguidores": 156,
+            "seguidores_delta_7d": 5,
+            "alcance_7d": 10812,
+            "alcance_organico_7d": 51,
+            "engagement_pct": 9.8,
+            "muestra_chica": true
+          }
+        },
+        "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+        "leads_redes_q4": 10
+      },
+      "para": []
     }
   },
   "preparacion": {
