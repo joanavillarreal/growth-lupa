@@ -165,6 +165,61 @@
         "leads_redes_q4": 10
       },
       "para": []
+    },
+    "cursos": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:59",
+      "resumen": "Cursos en Vivo republicado. Webinar Marketing con IA: 9 inscriptos (3,0/día, faltan 5 días, objetivo 40; incluye una fila 'joatest' de ClickUp que parece prueba y no está en filas_prueba), Meta $ 15.110,63. Workshop IA: 7 no clientes (4 en el 15/12 sin confirmar, 3 sin grupo), 4 clientes aparte, Meta $ 38.686,43 y 9 leads. Webinar Cuenta corriente sin medir (falta planilla, abre 10/12).",
+      "error": null,
+      "herramientas": [
+        "mcp__Google-Sheets__get_values",
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "ArtifactData"
+      ],
+      "artefacto": "https://claude.ai/artifact/7Vh4FWB6jmE8asFYec5w6A",
+      "datos": {
+        "eventos": {
+          "2026-12-webinar-contenido-ia": {
+            "estado": "inscripcion_abierta",
+            "inscriptos": 9,
+            "asistentes": 0,
+            "derivaciones": 0,
+            "cierres": 0,
+            "inversion_total": 15110.63,
+            "ritmo": {
+              "objetivo": "más de 40",
+              "dias_corridos": 3,
+              "faltan_dias": 5,
+              "por_dia": 3.0,
+              "faltan_inscriptos": 32,
+              "necesario_por_dia": 6.4
+            }
+          },
+          "2026-12-workshop-ia-repuestos": {
+            "estado": "inscripcion_abierta",
+            "inscriptos": 7,
+            "asistentes": 0,
+            "derivaciones": 0,
+            "cierres": 0,
+            "inversion_total": 38686.43,
+            "ritmo": null
+          }
+        },
+        "alertas": [
+          "Webinar: Marketing con IA para casas de repuestos: valores de «Estado CRM» fuera de la lista (quedan sin mensaje de cosecha): «Pendiente» (1)",
+          "Webinar: Marketing con IA para casas de repuestos: 1 prospecto(s) con el origen del evento en Bitrix que no están en la planilla (IDs 6058): entraron por otro lado; avisar, no tocar",
+          "Workshop de IA para Casas de Repuestos: 4 en un grupo con estado «Anotado»: sin confirmación registrada en la agenda",
+          "Workshop de IA para Casas de Repuestos: 4 cliente(s) sin avisar de las capacitaciones para clientes"
+        ],
+        "sin_medir": [],
+        "sin_datos": {
+          "2026-12-webinar-cuenta-corriente-ia": [
+            "planilla"
+          ]
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
