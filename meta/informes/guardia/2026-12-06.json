@@ -1,0 +1,82 @@
+{
+  "corrida": "2026-12-06",
+  "datos_hasta": "2026-12-05",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 647314.36,
+      "gasto_total": 647314.36,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 647314.36,
+      "gasto_total": 647314.36,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 8433.67,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-11-29": 6,
+      "2026-11-30": 4,
+      "2026-12-01": 7,
+      "2026-12-02": 5,
+      "2026-12-03": 4,
+      "2026-12-04": 9,
+      "2026-12-05": 2
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-11-29": 5,
+        "2026-11-30": 10,
+        "2026-12-01": 6,
+        "2026-12-02": 2,
+        "2026-12-03": 2,
+        "2026-12-04": 11,
+        "2026-12-05": 2
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-11-29": 0,
+      "2026-11-30": 0,
+      "2026-12-01": 1,
+      "2026-12-02": 5,
+      "2026-12-03": 1,
+      "2026-12-04": 1,
+      "2026-12-05": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G4b:120255552656560427",
+      "tipo": "publico_quemado",
+      "nivel": "anuncio",
+      "entidad_id": "120255552656560427",
+      "entidad": "DolorMostrador | Anim30 | EntreRios | v1 | 2026-11",
+      "titulo": "DolorMostrador | Anim30 | EntreRios | v1 | 2026-11: frecuencia 5.4 — le pega a la misma gente",
+      "detalle": "Campana JY | Conversiones Entre Rios (AGENTE META). 7.834 ARS en la ventana para mostrarle el mismo anuncio 5.4 veces a cada persona (techo 5). Se arregla rotando creativo o ampliando publico, NO subiendo presupuesto.",
+      "valor": 5.4,
+      "primer_aviso": "2026-11-30",
+      "motivo_aviso": "ya avisada"
+    }
+  ],
+  "se_mandan": [],
+  "silenciadas": [
+    {
+      "clave": "G4b:120255552656560427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G2:120255577772090427",
+    "G2:120255577783830427"
+  ]
+}

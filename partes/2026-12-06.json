@@ -77,6 +77,51 @@
         "automaticos": []
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:55",
+      "resumen": "Panel Meta Ads republicado con datos al 05/12. Guardia sin novedades (no enviada). Sin campañas nuevas; 3 siguen a confirmar.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "alertas_guardia_no_enviadas": [],
+        "silenciadas": [
+          "G4b:120255552656560427 (ya avisada)"
+        ],
+        "resueltas": [
+          "G2:120255577772090427",
+          "G2:120255577783830427"
+        ],
+        "gasto_ayer_ars": 8433.67,
+        "conciliacion": "05/12: Meta 2 leads, CRM 2, 1 aviso por Slack -> faltan 0",
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"
+        ],
+        "campanas_nuevas_hoy": [],
+        "cambios_actividad_nuevos": 0,
+        "creativos_nuevos": 0,
+        "panel": {
+          "cpl_real_ars": 4715,
+          "meta_crm_pct": 99,
+          "derivacion_pct": 14.5,
+          "presupuesto_diario_ars": 54000
+        },
+        "comparacion": null,
+        "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12"
+      },
+      "para": []
     }
   },
   "preparacion": {
