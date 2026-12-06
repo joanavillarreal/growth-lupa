@@ -122,6 +122,42 @@
         "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12"
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:56",
+      "resumen": "Panel de redes republicado. Gestión 6.227 seguidores IG (+26 en 7 días), alcance 7d 31.762, engagement orgánico 12,8%; Taller 156 (+5), 11,1% (muestra chica). Leads de redes Q4: 10. Metricool trajo el 05/12 incompleto en las series diarias.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "datos_hasta": "2026-12-05",
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6227,
+            "seguidores_delta_7d": 26,
+            "alcance_7d": 31762,
+            "alcance_organico_7d": 617,
+            "engagement_pct": 12.8,
+            "muestra_chica": false
+          },
+          "boxer-taller": {
+            "seguidores": 156,
+            "seguidores_delta_7d": 5,
+            "alcance_7d": 10923,
+            "alcance_organico_7d": 45,
+            "engagement_pct": 11.1,
+            "muestra_chica": true
+          }
+        },
+        "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+        "leads_redes_q4": 10,
+        "nota": "Metricool devolvió el 05/12 incompleto en las series de evolución (IG Gestión alcance 111, FB 177; reintentado a las ~07:58, igual). ig_por_tipo del 05/12 sí vino completo."
+      },
+      "para": []
     }
   },
   "preparacion": {
