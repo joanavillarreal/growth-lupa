@@ -20,7 +20,7 @@ Para cada evento de `eventos_abiertos`, con `C=cursos/datos/crudos/<hoy>`:
 Un evento dado de alta sin `planilla` o sin `source_id` (Vent todavía no los pasó) **no se
 mide**: se saltean los pasos 1 a 4 para él, no es un error ni hace fallar el análisis, y el
 `resumen` lo lista como "falta planilla, source_id (lo pasa Vent)". Su tarjeta en el panel queda
-en cero. Si ya pasó la apertura y sigue sin planilla, decirlo en el resumen de cierre.
+en cero. Si ya pasó la apertura y sigue sin planilla, anotarlo en el parte.
 
 1. **Planilla** (conector de Google Sheets): `get_values` con `spreadsheetId` = `planilla` del
    evento y `range` = `Inscriptos!A1:Q500`. Guardar la respuesta **tal cual** (regla 9) en
@@ -42,7 +42,7 @@ en cero. Si ya pasó la apertura y sigue sin planilla, decirlo en el resumen de 
    actualiza `cursos/eventos/<slug>/dashboard.json`, deja el resumen sin datos personales en
    `cursos/datos/<hoy>/<slug>.json` e imprime la tarjeta con ritmo y alertas.
 5. Con todos medidos: `python3 cursos/monitoreo.py resumen` → `cursos/datos/<hoy>/parte.json`
-   y las líneas 🎓 para el resumen de cierre.
+   y las líneas 🎓, que quedan en el parte (no van a Slack).
 6. `python3 cursos/panel/build.py`. Leer Cursos en Vivo (`Artifact` read de
    https://claude.ai/artifact/7Vh4FWB6jmE8asFYec5w6A, regla 7) y republicar
    `cursos/panel/dist/index.html` en ese mismo link. Antes, comparar lo publicado con lo que se
@@ -51,8 +51,9 @@ en cero. Si ya pasó la apertura y sigue sin planilla, decirlo en el resumen de 
 7. `python3 parte.py cursos ok --resumen "..." --herramientas ... --datos
    cursos/datos/<hoy>/parte.json`. Commit de `cursos/eventos/`, `cursos/datos/<hoy>/` (sin
    los crudos de planilla), `cursos/panel/dist/` y `partes/`; push a `main`.
-8. **Sin aviso aparte en Slack.** Las líneas 🎓 (inscriptos, ritmo y alertas de cada evento)
-   van dentro del resumen de cierre al DM de Joana (`procedimientos/corrida.md`, paso 4).
+8. **Sin aviso en Slack** (Joana, 06/12/2026: ya no hay resumen de cierre). Las líneas 🎓
+   (inscriptos, ritmo y alertas de cada evento) quedan en el parte y en Cursos en Vivo. Solo si
+   algo falla va al DM de fallas (`procedimientos/corrida.md`, paso 4).
 
 ## Workshops (tipo `workshop`, desde el 01/12/2026)
 

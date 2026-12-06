@@ -56,5 +56,5 @@ y `data/meta_adsets.json`. Commit de esos dos archivos y de la carpeta del día.
   con `{"meta_spend_hasta": "AAAA-MM-DD", "meta_adsets_hasta": "AAAA-MM-DD"}`.
 - Falló: `python3 parte.py gasto_meta fallido --error "<lo que realmente pasó>"`. Los análisis
   corren igual: el Monitor muestra solo, arriba de todo, "Gasto de Meta sin actualizar desde
-  <fecha>" (`growth/monitor.py: gasto_meta_atrasado`). En el mensaje de Slack también hay que
-  decirlo, con esa fecha. Nunca dar un CPL o un CAC como si estuvieran al día.
+  <fecha>" (`growth/monitor.py: gasto_meta_atrasado`). Es una falla: va al DM de fallas
+  (`procedimientos/corrida.md`, paso 4), con esa fecha. Nunca dar un CPL o un CAC como si estuvieran al día.

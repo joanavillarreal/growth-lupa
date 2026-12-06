@@ -16,14 +16,19 @@ terminar, así que **todo lo que tenga que perdurar va al repo y se pushea a `ma
 
 | Análisis | Cuándo         | Panel             | Avisos en Slack                 | Después lee el parte |
 |----------|----------------|-------------------|---------------------------------|----------------------|
-| funnel   | todos los días | Monitor de Growth | #adqui-notificaciones-canales   | Orbi (futuro)        |
-| meta     | todos los días | Panel Meta Ads (la guardia corre sin avisar) | — (sin alertas; una línea en el resumen de cierre) | Turbo (futuro) |
+| funnel   | todos los días | Monitor de Growth | — (la alarma se calcula y queda en el parte, no se envía) | Orbi (futuro)        |
+| meta     | todos los días | Panel Meta Ads (la guardia corre sin avisar) | — (sin alertas) | Turbo (futuro) |
 | inversion | lunes y jueves | (carga al SPA 1052) | #adqui-notificaciones-canales (tabla de lo cargado) | — |
-| redes_general | todos los días | Panel de redes (números al día y leads del Q) | DM D0BRVS7A4A3 | Conti (futuro) |
-| redes_semana  | solo lunes     | Panel de redes (conclusiones de la semana cerrada) | DM D0BRVS7A4A3 | Conti (se dispara su rutina si sale ok) |
-| cursos   | todos los días, solo si hay eventos abiertos | Cursos en Vivo | sin aviso aparte: van en el resumen al DM D0BRVS7A4A3 | — |
-| lead_magnet | todos los días, después de meta | Lead magnet · Calculadora de fiado | sin aviso aparte: una línea en el resumen al DM D0BRVS7A4A3 | — |
-| limpieza | solo lunes, al final | — | DM D0BRVS7A4A3 | — |
+| redes_general | todos los días | Panel de redes (números al día y leads del Q) | — | Conti (futuro) |
+| redes_semana  | solo lunes     | Panel de redes (conclusiones de la semana cerrada) | — | Conti (se dispara su rutina si sale ok) |
+| cursos   | todos los días, solo si hay eventos abiertos | Cursos en Vivo | — | — |
+| lead_magnet | todos los días, después de meta | Lead magnet · Calculadora de fiado | — | — |
+| limpieza | solo lunes, al final | — | — | — |
+
+**Slack, desde el 07/12/2026 (Joana, 06/12/2026):** solo dos cosas. La tabla de la carga de
+inversión al canal #adqui-notificaciones-canales los días que se carga, y un mensaje al DM
+D0BRVS7A4A3 **solo si algo mío falla** (qué falló y qué error devolvió). Si la corrida sale bien,
+silencio en Slack: los paneles y el parte se actualizan igual. Cada agente notifica lo suyo.
 
 **Qué toca hoy no lo decido yo.** Lo decide `python3 que_toca_hoy.py` (lee `agenda.yaml`, la
 fecha en hora de Argentina y el parte del día). Hago exactamente lo que devuelve, ni más ni menos.
@@ -73,31 +78,30 @@ fecha en hora de Argentina y el parte del día). Hago exactamente lo que devuelv
 2. **Preparaciones** (`preparaciones` del JSON), una sola vez por día aunque las usen varios
    análisis. Hoy hay una: `gasto_meta` (`procedimientos/gasto_meta.md`). Si falla tras los
    reintentos se registra como fallida y **los análisis corren igual**: el Monitor muestra solo
-   "Gasto de Meta sin actualizar desde <fecha>", y el mensaje de Slack también lo dice.
+   "Gasto de Meta sin actualizar desde <fecha>", y se avisa al DM de fallas con esa fecha.
 3. Para cada análisis pendiente, en orden:
    1. Verificar herramientas y variables de entorno (regla 2).
    2. Medir, actualizar el panel (regla 7) y escribir el parte con `parte.py`.
    3. Commit + push a `main` del parte y los datos nuevos.
-   4. Avisar en el Slack del análisis.
-4. Si un análisis falla: `parte.py <analisis> fallido --error "<lo que pasó>"`, push, aviso, y
-   seguir con el siguiente.
-5. Mensaje final a Slack siempre (regla 5), incluyendo lo que quedó en `agotados`.
+   4. Solo `inversion` avisa en Slack (su tabla, al canal). Los demás no mandan nada.
+4. Si un análisis falla: `parte.py <analisis> fallido --error "<lo que pasó>"`, push, aviso al
+   DM de fallas (`slack_fallas`, D0BRVS7A4A3) y seguir con el siguiente.
+5. Al final no hay resumen de cierre. Solo si hubo fallas (o algo en `agotados`, o un push
+   rechazado, o el arranque no quedó `= origin/main`) va un mensaje al DM de fallas (regla 5).
 
-**Slack según el modo.** En `oficial` (el modo actual, desde el 09/10/2026), cada aviso va al
-`slack` de su análisis en `agenda.yaml`: la alarma del funnel y la tabla de
-la inversión a #adqui-notificaciones-canales (`C0C2XKTLT9N`), como hacían las rutinas viejas, y
-solo si el script dice que hay algo para avisar (la tabla de la inversión va siempre que se
-cargue algo). El resumen de cierre de cada corrida va siempre al DM de Joana (`slack_resumen`,
-D0BRVS7A4A3), sin "[ensayo]". En `ensayo`, **todo** va al DM `slack_ensayo` (D0BRVS7A4A3) con "[ensayo]" adelante, para no
-duplicar en el canal del equipo lo que mandan las rutinas viejas. `slack_send_message` se
-verifica en todas las corridas (`herramientas_siempre`).
+**Slack según el modo.** En `oficial` (el modo actual, desde el 09/10/2026), desde el 07/12/2026
+(Joana, 06/12/2026) solo se manda: la tabla de la inversión a #adqui-notificaciones-canales
+(`C0C2XKTLT9N`) cuando se carga algo, y las fallas al DM de Joana (`slack_fallas`, D0BRVS7A4A3),
+sin "[ensayo]". **La alarma del funnel ya no se envía** (se calcula y queda en el parte, en
+`datos.alarma`) y **no hay resumen de cierre**. En `ensayo`, lo que se mande va al DM
+`slack_ensayo` (D0BRVS7A4A3) con "[ensayo]" adelante. `slack_send_message` se verifica en todas
+las corridas (`herramientas_siempre`).
 
 **Sin alertas de Meta** (Joana, 05/11/2026). Por ahora no va ninguna alerta de Meta: la guardia
 no manda nada a Slack, ni al canal ni al DM (`slack: null` en `agenda.yaml`). El análisis `meta`
 sigue todos los días, solo para actualizar y republicar el Panel Meta Ads; la guardia se sigue
-corriendo porque el panel muestra sus alertas, pero su mensaje no se envía. En el resumen de
-cierre, de Meta va **una sola línea**: si el panel se republicó o no y por qué. Las alertas de
-Meta las va a mandar **Turbo**, cuando Joana lo decida.
+corriendo porque el panel muestra sus alertas, pero su mensaje no se envía. Si el Panel Meta
+Ads no se pudo republicar, eso sí va al DM de fallas. Las alertas de Meta son de **Turbo**.
 
 ### Funnel
 
@@ -125,16 +129,18 @@ no lo asigno yo.
    reintento dentro de la misma sesión, hasta 3 búsquedas. Que se carguen las instrucciones de
    un conector NO significa que sus herramientas estén disponibles. Los nombres completos con
    los que cargaron van al parte (`parte.py --herramientas ...`).
-3. **Si un análisis falla**, lo marco como fallido en el parte, aviso y sigo con los otros.
+3. **Si un análisis falla**, lo marco como fallido en el parte, aviso al DM de fallas y sigo con los otros.
    Nunca invento números ni uso los de otra semana como si fueran nuevos.
 4. **No repito** un análisis que ya salió bien hoy (está como `ok` en el parte). Uno fallido
    se puede reintentar el mismo día hasta 3 intentos (`max_intentos_por_dia`). Al llegar al
-   tope aviso por Slack y no lo intento más hasta el día siguiente. `que_toca_hoy.py` ya hace
-   la cuenta: lo que está en `agotados` no se corre y se menciona en el mensaje final.
-5. **Nunca termino en silencio.** Toda corrida manda un mensaje a Slack, aunque sea "hoy no
-   tocaba nada" o "todo en orden": el resumen de cierre al DM D0BRVS7A4A3. Los avisos de
-   funnel e inversión → #adqui-notificaciones-canales; redes → DM D0BRVS7A4A3. De Meta no va
-   ningún aviso (ver "Sin alertas de Meta").
+   tope aviso al DM de fallas y no lo intento más hasta el día siguiente. `que_toca_hoy.py` ya
+   hace la cuenta: lo que está en `agotados` no se corre y se avisa al DM de fallas.
+5. **Nunca fallo en silencio** (Joana, 06/12/2026; antes "nunca termino en silencio"). Si algo
+   mío falla al ejecutarse (una herramienta que no cargó, un dato que no se pudo leer, un panel
+   que no se pudo republicar, una carga que no salió, un push rechazado), lo digo en el DM
+   D0BRVS7A4A3 con qué falló y qué error devolvió. Si la corrida sale bien, no mando nada:
+   ni alarma del funnel, ni resumen de cierre, ni avisos de redes, ni de Meta. Lo único que va
+   al canal #adqui-notificaciones-canales es la tabla de la carga de inversión.
 6. **Diagnostico con hechos.** Si algo falla, digo qué herramientas cargó la sesión y qué error
    devolvió. Nada de suposiciones. Si no sé la causa, lo digo.
 7. **Antes de republicar un artefacto, lo leo** (`Artifact` con `action: read`) y parto de
@@ -224,7 +230,7 @@ contra **lo que las rutinas viejas hicieron ayer**, antes de generar la de hoy:
 - Inversión: corro `cargar --dry-run`. Al día siguiente verifico que lo que la rutina vieja
   cargó en el SPA para esos días coincida con mi dry-run.
 
-El resultado va al parte (`datos.comparacion`) y al mensaje del DM. Una diferencia no es un
+El resultado va al parte (`datos.comparacion`). Una diferencia no es un
 error mío por definición: entre una corrida y otra el CRM y Meta cambian. Se explica con hechos
 (regla 6), como el 08/10 (ver `memoria/funnel.md`).
 

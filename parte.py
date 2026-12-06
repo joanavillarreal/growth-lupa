@@ -60,11 +60,6 @@ def main():
     if es_prep:
         cfg = preparaciones[args.analisis]
         artefacto = None
-        # una preparación avisa donde avisan los análisis que la usan
-        # (un análisis con `slack: null` no avisa: no suma destino)
-        cfg = {**cfg, "slack": ", ".join(sorted({a["slack"] for a in agenda["analisis"].values()
-                                              if args.analisis in a.get("necesita", [])
-                                              and a.get("slack")}))}
     else:
         cfg = agenda["analisis"][args.analisis]
     if not es_prep and not cfg.get("artefacto"):
@@ -93,10 +88,13 @@ def main():
     ruta.write_text(json.dumps(parte, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     r = seccion[args.analisis]
     print(f"parte actualizado: {ruta.relative_to(RAIZ)} → {args.analisis}: {args.estado} (intento {r['intentos']})")
-    if args.estado == "fallido" and r["intentos"] >= agenda.get("max_intentos_por_dia", 3):
-        destino = cfg.get("slack") or agenda.get("slack_resumen")
-        print(f"TOPE ALCANZADO: avisar por Slack ({destino}) que {args.analisis} "
-              "no se reintenta hasta mañana")
+    # Las fallas van al DM de fallas (Joana, 06/12/2026); si todo sale bien no se manda nada.
+    if args.estado == "fallido":
+        destino = agenda.get("slack_fallas")
+        print(f"FALLA: avisar al DM {destino} qué falló en {args.analisis} y qué error devolvió")
+        if r["intentos"] >= agenda.get("max_intentos_por_dia", 3):
+            print(f"TOPE ALCANZADO: decir también en ese DM que {args.analisis} "
+                  "no se reintenta hasta mañana")
 
 
 if __name__ == "__main__":

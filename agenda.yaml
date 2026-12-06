@@ -10,8 +10,9 @@
 #                  que en la rutina puede venir como un código). Se buscan con ToolSearch y
 #                  cuentan si aparece una herramienta cuyo nombre termina en `__<sufijo>`.
 #                  Si falta alguna después de 3 búsquedas, el análisis se marca fallido.
-#   slack:         dónde se avisa el resultado. `null` = el análisis no manda avisos propios
-#                  (solo cuenta en el resumen de cierre, que va a `slack_resumen`).
+#   slack:         dónde se avisa el resultado. `null` = el análisis no manda avisos propios.
+#                  Desde el 06/12/2026 (Joana) solo `inversion` avisa (su tabla al canal); el
+#                  resto queda en `null`. Las fallas de cualquier análisis van a `slack_fallas`.
 #   disparar_despues: agentes (de `agentes`, abajo) cuya rutina se dispara cuando el análisis
 #                  termina `ok`. Si termina fallido no se dispara y se avisa. Cómo: `disparo.py`.
 #                  Orbi y Turbo todavía no existen.
@@ -30,7 +31,7 @@ zona_horaria: America/Argentina/Buenos_Aires
 # reintenta hasta el día siguiente.
 max_intentos_por_dia: 3
 
-# Toda corrida manda un mensaje a Slack (regla 5): esto se verifica siempre.
+# Se verifica siempre: hace falta para avisar fallas (regla 5) y la tabla de inversión.
 herramientas_siempre:
   - slack_send_message
 
@@ -38,9 +39,11 @@ herramientas_siempre:
 # "[ensayo]" adelante, para no duplicar en el canal del equipo lo que mandan las rutinas viejas.
 slack_ensayo: "D0BRVS7A4A3"
 
-# El resumen de cierre de cada corrida (regla 5) va siempre a este DM de Joana. En oficial,
-# sin "[ensayo]" (Joana, 08/10/2026). Los avisos de cada análisis van a su `slack`.
-slack_resumen: "D0BRVS7A4A3"
+# DM de Joana, SOLO para fallas (Joana, 06/12/2026): una herramienta que no cargó, un dato que no
+# se pudo leer, un panel que no se pudo republicar, una carga que no salió, un push rechazado,
+# un análisis agotado. Qué falló y qué error devolvió. Si la corrida sale bien, no se manda nada.
+# Ya no hay resumen de cierre diario (antes `slack_resumen`).
+slack_fallas: "D0BRVS7A4A3"
 
 # Rutinas de otros agentes que Lupa dispara (fire_trigger) cuando un análisis con
 # `disparar_despues` termina ok. `texto` es lo que va en el disparo; lo arma `disparo.py`.
@@ -72,16 +75,17 @@ analisis:
     necesita: [gasto_meta]
     entorno: [BITRIX_WEBHOOK_URL]   # Bitrix entra por webhook, no por conector
     herramientas: []
-    slack: "#adqui-notificaciones-canales"
+    # La alarma se calcula (`run.py alarma`) y queda en el parte (`datos.alarma`), pero no se
+    # envía (Joana, 06/12/2026); antes "#adqui-notificaciones-canales".
+    slack: null
     disparar_despues: []      # futuro: [orbi]
 
   meta:
     descripcion: Panel Meta Ads (solo lectura). La guardia corre para el panel, pero no avisa
     # Sin alertas de Meta por ahora (Joana, 05/11/2026): ni al canal ni al DM. La guardia
     # (guardia_diaria.py) sigue corriendo porque el panel lee sus alertas de
-    # memoria/guardia.jsonl, pero su mensaje no se envía. En el resumen de cierre, de Meta va
-    # una sola línea: si el panel se republicó o no y por qué. Las alertas de Meta las va a
-    # mandar Turbo, cuando Joana lo decida.
+    # memoria/guardia.jsonl, pero su mensaje no se envía. Si el panel no se pudo republicar,
+    # va al DM de fallas (06/12/2026). Las alertas de Meta son de Turbo.
     dias: todos
     artefacto: panel_meta_ads
     procedimiento: procedimientos/meta.md
@@ -119,7 +123,7 @@ analisis:
       - getBrandSettings
       - getAnalyticsDataByMetrics
       - ads_get_ad_entities         # gasto de awareness de la semana
-    slack: "D0BRVS7A4A3"
+    slack: null               # sin aviso (Joana, 06/12/2026); antes el DM D0BRVS7A4A3
     disparar_despues: [conti]
 
   redes_general:
@@ -130,7 +134,7 @@ analisis:
     entorno: [BITRIX_WEBHOOK_URL]
     herramientas:
       - getAnalyticsDataByMetrics
-    slack: "D0BRVS7A4A3"
+    slack: null               # sin aviso (Joana, 06/12/2026); antes el DM D0BRVS7A4A3
     disparar_despues: []
 
   cursos:
@@ -145,7 +149,7 @@ analisis:
       - ads_get_ad_entities         # gasto de la campaña de Meta de cada evento
       # Workshops: ArtifactData (herramienta propia de Claude Code, sin prefijo de conector)
       # lee la «Agenda de workshops». Se busca con ToolSearch "select:ArtifactData".
-    slack: null               # sin aviso aparte: las alertas van en el resumen de cierre (slack_resumen)
+    slack: null               # sin aviso: las alertas quedan en el panel y en el parte
     disparar_despues: []
 
   lead_magnet:
@@ -157,7 +161,7 @@ analisis:
     procedimiento: procedimientos/lead_magnet.md
     entorno: [BITRIX_WEBHOOK_URL]   # Bitrix por webhook, solo lectura
     herramientas: []
-    slack: null               # sin aviso aparte: una línea 🧮 en el resumen de cierre
+    slack: null               # sin aviso: los números quedan en el panel y en el parte
     disparar_despues: []
 
   limpieza:
@@ -166,5 +170,5 @@ analisis:
     artefacto: null
     procedimiento: CLAUDE.md (sección Histórico y limpieza)
     herramientas: []
-    slack: "D0BRVS7A4A3"
+    slack: null               # sin aviso (Joana, 06/12/2026): lo borrado va al parte
     disparar_despues: []

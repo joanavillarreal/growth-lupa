@@ -4,9 +4,8 @@
 para actualizar y republicar el Panel Meta Ads: se siguen trayendo los datos de Meta y del CRM
 que el panel necesita. La guardia (paso 3) se sigue corriendo porque el panel muestra sus
 alertas (`memoria/guardia.jsonl`), pero **su mensaje no se manda a Slack**: ni al canal
-#adqui-notificaciones-canales ni al DM. En el resumen de cierre, de Meta va una sola línea: si
-el panel se republicó o no y por qué. Las alertas de Meta las va a mandar **Turbo**, cuando
-Joana lo decida.
+#adqui-notificaciones-canales ni al DM. Si el panel no se pudo republicar, eso sí va al DM de
+fallas (Joana, 06/12/2026; ya no hay resumen de cierre). Las alertas de Meta son de **Turbo**.
 
 Copiado de la rutina "Agente Meta - Guardia diaria" de `agente-meta-ads` (pasos 1 a 6) y de
 `meta/referencias/panel.md`. Desde el 08/10/2026 no lee nada de ese repo. Todo se corre desde `meta/` (`cd meta`). **Solo lectura**: no se
@@ -103,7 +102,7 @@ python3 scripts/campanas_nuevas.py datos/meta-ads/guardia/<hoy>/ --json datos/me
 El mapa campaña → origen del CRM lo mantengo yo (Joana, 08/10/2026). Cada campaña que está en
 Meta (roster o gasto de 14 días) y no en el mapa se suma con `a_confirmar: true`,
 `origenes_crm: "PENDIENTE"` y el bloque sugerido por el nombre. **No invento el producto ni el
-origen**: las que siguen `a_confirmar` van al parte (`campanas_a_confirmar`; desde el 05/11/2026 no al mensaje del día, donde de Meta va una sola línea), todos
+origen**: las que siguen `a_confirmar` van al parte (`campanas_a_confirmar`; no van a Slack), todos
 los días, hasta que Joana conteste. Cuando contesta, cargo `origenes_crm`, `producto`,
 `destino` (y `fecha_evento` si es un evento) y borro `a_confirmar`. Cuando exista Turbo, las
 campañas nuevas me llegan por su parte, ya con su origen.

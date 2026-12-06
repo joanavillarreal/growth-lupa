@@ -31,5 +31,5 @@ que el funnel y Meta. Solo medición.
 Si Metricool no carga después de los reintentos: `redes_general` se registra como fallido y el
 panel se republica igual (los leads del trimestre sí están al día) con el aviso "Números de las
 cuentas sin actualizar desde <fecha>", que `panel_redes.py` pone solo cuando el último
-`redes/general/<fecha>.json` no es de hoy. El mensaje de Slack dice lo mismo. Nunca se muestran
+`redes/general/<fecha>.json` no es de hoy. El DM de fallas dice lo mismo. Nunca se muestran
 números viejos como si fueran de hoy.

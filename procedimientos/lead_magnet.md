@@ -27,8 +27,8 @@ lado. Campaña eventual con origen propio: **no entra en el CPL del núcleo de G
    republicar `leadmagnet/panel/index.html` en ese mismo link.
 4. `python3 parte.py lead_magnet ok --resumen "..." --datos leadmagnet/datos/<hoy>.json`.
    Commit de `leadmagnet/datos/` y `partes/`; push a `main`.
-5. **Sin aviso aparte en Slack:** una línea 🧮 en el resumen de cierre
-   (`procedimientos/corrida.md`, paso 4).
+5. **Sin aviso en Slack** (Joana, 06/12/2026: ya no hay resumen de cierre). Solo si algo falla
+   va al DM de fallas (`procedimientos/corrida.md`, paso 4).
 
 Si aparece un comentario `[Lead magnet]` que el script no reconoce, el prospecto sale con el paso
 «Otro»: revisar el texto y sumar el patrón en `PASOS` de `leadmagnet/tablero.py`.
