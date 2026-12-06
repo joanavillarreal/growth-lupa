@@ -1,7 +1,84 @@
 {
   "fecha": "2026-12-06",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "Q4 al 06/12: 569 generados, 182 derivados, 20 cierres; CPL USD 4,28, CAC USD 121,78. Alarma sin novedades.",
+      "error": null,
+      "herramientas": [
+        "mcp__Slack__slack_send_message"
+      ],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "alertas": [],
+        "alarma": "sin novedades: no se mandó",
+        "metricas": {
+          "q": "2026-Q4",
+          "corte": "2026-12-06",
+          "generados": 569,
+          "derivados": 182,
+          "presupuestados": 103,
+          "cerrados": 20,
+          "mrr": 4384.44,
+          "gasto_usd": 2435.6,
+          "cpl": 4.28,
+          "cac": 121.78
+        },
+        "origenes_a_decidir": [
+          {
+            "id": "AGENTE_APPER",
+            "nombre": "Agente Apper",
+            "prospectos": 12
+          },
+          {
+            "id": "UC_8CUC9U",
+            "nombre": "Webinar - Marketing con IA",
+            "prospectos": 5
+          },
+          {
+            "id": "UC_AQMO17",
+            "nombre": "Itca 2026",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_CCDPGU",
+            "nombre": "Expomecanico",
+            "prospectos": 1
+          },
+          {
+            "id": "UC_ERP4TY",
+            "nombre": "Visitas presenciales - Lu",
+            "prospectos": 6
+          },
+          {
+            "id": "UC_G0J52G",
+            "nombre": "Webinar - Rutinas, GitHub y buenas prácticas",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_KWTGAF",
+            "nombre": "Webinar - Cuenta corriente con IA",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_NCC84N",
+            "nombre": "Visitas presenciales - Santi",
+            "prospectos": 3
+          },
+          {
+            "id": "UC_TI2G28",
+            "nombre": "Workshop IA Casas de Repuestos",
+            "prospectos": 3
+          }
+        ],
+        "automaticos": []
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
