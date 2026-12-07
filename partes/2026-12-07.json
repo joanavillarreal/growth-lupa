@@ -109,6 +109,47 @@
         "comparacion": null
       },
       "para": []
+    },
+    "inversion": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:55",
+      "resumen": "8 registros creados en el SPA 1052 (03/12 a 06/12): Meta USD 98.79, Google USD 21.18. Tabla enviada al canal.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__Slack__slack_send_message"
+      ],
+      "artefacto": null,
+      "datos": {
+        "reporte": "## Carga de inversión — 03/12 a 06/12\n\nCotización: 1500 ARS = 1 USD\n\n- **Meta Ads**: 4 registros creados, USD 98.79\n- **Google Ads**: 4 registros creados, USD 21.18\n- **Total**: USD 119.97\n\n| Día | Canal | ARS | USD | ID |\n|---|---|---:|---:|---|\n| 03/12 | Google Ads | 9,571.92 | 6.38 | 994 |\n| 03/12 | Meta Ads | 50,707.64 | 33.81 | 986 |\n| 04/12 | Google Ads | 14,033.92 | 9.36 | 996 |\n| 04/12 | Meta Ads | 50,155.13 | 33.44 | 988 |\n| 05/12 | Google Ads | 4,484.97 | 2.99 | 998 |\n| 05/12 | Meta Ads | 8,433.67 | 5.62 | 990 |\n| 06/12 | Google Ads | 3,676.60 | 2.45 | 1000 |\n| 06/12 | Meta Ads | 38,885.18 | 25.92 | 992 |\n\n**Huecos anteriores al rango** (días sin registro en los últimos 60; pueden ser días en $0, revisar):\n- Google Ads: 29/11\n\n\n",
+        "creados": {
+          "meta": [
+            986,
+            988,
+            990,
+            992
+          ],
+          "google": [
+            994,
+            996,
+            998,
+            1000
+          ]
+        },
+        "rango": [
+          "2026-12-03",
+          "2026-12-06"
+        ],
+        "total_usd": 119.97,
+        "huecos_previos": {
+          "google": [
+            "2026-11-29"
+          ]
+        },
+        "slack": "https://somosait.slack.com/archives/C0C2XKTLT9N/p1796640941876709"
+      },
+      "para": []
     }
   },
   "preparacion": {
