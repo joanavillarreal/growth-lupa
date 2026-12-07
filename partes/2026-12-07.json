@@ -150,6 +150,75 @@
         "slack": "https://somosait.slack.com/archives/C0C2XKTLT9N/p1796640941876709"
       },
       "para": []
+    },
+    "redes_semana": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:58",
+      "resumen": "W49 medida y Panel de redes republicado (v68). Metricool devolvió vacíos los bloques de posts y reels de las dos marcas: sin detalle por pieza. Prospectos de redes: 1.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getBrandSettings",
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics",
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "semana": "2026-W49",
+        "titular": "Semana sin detalle por pieza: Metricool devolvió vacíos los bloques de posts y reels de las dos marcas, así que no hay mejor ni peor pieza. Gestión: Instagram orgánico 557 de alcance (-23,7% vs W48), 55 interacciones (-46,6%), 9,9% de engagement, +17 seguidores. Taller +4. Prospectos de redes: 1 (0 en la W48).",
+        "prospectos_redes": 1,
+        "gasto_awareness_ars": 31655.37,
+        "hallazgos": [
+          "Prospectos de redes: 1 en la semana (05/12), contra 0 en la W48.",
+          "Boxer Gestión: los reels siguen siendo el formato orgánico con más alcance (293 de 557) y 11,9% de engagement.",
+          "Boxer Taller: +4 seguidores (152 a 156), con 0 publicaciones propias."
+        ],
+        "alertas": [
+          "Boxer Gestión: el orgánico de Instagram bajó contra la W48: alcance 557 (-23,7%), interacciones 55 (-46,6%), engagement 9,9% (-29,8%), 0 guardados y 0 compartidos.",
+          "Boxer Gestión: +17 seguidores, la mitad que la W48 (+33).",
+          "Facebook de las dos marcas: 0 interacciones con 3 publicaciones en Gestión.",
+          "LinkedIn de Gestión sin publicar por séptima semana.",
+          "Sin detalle por pieza: los bloques de posts y reels de Metricool vinieron vacíos en las dos marcas."
+        ],
+        "metricool_piezas_vacias": true
+      },
+      "para": [
+        "conti"
+      ]
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:58",
+      "resumen": "Cuentas al 06/12: Gestión 6.229 (+17 en 7 días), Taller 156 (+4). Leads de redes Q4: 10. Panel republicado (v68).",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6229,
+            "seguidores_delta": 17,
+            "alcance_total": 26124,
+            "alcance_organico": 557,
+            "alcance_pago": 25567,
+            "engagement_pct": 9.9
+          },
+          "boxer-taller": {
+            "seguidores": 156,
+            "seguidores_delta": 4,
+            "alcance_total": 9191,
+            "alcance_organico": 33,
+            "alcance_pago": 9158,
+            "engagement_pct": 3.0
+          }
+        },
+        "leads_q4_redes": 10,
+        "datos_hasta": "2026-12-06"
+      },
+      "para": []
     }
   },
   "preparacion": {
