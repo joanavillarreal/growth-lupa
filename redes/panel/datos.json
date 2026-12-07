@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-06T07:56-03:00",
- "hoy": "2026-12-06",
+ "generado": "2026-12-07T07:57-03:00",
+ "hoy": "2026-12-07",
  "general": {
   "fecha": "2026-12-06",
   "datos_hasta": "2026-12-05",
@@ -482,15 +482,15 @@
     ]
    }
   },
-  "al_dia": true
+  "al_dia": false
  },
  "leads": {
-  "corte_snapshot": "2026-12-06",
+  "corte_snapshot": "2026-12-07",
   "trimestres": [
    {
     "etiqueta": "Q4 2026",
     "desde": "2026-10-01",
-    "hasta": "2026-12-06",
+    "hasta": "2026-12-07",
     "en_curso": true,
     "total": 10,
     "por_semana": [
@@ -533,6 +533,10 @@
      {
       "semana": "2026-W49",
       "leads": 1
+     },
+     {
+      "semana": "2026-W50",
+      "leads": 0
      }
     ],
     "derivados": 6,
@@ -609,7 +613,7 @@
     "inactivos": 5,
     "en_gestion": 0,
     "mismo_tramo": {
-     "hasta": "2026-09-05",
+     "hasta": "2026-09-06",
      "total": 22
     }
    }
@@ -617,113 +621,59 @@
   "fuente": "Bitrix24, prospectos con origen del canal Redes Sociales (config/definitions.yaml), snapshot diario del funnel"
  },
  "semana": {
-  "semana": "2026-W48",
+  "semana": "2026-W49",
   "alertas": [
-   "Boxer Gestión: el 95,1% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
-   "Boxer Gestión: ningún post o carrusel trajo seguidores (0 follows); los reels no informan follows (sin dato, no cero).",
-   "Boxer Taller: alcance orgánico de 65 personas. Con tan poco alcance los % de engagement son ruido: no se sacan conclusiones de ellos.",
-   "Boxer Taller: el 98,8% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
-   "Boxer Taller: ninguna pieza de la semana trajo seguidores (0 follows por pieza).",
-   "Las redes no trajeron ningún prospecto al CRM esta semana."
+   "Boxer Gestión: el 95,9% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
+   "Boxer Gestión: ninguna pieza de la semana trajo seguidores (0 follows por pieza).",
+   "Boxer Taller no publicó nada en Instagram esta semana.",
+   "Boxer Taller: alcance orgánico de 33 personas. Con tan poco alcance los % de engagement son ruido: no se sacan conclusiones de ellos.",
+   "Boxer Taller: el alcance orgánico cayó -49,2% contra la semana anterior.",
+   "Boxer Taller: el 99,1% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico."
   ],
   "crm": {
-   "prospectos_redes": 0,
-   "inversion_redes_ars": 38498.26,
-   "costo_por_prospecto_ars": null,
-   "var_pct": -100.0
+   "prospectos_redes": 1,
+   "inversion_redes_ars": 31655.37,
+   "costo_por_prospecto_ars": 31655.37,
+   "var_pct": null
   },
   "lectura": {
-   "titular": "Gestión publicó la visita a Casa de las Ópticas (Córdoba) en dos reels y el orgánico de Instagram subió contra la W47: 730 de alcance (+16,8%), 103 interacciones (+312%), 14,1% de engagement. Gestión +33 seguidores, Taller +3. Prospectos de redes: 0 (1 en la W47).",
+   "titular": "Semana sin detalle por pieza: Metricool devolvió vacíos los bloques de posts y reels de las dos marcas, así que no hay mejor ni peor pieza. Gestión: Instagram orgánico 557 de alcance (-23,7% vs W48), 55 interacciones (-46,6%), 9,9% de engagement, +17 seguidores. Taller +4. Prospectos de redes: 1 (0 en la W48).",
    "puntos": [
-    "Boxer Gestión, contenido: el bloque de reels trae 2 piezas del 25/11, las dos de la visita a @casadelasopticas. El reel de presentación con la charla con Gabi: 11,3% de engagement, 25 interacciones sobre 222 de alcance, 410 views, 2 compartidos, 1 guardado, view rate 38,1%. El adelanto de la visita: 4,7%, 13 interacciones sobre 275, 492 views, 2 guardados, 0 compartidos, view rate 39,9%. El bloque de posts vino vacío. Los reels no informan follows.",
-    "Boxer Gestión, captación: 6.168 a 6.201 (+33), contra +31 en la W47. Instagram orgánico: 1.897 views (+7,4%), 730 de alcance (+16,8%), 103 interacciones (+312%) y 14,1% de engagement. Por formato: reels 17,5% sobre 587 de alcance; carruseles, posts y stories sin dato de interacciones. Guardados 3 (+200%), compartidos 2.",
-    "Boxer Taller: 2 carruseles. El del 28/11 («¿Pasar al sistema es dar vuelta el taller entero?»): 4 interacciones sobre 18 de alcance (22,2%), 46 views. El del 24/11 («¿Está listo mi auto?»): 1 interacción sobre 19 (5,3%), 50 views. Los dos con 0 guardados, 0 compartidos y 0 follows. Instagram orgánico: 176 views, 65 de alcance, 5 interacciones (muestra chica, bajo el umbral de 200). Seguidores 148 a 151 (+3).",
-    "La pauta pesa casi todo: 95,1% de las views de Instagram en Gestión (36.630 de pauta contra 1.897 orgánicas) y 98,8% en Taller (14.359 contra 176). Facebook de Gestión: 53.601 views (+20,1%), 2 publicaciones, 1 interacción, +2 seguidores (1.004 a 1.006). Facebook de Taller: 16.274 views (+4,8%), 2 publicaciones, 0 interacciones, 3 a 4 seguidores. LinkedIn de Gestión: 0 publicaciones por sexta semana, 1 impresión, 108 seguidores.",
-    "Prospectos de origen redes: 0 en la semana (1 en la W47). El gasto en awareness de Meta fue de 38.498,26 ARS (JY | Awareness Boxer Taller 20.400,64 y JY | Awareness 18.097,62), sin prospectos para dividirlo. La inversión del SPA está completa (7 de 7 días): 274,51 USD. Los prospectos son del canal y no se atribuyen a ninguna pieza."
+    "Boxer Gestión, captación: 6.212 a 6.229 (+17), contra +33 en la W48. La evolución de la cuenta cuenta 3 publicaciones y 3 stories, pero el bloque de posts y el de reels vinieron vacíos: sin piezas, sin top por engagement ni por seguidores.",
+    "Boxer Gestión, Instagram orgánico por formato: reels 509 views, 293 de alcance, 35 interacciones (11,9%); stories 658 views, 198 de alcance, 16 interacciones (8,1%); posts 44 views, 20 de alcance, 4 interacciones (20,0%, muestra chica); carruseles 156 views, 46 de alcance, sin dato de interacciones. Total orgánico: 1.367 views (-27,9%), 557 de alcance (-23,7%), 55 interacciones (-46,6%), 9,9%.",
+    "Boxer Taller: 0 publicaciones según la evolución; 90 views orgánicas y 33 de alcance (bajo el umbral de 200: los % son ruido). Seguidores 152 a 156 (+4).",
+    "La pauta pesa casi todo: 95,9% de las views de Instagram en Gestión (31.598 de pauta contra 1.367 orgánicas) y 99,1% en Taller (9.532 contra 90). Facebook de Gestión: 40.684 views (-24,1%), 3 publicaciones, 0 interacciones, +3 seguidores (1.008 a 1.011). Facebook de Taller: 14.572 views (-10,5%), 0 publicaciones, 4 seguidores. LinkedIn de Gestión: 0 publicaciones por séptima semana, 3 impresiones, 108 seguidores.",
+    "Prospectos de origen redes: 1 (05/12, en proceso), contra 0 en la W48. Gasto en awareness de Meta: 31.655,37 ARS (JY | Awareness Boxer Taller 17.787,42 y JY | Awareness 13.867,95), 31.655,37 ARS por prospecto. Inversión del SPA completa (7 de 7 días): 249,75 USD. Los prospectos son del canal y no se atribuyen a ninguna pieza."
    ],
    "funciono": [
-    "Boxer Gestión: el reel de presentación de Casa de las Ópticas (25/11) fue la mejor pieza de la semana: 11,3% de engagement, 25 interacciones sobre 222 y los 2 únicos compartidos de la cuenta.",
-    "Boxer Gestión: Instagram orgánico arriba contra la W47: alcance 730 (+16,8%), interacciones 103 (+312%), engagement 14,1%, guardados 3 (+200%).",
-    "Boxer Gestión: +33 seguidores (6.168 a 6.201), por encima de la W47 (+31).",
-    "Boxer Taller: el carrusel del 28/11 con pregunta para contestar en tres palabras sacó 4 interacciones sobre 18 de alcance (22,2%, muestra chica)."
+    "Prospectos de redes: 1 en la semana (05/12), contra 0 en la W48.",
+    "Boxer Gestión: los reels siguen siendo el formato orgánico con más alcance (293 de 557) y 11,9% de engagement.",
+    "Boxer Taller: +4 seguidores (152 a 156), con 0 publicaciones propias."
    ],
    "no_funciono": [
-    "Prospectos de redes: 0 en la semana, contra 1 en la W47.",
-    "Boxer Taller: los dos carruseles sumaron 0 guardados, 0 compartidos y 0 follows; el del 24/11 quedó en 1 interacción sobre 19.",
-    "Facebook de las dos marcas: 1 interacción en total (Gestión 1, Taller 0) con 4 publicaciones.",
-    "LinkedIn de Gestión sin publicar por sexta semana."
+    "Boxer Gestión: el orgánico de Instagram bajó contra la W48: alcance 557 (-23,7%), interacciones 55 (-46,6%), engagement 9,9% (-29,8%), 0 guardados y 0 compartidos.",
+    "Boxer Gestión: +17 seguidores, la mitad que la W48 (+33).",
+    "Facebook de las dos marcas: 0 interacciones con 3 publicaciones en Gestión.",
+    "LinkedIn de Gestión sin publicar por séptima semana.",
+    "Sin detalle por pieza: los bloques de posts y reels de Metricool vinieron vacíos en las dos marcas."
    ],
-   "fuente_lectura": "Lupa de growth-lupa (30/11/2026), sobre data/2026-W48/. Metricool lista 2 reels en Gestión (los dos de Casa de las Ópticas, 25/11) y 2 carruseles en Taller; el bloque de posts de Gestión y el de reels de Taller vinieron vacíos."
+   "fuente_lectura": "Lupa de growth-lupa (07/12/2026), sobre data/2026-W49/. Metricool devolvió vacíos los bloques ig_posts e ig_reels de Boxer Gestión y Boxer Taller (rows: []), aunque la evolución de Gestión cuenta 3 publicaciones. La semana se mide una sola vez: no se re-extrae."
   },
   "marcas": {
    "boxer-gestion": {
     "nombre": "Boxer Gestión",
-    "top_engagement": [
-     {
-      "tipo": "Reel",
-      "fecha": "20261125",
-      "url": "https://www.instagram.com/reel/DgLchi8sGFO/",
-      "texto": "Les presentamos a @casadelasopticas 🚀 Un negocio que no para de crecer y buscar mejorar todos sus procesos 👨🏻‍💻",
-      "alcance": 222,
-      "interacciones": 25,
-      "engagement_pct": 11.3,
-      "guardados": 1,
-      "compartidos": 2,
-      "follows": null,
-      "view_rate_pct": 38.1
-     },
-     {
-      "tipo": "Reel",
-      "fecha": "20261125",
-      "url": "https://www.instagram.com/reel/DgK3na1hG1l/",
-      "texto": "Un poco de lo que fue la visita a @casadelasopticas 🙌🏼💙 Gracias por confiar en nosotros y por el espacio para poder entrevistarlos 🚀",
-      "alcance": 275,
-      "interacciones": 13,
-      "engagement_pct": 4.7,
-      "guardados": 2,
-      "compartidos": 0,
-      "follows": null,
-      "view_rate_pct": 39.9
-     }
-    ],
+    "top_engagement": [],
     "top_seguidores": [],
-    "publicaciones": 2
+    "publicaciones": 3
    },
    "boxer-taller": {
     "nombre": "Boxer Taller",
-    "top_engagement": [
-     {
-      "tipo": "Carrusel",
-      "fecha": "20261128",
-      "url": "https://www.instagram.com/p/DgQ6-NRod-d/",
-      "texto": "¿Pasar al sistema es dar vuelta el taller entero? No. Se empieza por la orden de trabajo y los mecánicos pueden seguir con su papel. El resto del taller sigue i",
-      "alcance": 18,
-      "interacciones": 4,
-      "engagement_pct": 22.2,
-      "guardados": 0,
-      "compartidos": 0,
-      "follows": 0,
-      "view_rate_pct": null
-     },
-     {
-      "tipo": "Carrusel",
-      "fecha": "20261124",
-      "url": "https://www.instagram.com/p/DgIPYbvFQw6/",
-      "texto": "«¿Está listo mi auto?» Y cinco minutos después: «¿Cuánto salió?» 📱",
-      "alcance": 19,
-      "interacciones": 1,
-      "engagement_pct": 5.3,
-      "guardados": 0,
-      "compartidos": 0,
-      "follows": 0,
-      "view_rate_pct": null
-     }
-    ],
+    "top_engagement": [],
     "top_seguidores": [],
-    "publicaciones": 2
+    "publicaciones": 0
    }
   },
-  "desde": "2026-11-23",
-  "hasta": "2026-11-29"
+  "desde": "2026-11-30",
+  "hasta": "2026-12-06"
  }
 }

@@ -144,6 +144,16 @@ direcciones propuestas (para no repetirlas la semana siguiente).
 
 ---
 
+## 2026-W49 — Boxer Gestión y Boxer Taller
+
+Lectura completa en `data/2026-W49/lectura.json` y en el Panel de redes. Metricool devolvió vacíos
+los bloques de posts y reels de las dos marcas (la evolución de Gestión cuenta 3 publicaciones), así
+que la semana no deja aprendizaje por pieza ni confirma ni descarta nada de la Parte 1. Lo que se
+ve a nivel cuenta: el orgánico de Gestión bajó contra la W48 (alcance -23,7%, interacciones -46,6%,
+0 guardados y 0 compartidos) y los seguidores crecieron la mitad (+17). Taller sin publicaciones.
+Prospectos de redes: 1. Si el detalle por pieza vuelve a venir vacío, es un patrón del conector a
+mirar, no una semana sin contenido.
+
 ## 2026-W48 — Boxer Gestión y Boxer Taller
 
 Lectura completa en `data/2026-W48/lectura.json` y en el Panel de redes. Gestión publicó la visita a

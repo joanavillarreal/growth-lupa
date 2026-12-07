@@ -1,61 +1,61 @@
 {
  "formato": 1,
- "generado": "2026-11-30T08:05-03:00",
+ "generado": "2026-12-07T07:57-03:00",
  "fuente": "Lupa (growth-lupa), análisis redes · semana. Orgánico y pago van separados; null = sin dato, nunca cero.",
  "semana": {
-  "semana": "2026-W48",
-  "desde": "2026-11-23",
-  "hasta": "2026-11-29",
+  "semana": "2026-W49",
+  "desde": "2026-11-30",
+  "hasta": "2026-12-06",
   "marcas": {
    "boxer-gestion": {
     "nombre": "Boxer Gestión",
     "instagram": {
-     "seguidores": 6201,
-     "seguidores_delta": 33,
-     "alcance_organico": 730,
-     "alcance_pago": 37073,
-     "alcance_total": 37803,
-     "views_organicas": 1897,
-     "views_pago": 36630,
-     "pct_views_pauta": 95.1,
-     "engagement_pct": 14.1,
-     "interacciones": 103,
-     "publicaciones": 2,
-     "stories": 0,
-     "guardados": 3,
-     "compartidos": 2,
+     "seguidores": 6229,
+     "seguidores_delta": 17,
+     "alcance_organico": 557,
+     "alcance_pago": 25567,
+     "alcance_total": 26124,
+     "views_organicas": 1367,
+     "views_pago": 31598,
+     "pct_views_pauta": 95.9,
+     "engagement_pct": 9.9,
+     "interacciones": 55,
+     "publicaciones": 3,
+     "stories": 3,
+     "guardados": 0,
+     "compartidos": 0,
      "muestra_chica": false,
-     "var_alcance_organico": 16.8,
-     "var_engagement": 252.5,
+     "var_alcance_organico": -23.7,
+     "var_engagement": -29.8,
      "formatos": [
       {
+       "formato": "Post",
+       "views": 44,
+       "alcance": 20,
+       "interacciones": 4,
+       "engagement_pct": 20.0,
+       "sin_datos_interaccion": false
+      },
+      {
        "formato": "Reel",
-       "views": 1325,
-       "alcance": 587,
-       "interacciones": 103,
-       "engagement_pct": 17.5,
+       "views": 509,
+       "alcance": 293,
+       "interacciones": 35,
+       "engagement_pct": 11.9,
+       "sin_datos_interaccion": false
+      },
+      {
+       "formato": "Story",
+       "views": 658,
+       "alcance": 198,
+       "interacciones": 16,
+       "engagement_pct": 8.1,
        "sin_datos_interaccion": false
       },
       {
        "formato": "Carrusel",
-       "views": 387,
-       "alcance": 101,
-       "interacciones": null,
-       "engagement_pct": null,
-       "sin_datos_interaccion": true
-      },
-      {
-       "formato": "Post",
-       "views": 65,
-       "alcance": 29,
-       "interacciones": null,
-       "engagement_pct": null,
-       "sin_datos_interaccion": true
-      },
-      {
-       "formato": "Story",
-       "views": 120,
-       "alcance": 13,
+       "views": 156,
+       "alcance": 46,
        "interacciones": null,
        "engagement_pct": null,
        "sin_datos_interaccion": true
@@ -63,92 +63,62 @@
      ]
     },
     "facebook": {
-     "seguidores": 1006,
-     "seguidores_delta": 2,
-     "views": 53601,
-     "publicaciones": 2
+     "seguidores": 1011,
+     "seguidores_delta": 3,
+     "views": 40684,
+     "publicaciones": 3
     },
     "linkedin": {
      "seguidores": 108,
      "seguidores_delta": 0,
-     "impresiones": 1,
+     "impresiones": 3,
      "publicaciones": 0,
      "engagement_pct": 0.0
     },
-    "mejores_piezas": [
-     {
-      "formato": "Reel",
-      "fecha": "20261125",
-      "url": "https://www.instagram.com/reel/DgLchi8sGFO/",
-      "tema": "Les presentamos a @casadelasopticas 🚀 Un negocio que no para de crecer y buscar mejorar todos sus procesos 👨🏻‍💻",
-      "alcance": 222,
-      "interacciones": 25,
-      "engagement_pct": 11.3,
-      "guardados": 1,
-      "compartidos": 2,
-      "follows": null,
-      "views": 410,
-      "view_rate_pct": 38.1
-     }
-    ],
-    "peores_piezas": [
-     {
-      "formato": "Reel",
-      "fecha": "20261125",
-      "url": "https://www.instagram.com/reel/DgK3na1hG1l/",
-      "tema": "Un poco de lo que fue la visita a @casadelasopticas 🙌🏼💙 Gracias por confiar en nosotros y por el espacio para poder entrevistarlos 🚀",
-      "alcance": 275,
-      "interacciones": 13,
-      "engagement_pct": 4.7,
-      "guardados": 2,
-      "compartidos": 0,
-      "follows": null,
-      "views": 492,
-      "view_rate_pct": 39.9
-     }
-    ]
+    "mejores_piezas": [],
+    "peores_piezas": []
    },
    "boxer-taller": {
     "nombre": "Boxer Taller",
     "instagram": {
-     "seguidores": 151,
-     "seguidores_delta": 3,
-     "alcance_organico": 65,
-     "alcance_pago": 14022,
-     "alcance_total": 14087,
-     "views_organicas": 176,
-     "views_pago": 14359,
-     "pct_views_pauta": 98.8,
-     "engagement_pct": 7.7,
-     "interacciones": 5,
-     "publicaciones": 2,
+     "seguidores": 156,
+     "seguidores_delta": 4,
+     "alcance_organico": 33,
+     "alcance_pago": 9158,
+     "alcance_total": 9191,
+     "views_organicas": 90,
+     "views_pago": 9532,
+     "pct_views_pauta": 99.1,
+     "engagement_pct": 3.0,
+     "interacciones": 1,
+     "publicaciones": 0,
      "stories": 0,
      "guardados": 0,
      "compartidos": 0,
      "muestra_chica": true,
-     "var_alcance_organico": 54.8,
-     "var_engagement": 220.8,
+     "var_alcance_organico": -49.2,
+     "var_engagement": -61.0,
      "formatos": [
       {
+       "formato": "Post",
+       "views": 6,
+       "alcance": 2,
+       "interacciones": 1,
+       "engagement_pct": 50.0,
+       "sin_datos_interaccion": false
+      },
+      {
        "formato": "Carrusel",
-       "views": 146,
-       "alcance": 52,
+       "views": 62,
+       "alcance": 20,
        "interacciones": null,
        "engagement_pct": null,
        "sin_datos_interaccion": true
       },
       {
-       "formato": "Post",
-       "views": 19,
-       "alcance": 0,
-       "interacciones": 5,
-       "engagement_pct": null,
-       "sin_datos_interaccion": false
-      },
-      {
        "formato": "Reel",
-       "views": 11,
-       "alcance": 13,
+       "views": 22,
+       "alcance": 11,
        "interacciones": null,
        "engagement_pct": null,
        "sin_datos_interaccion": true
@@ -157,82 +127,52 @@
     },
     "facebook": {
      "seguidores": 4,
-     "seguidores_delta": 1,
-     "views": 16274,
-     "publicaciones": 2
+     "seguidores_delta": 0,
+     "views": 14572,
+     "publicaciones": 0
     },
     "linkedin": null,
-    "mejores_piezas": [
-     {
-      "formato": "Carrusel",
-      "fecha": "20261128",
-      "url": "https://www.instagram.com/p/DgQ6-NRod-d/",
-      "tema": "¿Pasar al sistema es dar vuelta el taller entero? No. Se empieza por la orden de trabajo y los mecánicos pueden seguir con su papel. El resto del taller sigue igual.",
-      "alcance": 18,
-      "interacciones": 4,
-      "engagement_pct": 22.2,
-      "guardados": 0,
-      "compartidos": 0,
-      "follows": 0,
-      "views": 46,
-      "view_rate_pct": null
-     }
-    ],
-    "peores_piezas": [
-     {
-      "formato": "Carrusel",
-      "fecha": "20261124",
-      "url": "https://www.instagram.com/p/DgIPYbvFQw6/",
-      "tema": "«¿Está listo mi auto?» Y cinco minutos después: «¿Cuánto salió?» 📱",
-      "alcance": 19,
-      "interacciones": 1,
-      "engagement_pct": 5.3,
-      "guardados": 0,
-      "compartidos": 0,
-      "follows": 0,
-      "views": 50,
-      "view_rate_pct": null
-     }
-    ]
+    "mejores_piezas": [],
+    "peores_piezas": []
    }
   },
-  "titular": "Gestión publicó la visita a Casa de las Ópticas (Córdoba) en dos reels y el orgánico de Instagram subió contra la W47: 730 de alcance (+16,8%), 103 interacciones (+312%), 14,1% de engagement. Gestión +33 seguidores, Taller +3. Prospectos de redes: 0 (1 en la W47).",
+  "titular": "Semana sin detalle por pieza: Metricool devolvió vacíos los bloques de posts y reels de las dos marcas, así que no hay mejor ni peor pieza. Gestión: Instagram orgánico 557 de alcance (-23,7% vs W48), 55 interacciones (-46,6%), 9,9% de engagement, +17 seguidores. Taller +4. Prospectos de redes: 1 (0 en la W48).",
   "funciono": [
-   "Boxer Gestión: el reel de presentación de Casa de las Ópticas (25/11) fue la mejor pieza de la semana: 11,3% de engagement, 25 interacciones sobre 222 y los 2 únicos compartidos de la cuenta.",
-   "Boxer Gestión: Instagram orgánico arriba contra la W47: alcance 730 (+16,8%), interacciones 103 (+312%), engagement 14,1%, guardados 3 (+200%).",
-   "Boxer Gestión: +33 seguidores (6.168 a 6.201), por encima de la W47 (+31).",
-   "Boxer Taller: el carrusel del 28/11 con pregunta para contestar en tres palabras sacó 4 interacciones sobre 18 de alcance (22,2%, muestra chica)."
+   "Prospectos de redes: 1 en la semana (05/12), contra 0 en la W48.",
+   "Boxer Gestión: los reels siguen siendo el formato orgánico con más alcance (293 de 557) y 11,9% de engagement.",
+   "Boxer Taller: +4 seguidores (152 a 156), con 0 publicaciones propias."
   ],
   "no_funciono": [
-   "Prospectos de redes: 0 en la semana, contra 1 en la W47.",
-   "Boxer Taller: los dos carruseles sumaron 0 guardados, 0 compartidos y 0 follows; el del 24/11 quedó en 1 interacción sobre 19.",
-   "Facebook de las dos marcas: 1 interacción en total (Gestión 1, Taller 0) con 4 publicaciones.",
-   "LinkedIn de Gestión sin publicar por sexta semana."
+   "Boxer Gestión: el orgánico de Instagram bajó contra la W48: alcance 557 (-23,7%), interacciones 55 (-46,6%), engagement 9,9% (-29,8%), 0 guardados y 0 compartidos.",
+   "Boxer Gestión: +17 seguidores, la mitad que la W48 (+33).",
+   "Facebook de las dos marcas: 0 interacciones con 3 publicaciones en Gestión.",
+   "LinkedIn de Gestión sin publicar por séptima semana.",
+   "Sin detalle por pieza: los bloques de posts y reels de Metricool vinieron vacíos en las dos marcas."
   ],
   "alertas": [
-   "Boxer Gestión: el 95,1% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
-   "Boxer Gestión: ningún post o carrusel trajo seguidores (0 follows); los reels no informan follows (sin dato, no cero).",
-   "Boxer Taller: alcance orgánico de 65 personas. Con tan poco alcance los % de engagement son ruido: no se sacan conclusiones de ellos.",
-   "Boxer Taller: el 98,8% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
-   "Boxer Taller: ninguna pieza de la semana trajo seguidores (0 follows por pieza).",
-   "Las redes no trajeron ningún prospecto al CRM esta semana."
+   "Boxer Gestión: el 95,9% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
+   "Boxer Gestión: ninguna pieza de la semana trajo seguidores (0 follows por pieza).",
+   "Boxer Taller no publicó nada en Instagram esta semana.",
+   "Boxer Taller: alcance orgánico de 33 personas. Con tan poco alcance los % de engagement son ruido: no se sacan conclusiones de ellos.",
+   "Boxer Taller: el alcance orgánico cayó -49,2% contra la semana anterior.",
+   "Boxer Taller: el 99,1% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico."
   ],
   "prospectos_redes_semana": {
-   "prospectos_redes": 0,
-   "inversion_redes_ars": 38498.26,
-   "costo_por_prospecto_ars": null,
-   "var_pct": -100.0
+   "prospectos_redes": 1,
+   "inversion_redes_ars": 31655.37,
+   "costo_por_prospecto_ars": 31655.37,
+   "var_pct": null
   }
  },
  "leads_trimestre": {
-  "corte_snapshot": "2026-11-30",
+  "corte_snapshot": "2026-12-07",
   "trimestres": [
    {
     "etiqueta": "Q4 2026",
     "desde": "2026-10-01",
-    "hasta": "2026-11-30",
+    "hasta": "2026-12-07",
     "en_curso": true,
-    "total": 8,
+    "total": 10,
     "por_semana": [
      {
       "semana": "2026-W40",
@@ -268,17 +208,21 @@
      },
      {
       "semana": "2026-W48",
-      "leads": 0
+      "leads": 1
      },
      {
       "semana": "2026-W49",
+      "leads": 1
+     },
+     {
+      "semana": "2026-W50",
       "leads": 0
      }
     ],
-    "derivados": 5,
+    "derivados": 6,
     "no_utiles": 0,
     "inactivos": 3,
-    "en_gestion": 0
+    "en_gestion": 1
    },
    {
     "etiqueta": "Q3 2026",
@@ -349,8 +293,8 @@
     "inactivos": 5,
     "en_gestion": 0,
     "mismo_tramo": {
-     "hasta": "2026-08-30",
-     "total": 20
+     "hasta": "2026-09-06",
+     "total": 22
     }
    }
   ],

@@ -1,0 +1,128 @@
+{
+  "semana": "2026-W49",
+  "marca": "boxer-gestion",
+  "nombre": "Boxer Gestion",
+  "modo_lectura": "optimizacion",
+  "desde": "2026-11-30",
+  "hasta": "2026-12-06",
+  "instagram": {
+    "formatos": [
+      {
+        "formato": "Post",
+        "views": 44,
+        "alcance": 20,
+        "interacciones": 4,
+        "engagement_pct": 20.0,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Reel",
+        "views": 509,
+        "alcance": 293,
+        "interacciones": 35,
+        "engagement_pct": 11.9,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Story",
+        "views": 658,
+        "alcance": 198,
+        "interacciones": 16,
+        "engagement_pct": 8.1,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Carrusel",
+        "views": 156,
+        "alcance": 46,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      }
+    ],
+    "organico": {
+      "views": 1367,
+      "alcance": 557,
+      "interacciones": 55,
+      "engagement_pct": 9.9
+    },
+    "pauta": {
+      "views": 31598,
+      "alcance": 25567
+    },
+    "pct_views_de_pauta": 95.9,
+    "alcance_total_cuenta": 26124,
+    "audiencia": {
+      "views_seguidores": 5828,
+      "views_no_seguidores": 27130,
+      "pct_seguidores": 17.7,
+      "pct_no_seguidores": 82.3,
+      "incluye_pauta": true,
+      "advertencia": "Incluye pauta: Metricool no permite cruzar audiencia con tipo de contenido. Con pauta alta, el % de no seguidores mide la campaña, no el alcance del contenido."
+    },
+    "seguidores": {
+      "inicio": 6212,
+      "fin": 6229,
+      "delta": 17,
+      "delta_pct": 0.3
+    },
+    "publicaciones": 3,
+    "stories_publicadas": 3,
+    "piezas": [],
+    "top_por_engagement": [],
+    "top_por_seguidores_ganados": [],
+    "guardados_totales": 0,
+    "compartidos_totales": 0,
+    "muestra_chica": false
+  },
+  "facebook": {
+    "views_contenido": 40684,
+    "publicaciones": 3,
+    "interacciones": 0,
+    "reels_publicados": 0,
+    "views_reels": 0,
+    "seguidores": {
+      "inicio": 1008,
+      "fin": 1011,
+      "delta": 3
+    }
+  },
+  "linkedin": {
+    "impresiones": 3,
+    "publicaciones": 0,
+    "interacciones": 0,
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "clics": 0,
+    "engagement_pct_sobre_impresiones": 0.0,
+    "seguidores": {
+      "inicio": 108,
+      "fin": 108,
+      "delta": 0
+    }
+  },
+  "comparativa": {
+    "hay_semana_previa": true,
+    "semana_previa": "2026-W48",
+    "instagram": {
+      "views_organicas": -27.9,
+      "alcance_organico": -23.7,
+      "interacciones": -46.6,
+      "engagement_pct": -29.8,
+      "seguidores": 0.5,
+      "publicaciones": 50.0,
+      "guardados": -100.0
+    },
+    "facebook": {
+      "views_contenido": -24.1,
+      "interacciones": -100.0,
+      "seguidores": 0.5
+    },
+    "linkedin": {
+      "impresiones": 200.0,
+      "interacciones": null,
+      "seguidores": 0.0
+    }
+  }
+}
