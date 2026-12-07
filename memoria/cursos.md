@@ -187,3 +187,6 @@ es alerta se anota acá, con fecha y evento.)_
     (verificado). UC_TI2G28 queda con 5 prospectos.
   La corrida de las 07:59 fue antes de la carga: se remidió a pedido de Vent. El conjunto de
   WhatsApp pausado siguió en $ 14.216,54 (no volvió a subir desde el 04/12).
+- 07/12, Vent: los cuatro cargados ese día quedaron con `aCargo` Joana (les escribe ella). Vent dice
+  que los comentarios de la negociación 13198 y del prospecto 4618 están cargados en Bitrix; yo no
+  lo verifiqué. No cambia ningún número del panel.
