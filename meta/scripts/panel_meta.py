@@ -581,7 +581,12 @@ def leer_drive_anuncios():
 def leer_config_campanas():
     try:
         with open(os.path.join(RAIZ, "config", "campanas.json"), encoding="utf-8") as f:
-            return {c["nombre"]: c for c in json.load(f).get("campanas", [])}
+            out = {}
+            for c in json.load(f).get("campanas", []):
+                for n in c.get("nombres_anteriores", []):   # renombradas sin publicar
+                    out.setdefault(n, c)
+                out[c["nombre"]] = c
+            return out
     except Exception:                               # noqa: BLE001
         return {}
 

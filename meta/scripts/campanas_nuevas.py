@@ -68,7 +68,8 @@ def main():
 
     with open(a.mapa, encoding="utf-8") as f:
         cfg = json.load(f)
-    conocidas = {c["nombre"] for c in cfg["campanas"]}
+    conocidas = {n for c in cfg["campanas"] for n in [c["nombre"], *c.get("nombres_anteriores", [])]}
+    ids_conocidos = {c["id_meta"] for c in cfg["campanas"] if c.get("id_meta")}
     hoy = os.path.basename(os.path.normpath(a.carpeta))
     try:
         datetime.date.fromisoformat(hoy)
@@ -77,7 +78,7 @@ def main():
 
     nuevas = []
     for nombre, x in sorted(en_meta(a.carpeta).items()):
-        if nombre in conocidas:
+        if nombre in conocidas or (x.get("id") and x["id"] in ids_conocidos):
             continue
         b = bloque_de(nombre)
         nueva = {

@@ -149,8 +149,8 @@ def fechas_de_evento(ruta=CAMPANAS_JSON):
         print(f"[aviso] no se pudo leer campanas.json ({e}): G4a no corre.",
               file=sys.stderr)
         return {}
-    return {c["nombre"]: c["fecha_evento"] for c in cfg.get("campanas", [])
-            if c.get("fecha_evento")}
+    return {n: c["fecha_evento"] for c in cfg.get("campanas", []) if c.get("fecha_evento")
+            for n in [c["nombre"], *c.get("nombres_anteriores", [])]}
 
 
 def leer(carpeta, nombre, obligatorio=True, sub="mcp"):

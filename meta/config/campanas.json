@@ -25,7 +25,11 @@
     "sigue gastando despues de esa fecha: nadie se puede anotar a algo que ya paso.",
     "Sin este campo la guardia NO opina de esa campana — no adivina la fecha del",
     "nombre, porque apagar plata por una corazonada es peor que no avisar.",
-    "Cargarlo al dar de alta la campana del evento. Agregado 2026-09-15."
+    "Cargarlo al dar de alta la campana del evento. Agregado 2026-09-15.",
+    "",
+    "nombres_anteriores: [\"...\"] — nombres con los que la campana todavia puede venir de Meta",
+    "(renombrada y sin publicar). Los scripts la reconocen por cualquiera de ellos o por id_meta.",
+    "Agregado 2026-12-07."
   ],
   "origenes": {
     "Meta Ads Formulario": "3",
@@ -45,7 +49,8 @@
     "Web Boxer": "UC_UNW1H0",
     "Form tienda nube": "UC_8N2HTG",
     "Entrevista Campana Repuestos": "UC_QJA9X4",
-    "Webinar Ordenar Stock": "UC_V7TMQ9"
+    "Webinar Ordenar Stock": "UC_V7TMQ9",
+    "Webinar - Rutinas, GitHub y buenas prácticas": "UC_G0J52G"
   },
   "contraste_organico": [
     "Redes"
@@ -361,6 +366,29 @@
       "activa": true,
       "a_confirmar": true,
       "nota": "Agregada por Lupa el 2026-12-04: estaba en Meta y no en el mapa. Bloque sugerido por el nombre. Falta que Joana confirme producto y origen del CRM (y fecha_evento, si es un evento)."
+    },
+    {
+      "nombre": "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META)",
+      "id_meta": "120255734278580427",
+      "nombres_anteriores": [
+        "JY | Webinar Rutinas, GitHub y Claude para casas de repuestos - 17 DIC 2026 (AGENTE META)"
+      ],
+      "grupo": "eventual",
+      "bloque": "evento",
+      "destino": "formulario",
+      "origenes_crm": [
+        "Webinar - Rutinas, GitHub y buenas prácticas"
+      ],
+      "activa": false,
+      "producto": "boxer_gestion",
+      "fecha_evento": "2026-12-17",
+      "codigo_evento": "WEB-1712",
+      "formulario": "Formulario general de webinars (id 1427553552144428)",
+      "conjuntos": [
+        "WEB-1712 | Conjunto 1 - Probado + similares (id 120255734279990427), 4.000 ARS/dia",
+        "WEB-1712 | Conjunto 2 - Intereses (id 120255734280310427), 4.000 ARS/dia"
+      ],
+      "nota": "Agregada por Lupa el 2026-12-07 por aviso de Turbo (a pedido de Joana). Producto Boxer Gestion, origen 'Webinar - Rutinas, GitHub y buenas practicas' (UC_G0J52G), segun Turbo. Webinar jueves 17/12/2026 13 hs; la campana termina el 17/12 a las 13:00. Codigo WEB-1712 (n8n lo busca en el nombre del anuncio o del conjunto). Renombrada el 07/12: hasta que Joana publique, Meta puede devolver el nombre anterior (nombres_anteriores). Al 07/12 todo en pausa; la activa Joana. El Conjunto 2 es una prueba de intereses frios (IA y autopartes) contra el Conjunto 1 (publico tibio): se compara que % de los anotados son casas de repuestos y cuantos asisten."
     }
   ],
   "conjuntos_excepcion": [
