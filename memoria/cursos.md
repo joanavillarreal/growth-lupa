@@ -195,7 +195,8 @@ es alerta se anota acá, con fecha y evento.)_
   4 en «Anotado». Quedan 6 sin grupo.
 - 07/12, Vent: a pedido de Joana, todos los del 15/12 pasaron a «Confirmó». Verificado en la agenda:
   el grupo queda con 5 de 10 lugares, los 5 confirmados. Se fue el aviso de «Anotado» en un grupo.
-- 07/12, Vent: nuevo anotado que sumó Joana directamente (origen «Contacto de Joana»). No es cliente,
+- 07/12, Vent: nuevo anotado que sumó Joana directamente (corrección de Vent: llegó por el anuncio a
+  WhatsApp, origen «Meta · WhatsApp», verificado en la agenda; no «Contacto de Joana»). No es cliente,
   es dato nuevo, está confirmado en el 15/12 y a cargo de Joana. Prospecto 6100, contacto 25578,
   con UC_TI2G28 (verificado en Bitrix y en la agenda). El 15/12 queda con 6 de 10, todos
   confirmados, y UC_TI2G28 con 6 prospectos.
