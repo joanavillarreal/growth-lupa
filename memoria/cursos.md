@@ -178,3 +178,12 @@ es alerta se anota acá, con fecha y evento.)_
   carga ya no está PENDIENTE: los nuevos no clientes los carga Vent cuando Joana lo pide; los
   clientes no se cargan y a las reactivaciones no se les cambia el origen. Desde ese día el
   script avisa si un `bitrixLead` de la agenda no tiene el origen en Bitrix, o al revés.
+- 07/12, Vent: Joana pasó el CSV completo del formulario (30/11 al 06/12) y faltaban cuatro. Los
+  cuatro son no clientes, sin grupo, con origen «Meta · formulario» y `aCargo` vacío hasta que
+  Joana diga quién los contacta:
+  - Dos reactivaciones: la negociación 13198, con comentario, y el prospecto 4618 del Webinar
+    Mostrador, con comentario. Verifiqué en Bitrix el origen del 4618.
+  - Dos datos nuevos: los prospectos 6096 y 6098, con UC_TI2G28, etapa Webinars y responsable 38
+    (verificado). UC_TI2G28 queda con 5 prospectos.
+  La corrida de las 07:59 fue antes de la carga: se remidió a pedido de Vent. El conjunto de
+  WhatsApp pausado siguió en $ 14.216,54 (no volvió a subir desde el 04/12).
