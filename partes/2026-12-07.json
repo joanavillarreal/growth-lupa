@@ -1,7 +1,69 @@
 {
   "fecha": "2026-12-07",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "Snapshot 2026-12-07 (2176 prospectos, 1321 negociaciones); Monitor republicado (v112). Alarma calculada, no enviada: Google Ads sin prospectos 05-06/12 y origen sin mapear Webinar - Marketing con IA.",
+      "error": null,
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "alarma": "**Agente Growth · Alarma de adquisición** — 7 de diciembre\n\n🔴 **Google Ads sin prospectos 2 días seguidos**\nSin un solo prospecto entre 2026-12-05 y 2026-12-06.\n_→ Revisar si la campaña está activa y si el formulario sigue enviando a Bitrix._\n\n🟠 **Origen sin mapear: Webinar - Marketing con IA**\n1 prospectos ayer con un origen que no pertenece a ningún canal.\n_→ Asignarlo a un canal en config/definitions.yaml._",
+        "origenes_a_decidir": [
+          [
+            "AGENTE_APPER",
+            "Agente Apper",
+            12
+          ],
+          [
+            "UC_8CUC9U",
+            "Webinar - Marketing con IA",
+            8
+          ],
+          [
+            "UC_AQMO17",
+            "Itca 2026",
+            0
+          ],
+          [
+            "UC_CCDPGU",
+            "Expomecanico",
+            1
+          ],
+          [
+            "UC_ERP4TY",
+            "Visitas presenciales - Lu",
+            6
+          ],
+          [
+            "UC_G0J52G",
+            "Webinar - Rutinas, GitHub y buenas prácticas",
+            0
+          ],
+          [
+            "UC_KWTGAF",
+            "Webinar - Cuenta corriente con IA",
+            0
+          ],
+          [
+            "UC_NCC84N",
+            "Visitas presenciales - Santi",
+            3
+          ],
+          [
+            "UC_TI2G28",
+            "Workshop IA Casas de Repuestos",
+            3
+          ]
+        ],
+        "origenes_automaticos": []
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
