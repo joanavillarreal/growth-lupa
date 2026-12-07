@@ -193,3 +193,5 @@ es alerta se anota acá, con fecha y evento.)_
 - 07/12, Vent: primer confirmado del 15/12 (Pablo Cardetti, dato nuevo, prospecto 6098), anotado por
   Joana en estado «Confirmó» (verificado en la agenda). El 15/12 queda con 5 anotados: 1 confirmado y
   4 en «Anotado». Quedan 6 sin grupo.
+- 07/12, Vent: a pedido de Joana, todos los del 15/12 pasaron a «Confirmó». Verificado en la agenda:
+  el grupo queda con 5 de 10 lugares, los 5 confirmados. Se fue el aviso de «Anotado» en un grupo.

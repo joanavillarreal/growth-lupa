@@ -15,12 +15,12 @@
     "clientes_sin_avisar": 4,
     "a_confirmar": 0,
     "sin_grupo": 6,
-    "confirmaron": 1,
+    "confirmaron": 5,
     "en_espera": 0,
     "se_bajaron": 0,
     "asistieron": 0,
     "no_vinieron": 0,
-    "sin_confirmar": 10,
+    "sin_confirmar": 6,
     "derivados_agenda": 0,
     "reactivaciones": 6,
     "nuevos": 5,
@@ -41,12 +41,12 @@
       "cupo": 10,
       "estado": "Abierto",
       "anotados": 5,
-      "confirmaron": 1,
+      "confirmaron": 5,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
-      "sin_confirmar": 4,
+      "sin_confirmar": 0,
       "derivados_agenda": 0,
       "reactivaciones": 3,
       "nuevos": 2,
@@ -162,16 +162,14 @@
     }
   ],
   "alertas": [
-    "4 en un grupo con estado «Anotado»: sin confirmación registrada en la agenda",
     "4 cliente(s) sin avisar de las capacitaciones para clientes"
   ],
   "linea": "11 inscripto(s) no clientes (6 sin grupo, a definir), 4 cliente(s) aparte, Meta $ 52.245,60 y 12 lead(s) del formulario",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
   "cambios": [
-    "sin_grupo: 7 → 6",
-    "confirmaron: 0 → 1",
-    "sin_confirmar: 11 → 10",
+    "confirmaron: 1 → 5",
+    "sin_confirmar: 10 → 6",
     "grupos: actualizado"
   ]
 }
