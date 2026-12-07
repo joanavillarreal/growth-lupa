@@ -481,6 +481,29 @@
         ]
       },
       "para": []
+    },
+    "limpieza": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:59",
+      "resumen": "7 elementos borrados (0,1 MB): crudos de Metricool W41 y diarios del 08 al 11/10.",
+      "error": null,
+      "herramientas": [],
+      "artefacto": null,
+      "datos": {
+        "detalle": [
+          "Limpieza al 2026-12-07: crudos antes del 2026-10-12 · Meta antes del 2026-07-01 · fotos diarias del CRM antes del 2026-09-08",
+          "  BORRO redes/data/raw/2026-W41/boxer-gestion.json — crudo de 2026-W41 (terminó el 2026-10-11), más de 8 semanas",
+          "  BORRO redes/data/raw/2026-W41/boxer-taller.json — crudo de 2026-W41 (terminó el 2026-10-11), más de 8 semanas",
+          "  BORRO redes/data/raw/2026-W41/meta-awareness.json — crudo de 2026-W41 (terminó el 2026-10-11), más de 8 semanas",
+          "  BORRO redes/general/raw/2026-10-08 — crudo diario de Metricool, más de 8 semanas",
+          "  BORRO redes/general/raw/2026-10-09 — crudo diario de Metricool, más de 8 semanas",
+          "  BORRO redes/general/raw/2026-10-10 — crudo diario de Metricool, más de 8 semanas",
+          "  BORRO redes/general/raw/2026-10-11 — crudo diario de Metricool, más de 8 semanas",
+          "7 elementos, 0.1 MB"
+        ]
+      },
+      "para": []
     }
   },
   "preparacion": {
