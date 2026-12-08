@@ -121,6 +121,32 @@ eventos:
       cuenta: "725901852075382"
       campanas: []                     # PENDIENTE; solo las dedicadas, nunca «JY | Cursos y Webinars»
 
+  # Alta del 08/12/2026 a pedido de Joana (no vino de Vent). Los datos de la campaña los pasó
+  # Turbo el 07/12; la planilla la encontró Lupa en el Drive de Joana (creada el 04/12) y el
+  # origen se verificó en crm.status.list el 08/12. Apertura: primera inscripción real por Meta
+  # (07/12 06:38). La campaña estaba en pausa el 07/12 y el 08/12 ya estaba ACTIVE con sus dos
+  # conjuntos (verificado en Meta). El Conjunto 2 es una prueba de intereses fríos (IA y
+  # autopartes) contra el Conjunto 1 (público tibio): % de casas de repuestos y asistencia.
+  2026-12-webinar-ia-avanzada-claude:
+    nombre: "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude"
+    tipo: webinar
+    fechas: [2026-12-17]
+    hora: "13:00"
+    apertura: 2026-12-07
+    objetivos: {inscriptos_min: 40, derivacion_pct_min: 15}   # Joana, 08/12
+    planilla: 1wckLh8Mmv_1as1VBkvE4TA-8R6SJ-pQcEhJv0zYSedk   # encabezados verificados el 08/12
+    origen_crm: "Webinar - Rutinas, GitHub y buenas prácticas"
+    source_id: UC_G0J52G               # verificado en crm.status.list el 08/12/2026
+    codigo: WEB-1712                   # n8n lo busca en el nombre del anuncio o del conjunto
+    filas_prueba:                      # prueba de ClickUp del 07/12 02:33: no es inscripto
+      - {nombre: jotest, apellido: ""}
+    meta:
+      cuenta: "725901852075382"
+      campanas:                        # solo esta; nunca «JY | Cursos y Webinars»
+        # Conjuntos 120255734279990427 «WEB-1712 | Conjunto 1 - Probado + similares» y
+        # 120255734280310427 «WEB-1712 | Conjunto 2 - Intereses», $ 4.000 por día cada uno.
+        - {id: "120255734278580427", nombre: "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META)"}
+
   # Alta del 01/12/2026 a pedido de Vent. FORMATO NUEVO: workshop recurrente, gratis, solo no
   # clientes, grupos de hasta 10, un encuentro de 1 h 30 por grupo (los martes) y una semana de
   # consultas por WhatsApp con Joana Villarreal y Yamila Sampedro. Se mide por grupo y acumulado.

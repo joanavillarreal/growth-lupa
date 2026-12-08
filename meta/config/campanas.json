@@ -379,7 +379,7 @@
       "origenes_crm": [
         "Webinar - Rutinas, GitHub y buenas prácticas"
       ],
-      "activa": false,
+      "activa": true,
       "producto": "boxer_gestion",
       "fecha_evento": "2026-12-17",
       "codigo_evento": "WEB-1712",
@@ -388,7 +388,7 @@
         "WEB-1712 | Conjunto 1 - Probado + similares (id 120255734279990427), 4.000 ARS/dia",
         "WEB-1712 | Conjunto 2 - Intereses (id 120255734280310427), 4.000 ARS/dia"
       ],
-      "nota": "Agregada por Lupa el 2026-12-07 por aviso de Turbo (a pedido de Joana). Producto Boxer Gestion, origen 'Webinar - Rutinas, GitHub y buenas practicas' (UC_G0J52G), segun Turbo. Webinar jueves 17/12/2026 13 hs; la campana termina el 17/12 a las 13:00. Codigo WEB-1712 (n8n lo busca en el nombre del anuncio o del conjunto). Renombrada el 07/12: hasta que Joana publique, Meta puede devolver el nombre anterior (nombres_anteriores). Al 07/12 todo en pausa; la activa Joana. El Conjunto 2 es una prueba de intereses frios (IA y autopartes) contra el Conjunto 1 (publico tibio): se compara que % de los anotados son casas de repuestos y cuantos asisten."
+      "nota": "Agregada por Lupa el 2026-12-07 por aviso de Turbo (a pedido de Joana). Producto Boxer Gestion, origen 'Webinar - Rutinas, GitHub y buenas practicas' (UC_G0J52G), segun Turbo. Webinar jueves 17/12/2026 13 hs; la campana termina el 17/12 a las 13:00. Codigo WEB-1712 (n8n lo busca en el nombre del anuncio o del conjunto). Renombrada el 07/12: hasta que Joana publique, Meta puede devolver el nombre anterior (nombres_anteriores). Al 07/12 todo en pausa; la activa Joana. El Conjunto 2 es una prueba de intereses frios (IA y autopartes) contra el Conjunto 1 (publico tibio): se compara que % de los anotados son casas de repuestos y cuantos asisten. 08/12: ACTIVE con los dos conjuntos y Meta ya devuelve el nombre nuevo (verificado en Meta). Alta en Cursos en Vivo el 08/12 (cursos/eventos.yaml, 2026-12-webinar-ia-avanzada-claude)."
     }
   ],
   "conjuntos_excepcion": [
