@@ -20,13 +20,13 @@
   "sheet_url": "",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
-  "inversion_total": 52245.6,
+  "inversion_total": 61579.18,
   "inversion_moneda": "$",
   "inversion_detalle": [
     {
       "id": "120255714135690427",
       "nombre": "Conjunto 2 - WhatsApp - Publico probado - Copia",
-      "gasto": 11105.44,
+      "gasto": 17674.84,
       "leads": 0,
       "estado": "ACTIVE",
       "canal": "whatsapp"
@@ -34,8 +34,8 @@
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 26923.62,
-      "leads": 12,
+      "gasto": 29687.8,
+      "leads": 13,
       "estado": "ACTIVE",
       "canal": "formulario"
     },
@@ -56,27 +56,27 @@
     "aprobados": false
   },
   "stats": {
-    "total": 12,
+    "total": 14,
     "clientes": 4,
     "clientes_sin_avisar": 4,
     "a_confirmar": 0,
-    "sin_grupo": 6,
-    "confirmaron": 6,
+    "sin_grupo": 4,
+    "confirmaron": 8,
     "en_espera": 0,
     "se_bajaron": 0,
     "asistieron": 0,
     "no_vinieron": 0,
     "sin_confirmar": 6,
     "derivados_agenda": 0,
-    "en_bitrix_agenda": 6,
-    "meta_leads": 12,
+    "en_bitrix_agenda": 8,
+    "meta_leads": 13,
     "derivaciones": 0,
     "cierres": 0,
-    "prospectos_abiertos": 6,
-    "leads_prospecto": 6,
+    "prospectos_abiertos": 9,
+    "leads_prospecto": 9,
     "leads_negociacion": 0,
     "reactivaciones": 6,
-    "nuevos": 6,
+    "nuevos": 8,
     "sin_dato_existente": 0
   },
   "grupos": [
@@ -86,18 +86,18 @@
       "hora": "13:00",
       "cupo": 10,
       "estado": "Abierto",
-      "anotados": 6,
-      "confirmaron": 6,
+      "anotados": 9,
+      "confirmaron": 8,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
-      "sin_confirmar": 0,
+      "sin_confirmar": 1,
       "derivados_agenda": 0,
-      "reactivaciones": 3,
-      "nuevos": 3,
+      "reactivaciones": 4,
+      "nuevos": 5,
       "sin_dato_existente": 0,
-      "en_bitrix_agenda": 3
+      "en_bitrix_agenda": 5
     },
     {
       "id": "cebi0kfuloca1h7ajsbk",
@@ -105,18 +105,18 @@
       "hora": "13:00",
       "cupo": 10,
       "estado": "Abierto",
-      "anotados": 0,
+      "anotados": 1,
       "confirmaron": 0,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
-      "sin_confirmar": 0,
+      "sin_confirmar": 1,
       "derivados_agenda": 0,
       "reactivaciones": 0,
-      "nuevos": 0,
+      "nuevos": 1,
       "sin_dato_existente": 0,
-      "en_bitrix_agenda": 0
+      "en_bitrix_agenda": 1
     },
     {
       "id": "x8svxm7eiagywa28t6nu",
@@ -139,7 +139,7 @@
     }
   ],
   "por_origen": {
-    "Meta · WhatsApp": 3,
+    "Meta · WhatsApp": 5,
     "Meta · formulario": 9
   },
   "pendientes": [
@@ -169,15 +169,19 @@
     },
     {
       "fecha": "2026-12-07",
-      "nuevos": 2,
-      "acumulado": 12
+      "nuevos": 4,
+      "acumulado": 14
     }
   ],
   "agenda": [],
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 6
+      "n": 8
+    },
+    {
+      "nombre": "Prospecto no útil",
+      "n": 1
     }
   ],
   "grupo_solo_confirmados": true

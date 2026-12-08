@@ -1,0 +1,118 @@
+{
+  "slug": "2026-12-webinar-contenido-ia",
+  "nombre": "Webinar: Marketing con IA para casas de repuestos",
+  "estado": "inscripcion_abierta",
+  "fecha": "2026-12-08",
+  "evento": [
+    "2026-12-10"
+  ],
+  "stats": {
+    "total": 24,
+    "clientes_si": 4,
+    "clientes_no": 20,
+    "asistentes": 0,
+    "meta_leads": 23,
+    "derivaciones": 0,
+    "cierres": 0,
+    "leads_prospecto": 15,
+    "leads_negociacion": 4,
+    "prospectos_abiertos": 15
+  },
+  "inversion_total": 36491.75,
+  "inversion_detalle": [
+    {
+      "id": "120255710425210427",
+      "nombre": "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)",
+      "gasto": 36491.75
+    }
+  ],
+  "signups_por_dia": [
+    {
+      "fecha": "2026-12-03",
+      "nuevos": 4,
+      "acumulado": 4
+    },
+    {
+      "fecha": "2026-12-04",
+      "nuevos": 5,
+      "acumulado": 9
+    },
+    {
+      "fecha": "2026-12-06",
+      "nuevos": 2,
+      "acumulado": 11
+    },
+    {
+      "fecha": "2026-12-07",
+      "nuevos": 8,
+      "acumulado": 19
+    },
+    {
+      "fecha": "2026-12-08",
+      "nuevos": 5,
+      "acumulado": 24
+    }
+  ],
+  "etapas_crm": [
+    {
+      "nombre": "Webinars",
+      "n": 15
+    }
+  ],
+  "composicion": {
+    "estado_crm": {
+      "Nuevo — creado en CRM": 14,
+      "Cliente Boxer": 2,
+      "Dice ser cliente — no está en el CRM": 2,
+      "Pendiente": 1,
+      "Existente — reactivación": 4,
+      "No procesado": 1
+    },
+    "tipo_bitrix": {
+      "Prospecto": 15,
+      "Negociación": 4,
+      "Prospecto cerrado": 1,
+      "Contacto sin registro": 2,
+      "—": 2
+    },
+    "fuente": {
+      "Meta": 23,
+      "ClickUp": 1
+    },
+    "asistentes_por_estado_crm": {}
+  },
+  "bitrix": {
+    "prospectos": 15,
+    "negociaciones": 0,
+    "derivaciones": 0,
+    "prospectos_abiertos": 15,
+    "cierres": 0
+  },
+  "ritmo": {
+    "objetivo": "más de 40",
+    "dias_corridos": 6,
+    "faltan_dias": 2,
+    "por_dia": 4.0,
+    "faltan_inscriptos": 17,
+    "necesario_por_dia": 8.5
+  },
+  "alertas": [
+    "1 teléfono(s) inválido(s): no recibieron la confirmación ni entraron al CRM (corregir a mano)",
+    "1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)",
+    "valores de «Estado CRM» fuera de la lista (quedan sin mensaje de cosecha): «Pendiente» (1)",
+    "1 prospecto(s) con el origen del evento en Bitrix que no están en la planilla (IDs 6058): entraron por otro lado; avisar, no tocar"
+  ],
+  "filas_prueba_excluidas": 1,
+  "cambios": [
+    "total: 14 → 24",
+    "clientes_si: 3 → 4",
+    "clientes_no: 11 → 20",
+    "meta_leads: 13 → 23",
+    "leads_prospecto: 8 → 15",
+    "leads_negociacion: 3 → 4",
+    "prospectos_abiertos: 8 → 15",
+    "inversion_total: 25431.08 → 36491.75",
+    "signups_por_dia: actualizado",
+    "etapas_crm: actualizado"
+  ]
+}
