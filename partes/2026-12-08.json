@@ -114,6 +114,42 @@
         "comparacion": null
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:03",
+      "resumen": "Panel de redes republicado (v69), cuentas al 07/12. Gestión 6.241 seguidores (+27 en 7 días), engagement orgánico 9,9%; Taller 157 (+4). Leads de redes Q4: 10.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6241,
+            "seguidores_delta_7d": 27,
+            "alcance_7d": 25231,
+            "alcance_organico_7d": 544,
+            "alcance_pago_7d": 24687,
+            "engagement_pct": 9.9,
+            "muestra_chica": false
+          },
+          "boxer-taller": {
+            "seguidores": 157,
+            "seguidores_delta_7d": 4,
+            "alcance_7d": 9160,
+            "alcance_organico_7d": 29,
+            "alcance_pago_7d": 9131,
+            "engagement_pct": 0.0,
+            "muestra_chica": true
+          }
+        },
+        "leads_q4": 10,
+        "datos_hasta": "2026-12-07"
+      },
+      "para": []
     }
   },
   "preparacion": {
