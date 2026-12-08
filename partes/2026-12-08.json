@@ -1,7 +1,70 @@
 {
   "fecha": "2026-12-08",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:52",
+      "resumen": "Snapshot del 08/12 ingerido, Monitor republicado (v113). Alarma: 2 orígenes sin mapear con prospectos ayer (Webinar - Marketing con IA, Workshop IA Casas de Repuestos); 9 orígenes a decidir por Joana.",
+      "error": null,
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "alarma": "**Agente Growth · Alarma de adquisición** — 8 de diciembre\n\n🟠 **Origen sin mapear: Webinar - Marketing con IA**\n4 prospectos ayer con un origen que no pertenece a ningún canal.\n_→ Asignarlo a un canal en config/definitions.yaml._\n\n🟠 **Origen sin mapear: Workshop IA Casas de Repuestos**\n6 prospectos ayer con un origen que no pertenece a ningún canal.\n_→ Asignarlo a un canal en config/definitions.yaml._",
+        "origenes_a_decidir": [
+          {
+            "id": "AGENTE_APPER",
+            "nombre": "Agente Apper",
+            "prospectos": 12
+          },
+          {
+            "id": "UC_8CUC9U",
+            "nombre": "Webinar - Marketing con IA",
+            "prospectos": 15
+          },
+          {
+            "id": "UC_AQMO17",
+            "nombre": "Itca 2026",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_CCDPGU",
+            "nombre": "Expomecanico",
+            "prospectos": 1
+          },
+          {
+            "id": "UC_ERP4TY",
+            "nombre": "Visitas presenciales - Lu",
+            "prospectos": 6
+          },
+          {
+            "id": "UC_G0J52G",
+            "nombre": "Webinar - Rutinas, GitHub y buenas prácticas",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_KWTGAF",
+            "nombre": "Webinar - Cuenta corriente con IA",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_NCC84N",
+            "nombre": "Visitas presenciales - Santi",
+            "prospectos": 3
+          },
+          {
+            "id": "UC_TI2G28",
+            "nombre": "Workshop IA Casas de Repuestos",
+            "prospectos": 9
+          }
+        ],
+        "origenes_automaticos": [],
+        "snapshot": "2026-12-08: 2196 prospectos, 1325 negociaciones, 499 registros de gasto"
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
