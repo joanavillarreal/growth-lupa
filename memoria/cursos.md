@@ -22,6 +22,7 @@ es alerta se anota acá, con fecha y evento.)_
   mitad de la inscripción no está perdido.
 - Es el segundo webinar de IA en tres semanas (antecedente: «Decidí mejor con IA», 19/11).
   Joana quiere que este recupere los datos que ese no trajo (p. ej. «Asistió» sin cargar).
+- 09/12: lo da Joana Villarreal sola (Yamil ya no), según Vent.
 - 30/11: nombre «Contenidos con IA para vender» y expositores Joana Villarreal y Yamil; ese
   mismo día Joana cambió el nombre a «Marketing con IA para casas de repuestos».
 - Planilla, origen en Bitrix, campañas de Meta y apertura real: PENDIENTES. No estimarlos.
