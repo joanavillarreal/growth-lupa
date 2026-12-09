@@ -1,0 +1,98 @@
+{
+  "corrida": "2026-12-09",
+  "datos_hasta": "2026-12-08",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 698635.59,
+      "gasto_total": 698635.59,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 698635.59,
+      "gasto_total": 698635.59,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 67577.26,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-02": 5,
+      "2026-12-03": 4,
+      "2026-12-04": 9,
+      "2026-12-05": 2,
+      "2026-12-06": 3,
+      "2026-12-07": 4,
+      "2026-12-08": 7
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-02": 2,
+        "2026-12-03": 2,
+        "2026-12-04": 11,
+        "2026-12-05": 2,
+        "2026-12-06": 2,
+        "2026-12-07": 3,
+        "2026-12-08": 5
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-02": 5,
+      "2026-12-03": 1,
+      "2026-12-04": 1,
+      "2026-12-05": 1,
+      "2026-12-06": 0,
+      "2026-12-07": 1,
+      "2026-12-08": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120252701921370427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120252701921370427",
+      "entidad": "Remarketing - Casos de éxito - JUL26",
+      "titulo": "Remarketing - Casos de éxito - JUL26: 15.902 ARS en 4 dias sin un solo resultado (4 dias seguidos)",
+      "detalle": "Campana JY | Remarketing · conjunto Remarketing. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 4,
+      "primer_aviso": "2026-12-07",
+      "motivo_aviso": "ya avisada"
+    },
+    {
+      "clave": "G4b:120255552656560427",
+      "tipo": "publico_quemado",
+      "nivel": "anuncio",
+      "entidad_id": "120255552656560427",
+      "entidad": "DolorMostrador | Anim30 | EntreRios | v1 | 2026-11",
+      "titulo": "DolorMostrador | Anim30 | EntreRios | v1 | 2026-11: frecuencia 5.2 — le pega a la misma gente",
+      "detalle": "Campana JY | Conversiones Entre Rios (AGENTE META). 7.412 ARS en la ventana para mostrarle el mismo anuncio 5.2 veces a cada persona (techo 5). Se arregla rotando creativo o ampliando publico, NO subiendo presupuesto.",
+      "valor": 5.2,
+      "primer_aviso": "2026-11-30",
+      "motivo_aviso": "ya avisada"
+    }
+  ],
+  "se_mandan": [],
+  "silenciadas": [
+    {
+      "clave": "G2:120252701921370427",
+      "motivo": "ya avisada"
+    },
+    {
+      "clave": "G4b:120255552656560427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G2:120255577283510427",
+    "G2:120255577783830427"
+  ]
+}
