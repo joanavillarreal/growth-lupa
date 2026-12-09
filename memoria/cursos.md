@@ -218,3 +218,11 @@ es alerta se anota acá, con fecha y evento.)_
   - Giordani perdió `bitrixLead` en la agenda: el 07/12 tenía 6096, el 09/12 está vacío, y el 6096
     sigue en Bitrix con UC_TI2G28. El control lo marca.
   - `bitrix.py origen` cuenta el 6108 («Prospecto no útil») dentro de «prospectos abiertos» (10).
+- 09/12, Vent: a Giordani se le había borrado `bitrixLead` por un error de la agenda. Al editar a
+  una persona desde la página, se guardaba solo con los campos del formulario. Está corregido desde
+  la versión 8 de la agenda y Giordani volvió a tener 6096 (verificado). Según Vent, era el único
+  afectado. Para la medición de las 12:05 tomé la lista de las 12:02 y le sumé el registro de
+  Giordani releído.
+  El anotado del 22/12 sin confirmar es correcto: Yamila se lo ofreció y todavía no confirmó.
+  `bitrix.py origen` ya no cuenta «Prospecto no útil» como abierto (pedido de Vent). Solo esa
+  etapa: las demás siguen como antes.

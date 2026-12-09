@@ -144,7 +144,10 @@ def por_origen(source_id):
 
     etapas = contar(n_lead.get(l["STATUS_ID"], l["STATUS_ID"]) for l in leads)
     derivaciones = sum(1 for l in leads if l["STATUS_ID"] == ETAPA_DERIVADO)
-    abiertos = len(leads) - derivaciones
+    # Vent, 09/12/2026: «Prospecto no útil» no cuenta como abierto (ni como derivación).
+    no_utiles = {sid for sid, nombre in n_lead.items() if nombre.strip().lower() == "prospecto no útil"}
+    descartados = sum(1 for l in leads if l["STATUS_ID"] in no_utiles)
+    abiertos = len(leads) - derivaciones - descartados
 
     por_pipeline = contar(
         cats.get(str(d.get("CATEGORY_ID") or categoria_de(d["STAGE_ID"])), "?")
