@@ -150,6 +150,82 @@
         ]
       },
       "para": []
+    },
+    "cursos": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:57",
+      "resumen": "Cursos en Vivo republicado (v96). Marketing con IA: 31 inscriptos, falta 1 día (objetivo >40). IA avanzada Claude: 8, faltan 8 días. Workshop: 14 no clientes, 16 leads de formulario. Cuenta corriente: sin planilla (lo pasa Vent).",
+      "error": null,
+      "herramientas": [
+        "mcp__Google-Sheets__get_values",
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "ArtifactData"
+      ],
+      "artefacto": "https://claude.ai/artifact/7Vh4FWB6jmE8asFYec5w6A",
+      "datos": {
+        "eventos": {
+          "2026-12-webinar-contenido-ia": {
+            "estado": "inscripcion_abierta",
+            "inscriptos": 31,
+            "asistentes": 0,
+            "derivaciones": 0,
+            "cierres": 0,
+            "inversion_total": 44610.99,
+            "ritmo": {
+              "objetivo": "más de 40",
+              "dias_corridos": 7,
+              "faltan_dias": 1,
+              "por_dia": 4.4,
+              "faltan_inscriptos": 10,
+              "necesario_por_dia": 10.0
+            }
+          },
+          "2026-12-webinar-ia-avanzada-claude": {
+            "estado": "inscripcion_abierta",
+            "inscriptos": 8,
+            "asistentes": 0,
+            "derivaciones": 0,
+            "cierres": 0,
+            "inversion_total": 16199.66,
+            "ritmo": {
+              "objetivo": "más de 40",
+              "dias_corridos": 3,
+              "faltan_dias": 8,
+              "por_dia": 2.7,
+              "faltan_inscriptos": 33,
+              "necesario_por_dia": 4.1
+            }
+          },
+          "2026-12-workshop-ia-repuestos": {
+            "estado": "inscripcion_abierta",
+            "inscriptos": 14,
+            "asistentes": 0,
+            "derivaciones": 0,
+            "cierres": 0,
+            "inversion_total": 70203.56,
+            "ritmo": null
+          }
+        },
+        "alertas": [
+          "Webinar: Marketing con IA para casas de repuestos: 1 teléfono(s) inválido(s): no recibieron la confirmación ni entraron al CRM (corregir a mano)",
+          "Webinar: Marketing con IA para casas de repuestos: 1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)",
+          "Webinar: Marketing con IA para casas de repuestos: valores de «Estado CRM» fuera de la lista (quedan sin mensaje de cosecha): «Pendiente» (1)",
+          "Webinar: Marketing con IA para casas de repuestos: 1 prospecto(s) con el origen del evento en Bitrix que no están en la planilla (IDs 6058): entraron por otro lado; avisar, no tocar",
+          "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude: 1 teléfono(s) inválido(s): no recibieron la confirmación ni entraron al CRM (corregir a mano)",
+          "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude: 1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)",
+          "Workshop de IA para Casas de Repuestos: 2 en un grupo con estado «Anotado»: sin confirmación registrada en la agenda",
+          "Workshop de IA para Casas de Repuestos: 4 cliente(s) sin avisar de las capacitaciones para clientes",
+          "Workshop de IA para Casas de Repuestos: prospecto(s) con el origen del workshop en Bitrix que la agenda no anota: 6096, 6108"
+        ],
+        "sin_medir": [],
+        "sin_datos": {
+          "2026-12-webinar-cuenta-corriente-ia": [
+            "planilla"
+          ]
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {

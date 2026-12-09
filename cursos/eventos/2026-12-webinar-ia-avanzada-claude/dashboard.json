@@ -12,23 +12,23 @@
   "sheet_url": "https://docs.google.com/spreadsheets/d/1wckLh8Mmv_1as1VBkvE4TA-8R6SJ-pQcEhJv0zYSedk/edit",
   "origen_crm": "Webinar - Rutinas, GitHub y buenas prácticas",
   "origen_source_id": "UC_G0J52G",
-  "inversion_total": 10664.85,
+  "inversion_total": 16199.66,
   "inversion_moneda": "$",
   "objetivos": {
     "inscriptos_min": 40,
     "derivacion_pct_min": 15
   },
   "stats": {
-    "total": 5,
+    "total": 8,
     "clientes_si": 2,
-    "clientes_no": 3,
+    "clientes_no": 6,
     "asistentes": 0,
-    "meta_leads": 5,
+    "meta_leads": 8,
     "derivaciones": 0,
     "cierres": 0,
-    "leads_prospecto": 0,
+    "leads_prospecto": 3,
     "leads_negociacion": 1,
-    "prospectos_abiertos": 0
+    "prospectos_abiertos": 3
   },
   "signups_por_dia": [
     {
@@ -38,10 +38,20 @@
     },
     {
       "fecha": "2026-12-08",
-      "nuevos": 4,
-      "acumulado": 5
+      "nuevos": 6,
+      "acumulado": 7
+    },
+    {
+      "fecha": "2026-12-09",
+      "nuevos": 1,
+      "acumulado": 8
     }
   ],
   "agenda": [],
-  "etapas_crm": []
+  "etapas_crm": [
+    {
+      "nombre": "Webinars",
+      "n": 3
+    }
+  ]
 }
