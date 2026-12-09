@@ -106,6 +106,50 @@
         "cambios_actividad_nuevos": 0
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:56",
+      "resumen": "Panel de redes republicado (v70), cuentas al 08/12. Gestión 6247 seguidores (+26 en 7d), engagement orgánico 9,9%; Taller 157 (+2). Leads de redes Q4: 10.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6247,
+            "seguidores_delta": 26,
+            "alcance_organico": 597,
+            "alcance_pago": 31640,
+            "alcance_total": 32237,
+            "engagement_pct": 9.9,
+            "interacciones": 59,
+            "muestra_chica": false
+          },
+          "boxer-taller": {
+            "seguidores": 157,
+            "seguidores_delta": 2,
+            "alcance_organico": 35,
+            "alcance_pago": 11006,
+            "alcance_total": 11041,
+            "engagement_pct": 0.0,
+            "interacciones": 0,
+            "muestra_chica": true
+          }
+        },
+        "ventana": {
+          "desde": "2026-12-02",
+          "hasta": "2026-12-08"
+        },
+        "leads_q4": 10,
+        "hallazgos": [
+          "Metricool trae 2026-12-06 casi vacío en IG y FB de las dos marcas (p. ej. Gestión IG alcance pago 89, views 104) y LinkedIn de Gestión vino sin seguidores el 08/12: se guarda tal cual, es dato de Metricool."
+        ]
+      },
+      "para": []
     }
   },
   "preparacion": {
