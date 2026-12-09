@@ -200,3 +200,21 @@ es alerta se anota acá, con fecha y evento.)_
   es dato nuevo, está confirmado en el 15/12 y a cargo de Joana. Prospecto 6100, contacto 25578,
   con UC_TI2G28 (verificado en Bitrix y en la agenda). El 15/12 queda con 6 de 10, todos
   confirmados, y UC_TI2G28 con 6 prospectos.
+- 09/12, Vent: cuatro nuevos del formulario, no clientes, sin grupo y a cargo de Joana.
+  - Tres reactivaciones: el prospecto 2818 (origen «Blog - Newsletter»), la negociación 22630 y la
+    negociación activa 29136 de Luciana, todos con comentario.
+  - Un dato nuevo: el prospecto 6166, con UC_TI2G28.
+
+  Yamila cargó el 07/12 los prospectos 6106, 6108 y 6112, todos con UC_TI2G28 y responsable 38:
+  - 6106: confirmado en el 15/12.
+  - 6112: en el 22/12, sin confirmar.
+  - 6108: en Bitrix está en «Prospecto no útil». Vent lo sumó a la agenda como «Se bajó» y **no cuenta
+    como anotado** (desde ese día, «Se bajó» va aparte: `se_bajaron`).
+
+  Bianchi y Giordani pasaron al 15/12, confirmados. El 15/12 queda con 9 de 10 (verificado en la
+  agenda). UC_TI2G28 tiene 10 prospectos (verificado).
+
+  Encontré dos cosas al remedir:
+  - Giordani perdió `bitrixLead` en la agenda: el 07/12 tenía 6096, el 09/12 está vacío, y el 6096
+    sigue en Bitrix con UC_TI2G28. El control lo marca.
+  - `bitrix.py origen` cuenta el 6108 («Prospecto no útil») dentro de «prospectos abiertos» (10).

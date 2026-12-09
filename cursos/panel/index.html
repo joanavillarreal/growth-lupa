@@ -1246,7 +1246,7 @@ function drawWorkshop(c) {
       ${cols.slice(1).map(([k]) => `<td class="n">${s[k] ?? sum(k)}</td>`).join('')}<td></td></tr>
     </tbody></table>` : '<div class="empty">La agenda todavía no tiene fechas cargadas.</div>';
   document.getElementById('w-grupos-foot').innerHTML =
-    'Solo no clientes. Sale de la «Agenda de workshops», que cargan a mano Joana, Yamila y Vent. ' +
+    'Solo no clientes. Anotados no incluye a los que se bajaron (van en su columna). Sale de la «Agenda de workshops», que cargan a mano Joana, Yamila y Vent. ' +
     (c.grupo_solo_confirmados ? 'Nadie entra a un grupo hasta confirmar con Yamila que puede en esa fecha: antes queda «a definir». ' : '') +
     (s.derivaciones == null ? '*Derivados: marcados a mano en la agenda; la derivación medida en Bitrix sigue pendiente hasta que exista el origen.' : '*Derivados: marcados a mano en la agenda. La derivación medida en Bitrix, por origen, está en «Pauta y CRM».');
 

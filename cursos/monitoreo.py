@@ -492,14 +492,17 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
 
     clientes = [p for p in personas.values() if p.get("cliente") is True]
     a_confirmar = [p for p in personas.values() if p.get("cliente") is not True and p.get("aConfirmar")]
-    inscriptos = [p for p in personas.values() if p.get("cliente") is not True and not p.get("aConfirmar")]
+    no_clientes = [p for p in personas.values() if p.get("cliente") is not True and not p.get("aConfirmar")]
+    # Vent, 09/12: quien «Se bajó» no cuenta como anotado. Se cuenta aparte (`se_bajaron`).
+    bajas = [p for p in no_clientes if p.get("estado") == "Se bajó"]
+    inscriptos = [p for p in no_clientes if p.get("estado") != "Se bajó"]
 
-    def cuenta(lista):
+    def cuenta(lista, bajas_de):
         est = Counter(p.get("estado") or "(vacío)" for p in lista)
         return {
             "anotados": len(lista),
             "confirmaron": est.get("Confirmó", 0), "en_espera": est.get("En espera", 0),
-            "se_bajaron": est.get("Se bajó", 0), "asistieron": est.get("Asistió", 0),
+            "se_bajaron": len(bajas_de), "asistieron": est.get("Asistió", 0),
             "no_vinieron": est.get("No vino", 0), "sin_confirmar": est.get("Anotado", 0),
             "derivados_agenda": sum(1 for p in lista if p.get("derivado")),
             # `existente` (agenda, desde el 01/12): ya estaba en Bitrix = reactivación
@@ -513,12 +516,13 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
     ids_ws = set(workshops)
     for wid, w in sorted(workshops.items(), key=lambda kv: (kv[1].get("fecha") or "", kv[1].get("hora") or "")):
         de = [p for p in inscriptos if p.get("workshopId") == wid]
+        bajas_g = [p for p in bajas if p.get("workshopId") == wid]
         grupos.append({"id": wid, "fecha": w.get("fecha"), "hora": w.get("hora") or None,
-                       "cupo": w.get("cupo"), "estado": w.get("estado"), **cuenta(de)})
+                       "cupo": w.get("cupo"), "estado": w.get("estado"), **cuenta(de, bajas_g)})
     sin_grupo = [p for p in inscriptos if not p.get("workshopId")]
     grupo_raro = [p for p in inscriptos if p.get("workshopId") and p.get("workshopId") not in ids_ws]
 
-    total = cuenta(inscriptos)
+    total = cuenta(inscriptos, bajas)
     por_dia = Counter(d for p in inscriptos if (d := _dia_art(p.get("creado"))))
     signups, acum = [], 0
     for d in sorted(por_dia):
@@ -586,7 +590,7 @@ def medir_workshop(slug, cfg, workshops, personas, meta_campana, meta_conjuntos,
     if grupo_raro:
         alertas.append(f"{len(grupo_raro)} anotado(s) con un workshopId que no está en `workshops`")
     for g in grupos:
-        ocupan = g["anotados"] - g["se_bajaron"]
+        ocupan = g["anotados"]
         if g["cupo"] and ocupan > g["cupo"]:
             alertas.append(f"grupo del {g['fecha']}: {ocupan} anotados activos para un cupo de {g['cupo']}")
         if not g["hora"] and g["fecha"] and _fecha(g["fecha"]) >= fecha:

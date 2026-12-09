@@ -10,27 +10,27 @@
     "2026-12-29"
   ],
   "stats": {
-    "total": 14,
+    "total": 18,
     "clientes": 4,
     "clientes_sin_avisar": 4,
     "a_confirmar": 0,
-    "sin_grupo": 4,
-    "confirmaron": 8,
+    "sin_grupo": 8,
+    "confirmaron": 9,
     "en_espera": 0,
-    "se_bajaron": 0,
+    "se_bajaron": 1,
     "asistieron": 0,
     "no_vinieron": 0,
-    "sin_confirmar": 6,
+    "sin_confirmar": 9,
     "derivados_agenda": 0,
-    "reactivaciones": 6,
-    "nuevos": 8,
+    "reactivaciones": 9,
+    "nuevos": 9,
     "sin_dato_existente": 0,
-    "en_bitrix_agenda": 8,
+    "en_bitrix_agenda": 9,
     "meta_leads": 16,
     "derivaciones": 0,
     "cierres": 0,
-    "prospectos_abiertos": 9,
-    "leads_prospecto": 9,
+    "prospectos_abiertos": 10,
+    "leads_prospecto": 10,
     "leads_negociacion": 0
   },
   "grupos": [
@@ -41,12 +41,12 @@
       "cupo": 10,
       "estado": "Abierto",
       "anotados": 9,
-      "confirmaron": 8,
+      "confirmaron": 9,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
-      "sin_confirmar": 1,
+      "sin_confirmar": 0,
       "derivados_agenda": 0,
       "reactivaciones": 4,
       "nuevos": 5,
@@ -94,14 +94,14 @@
   ],
   "por_origen": {
     "Meta · WhatsApp": 5,
-    "Meta · formulario": 9
+    "Meta · formulario": 13
   },
-  "inversion_total": 70203.56,
+  "inversion_total": 70601.38,
   "inversion_detalle": [
     {
       "id": "120255714135690427",
       "nombre": "Conjunto 2 - WhatsApp - Publico probado - Copia",
-      "gasto": 22123.49,
+      "gasto": 22301.2,
       "leads": 0,
       "estado": "ACTIVE",
       "canal": "whatsapp"
@@ -109,7 +109,7 @@
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 33863.53,
+      "gasto": 34083.64,
       "leads": 16,
       "estado": "ACTIVE",
       "canal": "formulario"
@@ -146,8 +146,18 @@
     },
     {
       "fecha": "2026-12-07",
-      "nuevos": 4,
-      "acumulado": 14
+      "nuevos": 5,
+      "acumulado": 15
+    },
+    {
+      "fecha": "2026-12-08",
+      "nuevos": 2,
+      "acumulado": 17
+    },
+    {
+      "fecha": "2026-12-09",
+      "nuevos": 1,
+      "acumulado": 18
     }
   ],
   "pendientes": [
@@ -158,7 +168,7 @@
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 8
+      "n": 9
     },
     {
       "nombre": "Prospecto no útil",
@@ -166,15 +176,28 @@
     }
   ],
   "alertas": [
-    "2 en un grupo con estado «Anotado»: sin confirmación registrada en la agenda",
+    "1 en un grupo con estado «Anotado»: sin confirmación registrada en la agenda",
     "4 cliente(s) sin avisar de las capacitaciones para clientes",
-    "prospecto(s) con el origen del workshop en Bitrix que la agenda no anota: 6096, 6108"
+    "prospecto(s) con el origen del workshop en Bitrix que la agenda no anota: 6096"
   ],
-  "linea": "14 inscripto(s) no clientes (4 sin grupo, a definir), 4 cliente(s) aparte, Meta $ 70.203,56 y 16 lead(s) del formulario",
+  "linea": "18 inscripto(s) no clientes (8 sin grupo, a definir), 4 cliente(s) aparte, Meta $ 70.601,38 y 16 lead(s) del formulario",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
   "cambios": [
-    "meta_leads: 13 → 16",
-    "inversion_total: 61579.18 → 70203.56"
+    "total: 14 → 18",
+    "sin_grupo: 4 → 8",
+    "confirmaron: 8 → 9",
+    "se_bajaron: 0 → 1",
+    "sin_confirmar: 6 → 9",
+    "reactivaciones: 6 → 9",
+    "nuevos: 8 → 9",
+    "en_bitrix_agenda: 8 → 9",
+    "prospectos_abiertos: 9 → 10",
+    "leads_prospecto: 9 → 10",
+    "inversion_total: 70203.56 → 70601.38",
+    "grupos: actualizado",
+    "por_origen: actualizado",
+    "signups_por_dia: actualizado",
+    "etapas_crm: actualizado"
   ]
 }
