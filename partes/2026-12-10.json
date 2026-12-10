@@ -149,6 +149,43 @@
         "slack": "https://somosait.slack.com/archives/C0C2XKTLT9N/p1796900203468609"
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:57",
+      "resumen": "Panel de redes republicado (v71), cuentas al 09/12. Gestión 6.255 seguidores (+35 en 7 días), engagement orgánico 9,9%; Taller 157 (+2). Leads de redes Q4: 10.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6255,
+            "seguidores_delta_7d": 35,
+            "alcance_7d": 34580,
+            "alcance_organico_7d": 577,
+            "alcance_pago_7d": 34003,
+            "engagement_pct": 9.9,
+            "muestra_chica": false
+          },
+          "boxer-taller": {
+            "seguidores": 157,
+            "seguidores_delta_7d": 2,
+            "alcance_7d": 10834,
+            "alcance_organico_7d": 29,
+            "alcance_pago_7d": 10805,
+            "engagement_pct": 0.0,
+            "muestra_chica": true
+          }
+        },
+        "leads_q4": 10,
+        "datos_hasta": "2026-12-09",
+        "panel_version": 71
+      },
+      "para": []
     }
   },
   "preparacion": {
