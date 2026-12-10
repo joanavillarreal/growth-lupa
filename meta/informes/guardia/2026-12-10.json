@@ -1,0 +1,92 @@
+{
+  "corrida": "2026-12-10",
+  "datos_hasta": "2026-12-09",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 714561.0,
+      "gasto_total": 714561.0,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 714561.0,
+      "gasto_total": 714561.0,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 61702.58,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-03": 4,
+      "2026-12-04": 9,
+      "2026-12-05": 2,
+      "2026-12-06": 3,
+      "2026-12-07": 4,
+      "2026-12-08": 7,
+      "2026-12-09": 11
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-03": 2,
+        "2026-12-04": 11,
+        "2026-12-05": 2,
+        "2026-12-06": 2,
+        "2026-12-07": 3,
+        "2026-12-08": 5,
+        "2026-12-09": 12
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-03": 1,
+      "2026-12-04": 1,
+      "2026-12-05": 1,
+      "2026-12-06": 0,
+      "2026-12-07": 1,
+      "2026-12-08": 1,
+      "2026-12-09": 3
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G3:cpl:120255734278580427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120255734278580427",
+      "entidad": "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META)",
+      "titulo": "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META): el costo por resultado sube hace 1 dia",
+      "detalle": "De 1.053 a 2.023 ARS de un dia para el otro. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-10"
+    },
+    {
+      "clave": "G3:cpl:120255710425210427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120255710425210427",
+      "entidad": "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)",
+      "titulo": "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META): el costo por resultado sube hace 1 dia",
+      "detalle": "De 828 a 1.397 ARS de un dia para el otro. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-10"
+    }
+  ],
+  "se_mandan": [
+    "G3:cpl:120255734278580427",
+    "G3:cpl:120255710425210427"
+  ],
+  "silenciadas": [],
+  "resueltas": [
+    "G2:120252701921370427",
+    "G4b:120255552656560427"
+  ]
+}

@@ -63,6 +63,53 @@
         "snapshot": "2026-12-10: 2234 prospectos, 1330 negociaciones, 499 registros de gasto"
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:56",
+      "resumen": "Panel Meta Ads republicado (v93) con datos hasta 09/12. Guardia: 2 alertas de costo por resultado en campañas de webinar (no se envían). 3 campañas siguen a confirmar.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "2 alertas que aplican (costo por resultado sube en las campañas de los webinars del 17/12 y del 10/12); no se envía nada",
+        "alertas_no_enviadas": [
+          "JY | Webinar Aprendé IA avanzada ... 17 DIC 2026: costo por resultado de 1.053 a 2.023 ARS en un día",
+          "JY | Webinar Marketing con IA ... 10 DIC 2026: costo por resultado de 828 a 1.397 ARS en un día"
+        ],
+        "gasto_ayer_ars": 61703,
+        "conciliacion_ayer": {
+          "leads_meta": 11,
+          "crm": 12,
+          "slack_reingresos": 3,
+          "faltan": 0
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"
+        ],
+        "anuncios_sin_drive": null,
+        "panel": {
+          "version": 93,
+          "gasto_q_ars": 3151657,
+          "cpl_real_ars": 4719,
+          "meta_crm_pct": 99,
+          "campanas_activas": 9,
+          "anuncios_activos": 26,
+          "presupuesto_diario_ars": 62000
+        },
+        "cambios_actividad_nuevos": 0
+      },
+      "para": []
     }
   },
   "preparacion": {
