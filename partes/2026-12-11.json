@@ -68,6 +68,54 @@
         "monitor_version": 116
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:04",
+      "resumen": "Panel Meta Ads republicado (v94) con datos hasta 10/12. Guardia: 2 alertas (CalcFiado-Costo sin resultado 2 días; CTR de ControlNegocio en baja), no se envían. 3 campañas siguen a confirmar.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "2 alertas que aplican (CalcFiado-Costo 5.326 ARS en 2 días sin resultado; CTR de ControlNegocio cae de 1,44% a 0,94%); se resolvieron las 2 de costo por resultado de los webinars; no se envía nada",
+        "alertas_no_enviadas": [
+          "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11: 5.326 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+          "ControlNegocio | Video35 | LAL-VideoProducto | v1 | 2026-11: el CTR cae hace 1 dia (1.44% a 0.94%)"
+        ],
+        "gasto_ayer_ars": 55614,
+        "conciliacion_ayer": {
+          "leads_meta": 10,
+          "crm": 8,
+          "slack_reingresos": 3,
+          "faltan": 0
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"
+        ],
+        "anuncios_sin_drive": null,
+        "panel": {
+          "version": 94,
+          "gasto_q_ars": 3207511,
+          "cpl_real_ars": 4700,
+          "meta_crm_pct": 99,
+          "campanas_activas": 9,
+          "anuncios_activos": 26,
+          "presupuesto_diario_ars": 62000
+        },
+        "cambios_actividad_nuevos": 8,
+        "nota": "El registro de actividad vino paginado de a 7 entradas: se guardaron 3 páginas (2026-12-11, -p2, -p3) hasta empalmar con lo traído ayer (10/12 6:26)."
+      },
+      "para": []
     }
   },
   "preparacion": {

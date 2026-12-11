@@ -1,0 +1,92 @@
+{
+  "corrida": "2026-12-11",
+  "datos_hasta": "2026-12-10",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 717185.89,
+      "gasto_total": 717185.89,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 717185.89,
+      "gasto_total": 717185.89,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 55614.16,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-04": 9,
+      "2026-12-05": 2,
+      "2026-12-06": 3,
+      "2026-12-07": 4,
+      "2026-12-08": 7,
+      "2026-12-09": 11,
+      "2026-12-10": 10
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-04": 11,
+        "2026-12-05": 2,
+        "2026-12-06": 2,
+        "2026-12-07": 3,
+        "2026-12-08": 5,
+        "2026-12-09": 12,
+        "2026-12-10": 8
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-04": 1,
+      "2026-12-05": 1,
+      "2026-12-06": 0,
+      "2026-12-07": 1,
+      "2026-12-08": 1,
+      "2026-12-09": 3,
+      "2026-12-10": 3
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120255577783830427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255577783830427",
+      "entidad": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11: 5.326 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio repuesteras - LAL CRM + intereses. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 2,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-11"
+    },
+    {
+      "clave": "G3:ctr:120255185335240427",
+      "tipo": "ctr_cayendo",
+      "nivel": "anuncio",
+      "entidad_id": "120255185335240427",
+      "entidad": "ControlNegocio | Video35 | LAL-VideoProducto | v1 | 2026-11",
+      "titulo": "ControlNegocio | Video35 | LAL-VideoProducto | v1 | 2026-11: el CTR cae hace 1 dia",
+      "detalle": "De 1.44% a 0.94% de un dia para el otro. Campana JY | Conversiones. Suele ser fatiga de creativo: se confirma mirando la frecuencia del periodo, no subiendo el presupuesto.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-11"
+    }
+  ],
+  "se_mandan": [
+    "G2:120255577783830427",
+    "G3:ctr:120255185335240427"
+  ],
+  "silenciadas": [],
+  "resueltas": [
+    "G3:cpl:120255710425210427",
+    "G3:cpl:120255734278580427"
+  ]
+}
