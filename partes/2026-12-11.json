@@ -116,6 +116,43 @@
         "nota": "El registro de actividad vino paginado de a 7 entradas: se guardaron 3 páginas (2026-12-11, -p2, -p3) hasta empalmar con lo traído ayer (10/12 6:26)."
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:06",
+      "resumen": "Panel de redes republicado (v72), cuentas al 10/12. Gestión 6.259 seguidores (+32 en 7 días), engagement orgánico 6,7%; Taller 157 (+1). Leads de redes Q4: 10.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6259,
+            "seguidores_delta_7d": 32,
+            "alcance_7d": 35855,
+            "alcance_organico_7d": 522,
+            "alcance_pago_7d": 35333,
+            "engagement_pct": 6.7,
+            "muestra_chica": false
+          },
+          "boxer-taller": {
+            "seguidores": 157,
+            "seguidores_delta_7d": 1,
+            "alcance_7d": 10406,
+            "alcance_organico_7d": 42,
+            "alcance_pago_7d": 10364,
+            "engagement_pct": 4.8,
+            "muestra_chica": true
+          }
+        },
+        "leads_q4": 10,
+        "datos_hasta": "2026-12-10",
+        "panel_version": 72
+      },
+      "para": []
     }
   },
   "preparacion": {
