@@ -1,7 +1,75 @@
 {
   "fecha": "2026-12-11",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "Snapshot 11/12 (2245 prospectos, 1327 negociaciones), Monitor republicado (v116). Alarma calculada (1 origen sin mapear con prospectos ayer), no enviada. 9 orígenes a decidir por Joana.",
+      "error": null,
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "alarma": "**Agente Growth · Alarma de adquisición** — 11 de diciembre\n\n🟠 **Origen sin mapear: Webinar - Rutinas, GitHub y buenas prácticas**\n2 prospectos ayer con un origen que no pertenece a ningún canal.\n_→ Asignarlo a un canal en config/definitions.yaml._",
+        "origenes_a_decidir": [
+          {
+            "id": "AGENTE_APPER",
+            "nombre": "Agente Apper",
+            "prospectos": 13
+          },
+          {
+            "id": "UC_8CUC9U",
+            "nombre": "Webinar - Marketing con IA",
+            "prospectos": 23
+          },
+          {
+            "id": "UC_AQMO17",
+            "nombre": "Itca 2026",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_CCDPGU",
+            "nombre": "Expomecanico",
+            "prospectos": 1
+          },
+          {
+            "id": "UC_ERP4TY",
+            "nombre": "Visitas presenciales - Lu",
+            "prospectos": 6
+          },
+          {
+            "id": "UC_G0J52G",
+            "nombre": "Webinar - Rutinas, GitHub y buenas prácticas",
+            "prospectos": 8
+          },
+          {
+            "id": "UC_KWTGAF",
+            "nombre": "Webinar - Cuenta corriente con IA",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_NCC84N",
+            "nombre": "Visitas presenciales - Santi",
+            "prospectos": 3
+          },
+          {
+            "id": "UC_TI2G28",
+            "nombre": "Workshop IA Casas de Repuestos",
+            "prospectos": 10
+          }
+        ],
+        "origenes_automaticos": [],
+        "snapshot": {
+          "prospectos": 2245,
+          "negociaciones": 1327,
+          "gasto": 505
+        },
+        "monitor_version": 116
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
