@@ -116,6 +116,42 @@
         "nota": "Registro de actividad paginado de a 7: la página 1 trae lo nuevo (Account billed 12/12); las páginas 2 y 3 eran cambios del 11/12 04:16-04:23 ya registrados ayer, no se guardaron de nuevo. Creativos: ninguno faltante, no se llamó ads_get_creatives. Respuestas chicas del MCP escritas tal cual y cruzadas contra los diarios (gasto, impresiones, clics, resultados, CPM, CTR) y contra el roster/activos/errores de ayer (idénticos)."
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:05",
+      "resumen": "Cuentas al 11/12: Gestión 6.260 seguidores (+33 en 7 días), alcance 7d 35.226 (orgánico 500), engagement orgánico 6,8%; Taller 157 (+1), alcance 10.411 (orgánico 47), 4,3% (muestra chica). Leads de redes Q4: 10. Panel de redes republicado (v73).",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6260,
+            "seguidores_delta_7d": 33,
+            "alcance_7d": 35226,
+            "alcance_organico_7d": 500,
+            "alcance_pago_7d": 34726,
+            "engagement_organico_pct": 6.8
+          },
+          "boxer-taller": {
+            "seguidores": 157,
+            "seguidores_delta_7d": 1,
+            "alcance_7d": 10411,
+            "alcance_organico_7d": 47,
+            "alcance_pago_7d": 10364,
+            "engagement_organico_pct": 4.3
+          }
+        },
+        "datos_hasta": "2026-12-11",
+        "leads_q": {
+          "Q4 2026": 10
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
