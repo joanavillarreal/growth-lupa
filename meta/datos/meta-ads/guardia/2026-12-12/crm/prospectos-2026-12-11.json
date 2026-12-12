@@ -1,0 +1,239 @@
+{
+  "desde": "2026-12-05",
+  "hasta": "2026-12-11",
+  "origenes": [
+    "Meta Ads Formulario",
+    "Meta Ads"
+  ],
+  "por_dia": {
+    "2026-12-05": 2,
+    "2026-12-06": 2,
+    "2026-12-07": 3,
+    "2026-12-08": 5,
+    "2026-12-09": 12,
+    "2026-12-10": 8,
+    "2026-12-11": 12
+  },
+  "prospectos": [
+    {
+      "id": "6076",
+      "dia_art": "2026-12-05",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6078",
+      "dia_art": "2026-12-05",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6080",
+      "dia_art": "2026-12-06",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6082",
+      "dia_art": "2026-12-06",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6092",
+      "dia_art": "2026-12-07",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6094",
+      "dia_art": "2026-12-07",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6116",
+      "dia_art": "2026-12-07",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6124",
+      "dia_art": "2026-12-08",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6132",
+      "dia_art": "2026-12-08",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6136",
+      "dia_art": "2026-12-08",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6144",
+      "dia_art": "2026-12-08",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6146",
+      "dia_art": "2026-12-08",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6162",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6172",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6174",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6178",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6180",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6182",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6186",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6192",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6200",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6202",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6204",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6206",
+      "dia_art": "2026-12-09",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6210",
+      "dia_art": "2026-12-10",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6212",
+      "dia_art": "2026-12-10",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6214",
+      "dia_art": "2026-12-10",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6220",
+      "dia_art": "2026-12-10",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6222",
+      "dia_art": "2026-12-10",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6226",
+      "dia_art": "2026-12-10",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6230",
+      "dia_art": "2026-12-10",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6232",
+      "dia_art": "2026-12-10",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6236",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6238",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6240",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6242",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6244",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6246",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6252",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6254",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6256",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6258",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6260",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    },
+    {
+      "id": "6262",
+      "dia_art": "2026-12-11",
+      "origen": "Meta Ads Formulario"
+    }
+  ]
+}

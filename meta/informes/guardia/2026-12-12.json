@@ -1,0 +1,108 @@
+{
+  "corrida": "2026-12-12",
+  "datos_hasta": "2026-12-11",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 720695.08,
+      "gasto_total": 720695.08,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 720695.08,
+      "gasto_total": 720695.08,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 51675.86,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-05": 2,
+      "2026-12-06": 3,
+      "2026-12-07": 4,
+      "2026-12-08": 7,
+      "2026-12-09": 11,
+      "2026-12-10": 10,
+      "2026-12-11": 14
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-05": 2,
+        "2026-12-06": 2,
+        "2026-12-07": 3,
+        "2026-12-08": 5,
+        "2026-12-09": 12,
+        "2026-12-10": 8,
+        "2026-12-11": 12
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-05": 1,
+      "2026-12-06": 0,
+      "2026-12-07": 1,
+      "2026-12-08": 1,
+      "2026-12-09": 3,
+      "2026-12-10": 3,
+      "2026-12-11": 2
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120255714135670427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255714135670427",
+      "entidad": "WA | Placa | Workshop IA | v1 | 2026-12",
+      "titulo": "WA | Placa | Workshop IA | v1 | 2026-12: 6.318 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+      "detalle": "Campana JY | Workshop IA Casas de Repuestos (AGENTE META) · conjunto Conjunto 2 - WhatsApp - Publico probado - Copia. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 2,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-12"
+    },
+    {
+      "clave": "G2:120255577783830427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255577783830427",
+      "entidad": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11: 6.354 ARS en 3 dias sin un solo resultado (3 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio repuesteras - LAL CRM + intereses. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 3,
+      "primer_aviso": "2026-12-11",
+      "motivo_aviso": "ya avisada"
+    },
+    {
+      "clave": "G3:cpl:120255734278580427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120255734278580427",
+      "entidad": "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META)",
+      "titulo": "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META): el costo por resultado sube hace 1 dia",
+      "detalle": "De 1.500 a 2.411 ARS de un dia para el otro. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-12"
+    }
+  ],
+  "se_mandan": [
+    "G2:120255714135670427",
+    "G3:cpl:120255734278580427"
+  ],
+  "silenciadas": [
+    {
+      "clave": "G2:120255577783830427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G3:ctr:120255185335240427"
+  ]
+}

@@ -68,6 +68,54 @@
         }
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:03",
+      "resumen": "Panel Meta Ads republicado (v95) con datos hasta 11/12. Guardia: 2 alertas (WA Placa Workshop IA sin resultado 2 días; costo por resultado del webinar 17/12 en alza), no se envían. 3 campañas siguen a confirmar.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "2 alertas que aplican (WA | Placa | Workshop IA 6.318 ARS en 2 días sin resultado; costo por resultado del webinar IA avanzada 17/12 sube de 1.500 a 2.411 ARS); se resolvió la de CTR de ControlNegocio; no se envía nada",
+        "alertas_no_enviadas": [
+          "WA | Placa | Workshop IA | v1 | 2026-12: 6.318 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+          "JY | Webinar Aprendé IA avanzada ... 17 DIC 2026 (AGENTE META): el costo por resultado sube hace 1 dia (1.500 a 2.411 ARS)"
+        ],
+        "gasto_ayer_ars": 51676,
+        "conciliacion_ayer": {
+          "leads_meta": 14,
+          "crm": 12,
+          "slack_reingresos": 2,
+          "faltan": 0
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"
+        ],
+        "anuncios_sin_drive": null,
+        "panel": {
+          "version": 95,
+          "gasto_q_ars": 3259646,
+          "cpl_real_ars": 4643,
+          "meta_crm_pct": 99,
+          "campanas_activas": 9,
+          "anuncios_activos": 26,
+          "presupuesto_diario_ars": 62000
+        },
+        "cambios_actividad_nuevos": 0,
+        "nota": "Registro de actividad paginado de a 7: la página 1 trae lo nuevo (Account billed 12/12); las páginas 2 y 3 eran cambios del 11/12 04:16-04:23 ya registrados ayer, no se guardaron de nuevo. Creativos: ninguno faltante, no se llamó ads_get_creatives. Respuestas chicas del MCP escritas tal cual y cruzadas contra los diarios (gasto, impresiones, clics, resultados, CPM, CTR) y contra el roster/activos/errores de ayer (idénticos)."
+      },
+      "para": []
     }
   },
   "preparacion": {
