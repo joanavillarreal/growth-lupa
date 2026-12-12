@@ -1,0 +1,211 @@
+{
+  "slug": "2026-12-workshop-ia-repuestos",
+  "nombre": "Workshop de IA para Casas de Repuestos",
+  "tipo": "workshop",
+  "estado": "inscripcion_abierta",
+  "fecha": "2026-12-12",
+  "evento": [
+    "2026-12-15",
+    "2026-12-22",
+    "2026-12-29"
+  ],
+  "stats": {
+    "total": 17,
+    "clientes": 5,
+    "clientes_sin_avisar": 4,
+    "a_confirmar": 2,
+    "sin_grupo": 3,
+    "confirmaron": 14,
+    "en_espera": 0,
+    "se_bajaron": 2,
+    "asistieron": 0,
+    "no_vinieron": 0,
+    "sin_confirmar": 3,
+    "derivados_agenda": 0,
+    "reactivaciones": 11,
+    "nuevos": 6,
+    "sin_dato_existente": 0,
+    "en_bitrix_agenda": 8,
+    "meta_leads": 18,
+    "derivaciones": 1,
+    "cierres": 0,
+    "prospectos_abiertos": 8,
+    "leads_prospecto": 10,
+    "leads_negociacion": 1
+  },
+  "grupos": [
+    {
+      "id": "2026-12-15",
+      "fecha": "2026-12-15",
+      "hora": "13:00",
+      "cupo": 11,
+      "estado": "Abierto",
+      "anotados": 10,
+      "confirmaron": 10,
+      "en_espera": 0,
+      "se_bajaron": 0,
+      "asistieron": 0,
+      "no_vinieron": 0,
+      "sin_confirmar": 0,
+      "derivados_agenda": 0,
+      "reactivaciones": 5,
+      "nuevos": 5,
+      "sin_dato_existente": 0,
+      "en_bitrix_agenda": 6
+    },
+    {
+      "id": "cebi0kfuloca1h7ajsbk",
+      "fecha": "2026-12-22",
+      "hora": "13:00",
+      "cupo": 10,
+      "estado": "Abierto",
+      "anotados": 4,
+      "confirmaron": 4,
+      "en_espera": 0,
+      "se_bajaron": 0,
+      "asistieron": 0,
+      "no_vinieron": 0,
+      "sin_confirmar": 0,
+      "derivados_agenda": 0,
+      "reactivaciones": 3,
+      "nuevos": 1,
+      "sin_dato_existente": 0,
+      "en_bitrix_agenda": 2
+    },
+    {
+      "id": "x8svxm7eiagywa28t6nu",
+      "fecha": "2026-12-29",
+      "hora": "13:00",
+      "cupo": 10,
+      "estado": "Abierto",
+      "anotados": 0,
+      "confirmaron": 0,
+      "en_espera": 0,
+      "se_bajaron": 0,
+      "asistieron": 0,
+      "no_vinieron": 0,
+      "sin_confirmar": 0,
+      "derivados_agenda": 0,
+      "reactivaciones": 0,
+      "nuevos": 0,
+      "sin_dato_existente": 0,
+      "en_bitrix_agenda": 0
+    }
+  ],
+  "por_origen": {
+    "Meta · WhatsApp": 6,
+    "Meta · formulario": 10,
+    "Línea de Yamila": 1
+  },
+  "inversion_total": 89699.39,
+  "inversion_detalle": [
+    {
+      "id": "120255714135690427",
+      "nombre": "Conjunto 2 - WhatsApp - Publico probado - Copia",
+      "gasto": 31548.86,
+      "leads": 0,
+      "estado": "ACTIVE",
+      "canal": "whatsapp"
+    },
+    {
+      "id": "120255656522700427",
+      "nombre": "Conjunto 1 - Formulario - Publico probado",
+      "gasto": 43933.99,
+      "leads": 18,
+      "estado": "ACTIVE",
+      "canal": "formulario"
+    },
+    {
+      "id": "120255656523380427",
+      "nombre": "Conjunto 2 - WhatsApp - Publico probado",
+      "gasto": 14216.54,
+      "leads": 0,
+      "estado": "PAUSED",
+      "canal": "whatsapp"
+    }
+  ],
+  "signups_por_dia": [
+    {
+      "fecha": "2026-12-01",
+      "nuevos": 3,
+      "acumulado": 3
+    },
+    {
+      "fecha": "2026-12-03",
+      "nuevos": 2,
+      "acumulado": 5
+    },
+    {
+      "fecha": "2026-12-04",
+      "nuevos": 1,
+      "acumulado": 6
+    },
+    {
+      "fecha": "2026-12-06",
+      "nuevos": 2,
+      "acumulado": 8
+    },
+    {
+      "fecha": "2026-12-07",
+      "nuevos": 4,
+      "acumulado": 12
+    },
+    {
+      "fecha": "2026-12-08",
+      "nuevos": 2,
+      "acumulado": 14
+    },
+    {
+      "fecha": "2026-12-09",
+      "nuevos": 2,
+      "acumulado": 16
+    },
+    {
+      "fecha": "2026-12-11",
+      "nuevos": 1,
+      "acumulado": 17
+    }
+  ],
+  "pendientes": [
+    "objetivos",
+    "apertura"
+  ],
+  "ritmo": null,
+  "etapas_crm": [
+    {
+      "nombre": "Webinars",
+      "n": 8
+    },
+    {
+      "nombre": "Convertido",
+      "n": 1
+    },
+    {
+      "nombre": "Prospecto no útil",
+      "n": 1
+    }
+  ],
+  "alertas": [
+    "4 cliente(s) sin avisar de las capacitaciones para clientes",
+    "2 pendiente(s) de confirmar si es cliente (no se cuentan como inscriptos)",
+    "la agenda anota prospecto(s) que no tienen el origen del workshop en Bitrix: 5202, 6170"
+  ],
+  "linea": "17 inscripto(s) no clientes (3 sin grupo, a definir), 5 cliente(s) aparte, Meta $ 89.699,39 y 18 lead(s) del formulario",
+  "origen_crm": "Workshop IA Casas de Repuestos",
+  "origen_source_id": "UC_TI2G28",
+  "cambios": [
+    "total: 19 → 17",
+    "a_confirmar: 0 → 2",
+    "sin_grupo: 5 → 3",
+    "se_bajaron: 1 → 2",
+    "sin_confirmar: 5 → 3",
+    "derivados_agenda: 1 → 0",
+    "reactivaciones: 10 → 11",
+    "nuevos: 9 → 6",
+    "en_bitrix_agenda: 10 → 8",
+    "inversion_total: 83643.45 → 89699.39",
+    "grupos: actualizado",
+    "por_origen: actualizado",
+    "signups_por_dia: actualizado"
+  ]
+}

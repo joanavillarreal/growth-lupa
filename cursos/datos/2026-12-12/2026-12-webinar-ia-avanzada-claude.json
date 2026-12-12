@@ -1,0 +1,100 @@
+{
+  "slug": "2026-12-webinar-ia-avanzada-claude",
+  "nombre": "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude",
+  "estado": "inscripcion_abierta",
+  "fecha": "2026-12-12",
+  "evento": [
+    "2026-12-17"
+  ],
+  "stats": {
+    "total": 16,
+    "clientes_si": 4,
+    "clientes_no": 12,
+    "asistentes": 0,
+    "meta_leads": 16,
+    "derivaciones": 0,
+    "cierres": 0,
+    "leads_prospecto": 10,
+    "leads_negociacion": 1,
+    "prospectos_abiertos": 8
+  },
+  "inversion_total": 38245.09,
+  "inversion_detalle": [
+    {
+      "id": "120255734278580427",
+      "nombre": "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META)",
+      "gasto": 38245.09
+    }
+  ],
+  "signups_por_dia": [
+    {
+      "fecha": "2026-12-07",
+      "nuevos": 1,
+      "acumulado": 1
+    },
+    {
+      "fecha": "2026-12-08",
+      "nuevos": 6,
+      "acumulado": 7
+    },
+    {
+      "fecha": "2026-12-09",
+      "nuevos": 4,
+      "acumulado": 11
+    },
+    {
+      "fecha": "2026-12-10",
+      "nuevos": 5,
+      "acumulado": 16
+    }
+  ],
+  "etapas_crm": [
+    {
+      "nombre": "Webinars",
+      "n": 8
+    }
+  ],
+  "composicion": {
+    "estado_crm": {
+      "No procesado": 1,
+      "Existente — reactivación": 3,
+      "Dice ser cliente — no está en el CRM": 2,
+      "Cliente Boxer": 2,
+      "Nuevo — creado en CRM": 8
+    },
+    "tipo_bitrix": {
+      "—": 1,
+      "Negociación": 1,
+      "Contacto sin registro": 2,
+      "Negociación cerrada": 2,
+      "Prospecto": 10
+    },
+    "fuente": {
+      "Meta": 16
+    },
+    "asistentes_por_estado_crm": {}
+  },
+  "bitrix": {
+    "prospectos": 8,
+    "negociaciones": 0,
+    "derivaciones": 0,
+    "prospectos_abiertos": 8,
+    "cierres": 0
+  },
+  "ritmo": {
+    "objetivo": "más de 40",
+    "dias_corridos": 6,
+    "faltan_dias": 5,
+    "por_dia": 2.7,
+    "faltan_inscriptos": 25,
+    "necesario_por_dia": 5.0
+  },
+  "alertas": [
+    "1 teléfono(s) inválido(s): no recibieron la confirmación ni entraron al CRM (corregir a mano)",
+    "1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)"
+  ],
+  "filas_prueba_excluidas": 1,
+  "cambios": [
+    "inversion_total: 31956.75 → 38245.09"
+  ]
+}

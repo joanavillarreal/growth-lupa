@@ -152,6 +152,80 @@
         }
       },
       "para": []
+    },
+    "cursos": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:07",
+      "resumen": "Medidos 3 de 4 eventos abiertos. Marketing con IA (realizado 10/12): 38 inscriptos, 11 asistieron, 2 derivaciones. IA avanzada Claude (17/12): 16 inscriptos, 2,7/día, hacen falta 5,0/día. Workshop: 17 no clientes (15/12: 10; 22/12: 4), Meta $ 89.699. Cuenta corriente con IA: sin medir, falta planilla (lo pasa Vent); su apertura planificada era el 10/12. Panel Cursos en Vivo republicado (v102); lo publicado coincidía con lo de ayer.",
+      "error": null,
+      "herramientas": [
+        "mcp__Google-Sheets__get_values",
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "ArtifactData"
+      ],
+      "artefacto": "https://claude.ai/artifact/7Vh4FWB6jmE8asFYec5w6A",
+      "datos": {
+        "eventos": {
+          "2026-12-webinar-contenido-ia": {
+            "estado": "realizado",
+            "inscriptos": 38,
+            "asistentes": 11,
+            "derivaciones": 2,
+            "cierres": 0,
+            "inversion_total": 51133.35,
+            "ritmo": null
+          },
+          "2026-12-webinar-ia-avanzada-claude": {
+            "estado": "inscripcion_abierta",
+            "inscriptos": 16,
+            "asistentes": 0,
+            "derivaciones": 0,
+            "cierres": 0,
+            "inversion_total": 38245.09,
+            "ritmo": {
+              "objetivo": "más de 40",
+              "dias_corridos": 6,
+              "faltan_dias": 5,
+              "por_dia": 2.7,
+              "faltan_inscriptos": 25,
+              "necesario_por_dia": 5.0
+            }
+          },
+          "2026-12-workshop-ia-repuestos": {
+            "estado": "inscripcion_abierta",
+            "inscriptos": 17,
+            "asistentes": 0,
+            "derivaciones": 1,
+            "cierres": 0,
+            "inversion_total": 89699.39,
+            "ritmo": null
+          }
+        },
+        "alertas": [
+          "Webinar: Marketing con IA para casas de repuestos: 1 teléfono(s) inválido(s): no recibieron la confirmación ni entraron al CRM (corregir a mano)",
+          "Webinar: Marketing con IA para casas de repuestos: 1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)",
+          "Webinar: Marketing con IA para casas de repuestos: 1 sin «Estado CRM»: el flujo se cortó después de la confirmación",
+          "Webinar: Marketing con IA para casas de repuestos: valores de «Estado CRM» fuera de la lista (quedan sin mensaje de cosecha): «Pendiente» (2)",
+          "Webinar: Marketing con IA para casas de repuestos: 4 «Dice ser cliente — no está en el CRM»: revisar a mano antes de la cosecha",
+          "Webinar: Marketing con IA para casas de repuestos: 1 fila(s) con Timestamp que no se pudo leer (no entran en la curva)",
+          "Webinar: Marketing con IA para casas de repuestos: 2 prospecto(s) con el origen del evento en Bitrix que no están en la planilla (IDs 6058, 6188): entraron por otro lado; avisar, no tocar",
+          "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude: 1 teléfono(s) inválido(s): no recibieron la confirmación ni entraron al CRM (corregir a mano)",
+          "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude: 1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)",
+          "Workshop de IA para Casas de Repuestos: 4 cliente(s) sin avisar de las capacitaciones para clientes",
+          "Workshop de IA para Casas de Repuestos: 2 pendiente(s) de confirmar si es cliente (no se cuentan como inscriptos)",
+          "Workshop de IA para Casas de Repuestos: la agenda anota prospecto(s) que no tienen el origen del workshop en Bitrix: 5202, 6170"
+        ],
+        "sin_medir": {
+          "2026-12-webinar-cuenta-corriente-ia": "falta planilla (lo pasa Vent); apertura planificada 10/12 ya pasó"
+        },
+        "sin_datos": {
+          "2026-12-webinar-cuenta-corriente-ia": [
+            "planilla"
+          ]
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
