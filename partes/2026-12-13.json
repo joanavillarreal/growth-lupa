@@ -110,6 +110,42 @@
         "nota_respuestas": "errores.json y la parte de anuncios del roster salieron idénticos a los del 12/12 (mismo contenido; solo cambia client_conversation_id)"
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:03",
+      "resumen": "Cuentas al 12/12: Gestión 6.259 seguidores (+30 en 7 días), alcance 7d 35.244 (orgánico 477), engagement orgánico 5,7%; Taller 157 (+1), alcance 10.205 (orgánico 59), 3,4% (muestra chica). Leads de redes Q4: 10. Panel de redes republicado (v74).",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6259,
+            "seguidores_delta_7d": 30,
+            "alcance_7d": 35244,
+            "alcance_organico_7d": 477,
+            "alcance_pago_7d": 34767,
+            "engagement_organico_pct": 5.7
+          },
+          "boxer-taller": {
+            "seguidores": 157,
+            "seguidores_delta_7d": 1,
+            "alcance_7d": 10205,
+            "alcance_organico_7d": 59,
+            "alcance_pago_7d": 10146,
+            "engagement_organico_pct": 3.4
+          }
+        },
+        "datos_hasta": "2026-12-12",
+        "leads_q": {
+          "Q4 2026": 10
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
