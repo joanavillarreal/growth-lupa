@@ -20,13 +20,13 @@
   "sheet_url": "",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
-  "inversion_total": 95801.58,
+  "inversion_total": 102740.96,
   "inversion_moneda": "$",
   "inversion_detalle": [
     {
       "id": "120255714135690427",
       "nombre": "Conjunto 2 - WhatsApp - Publico probado - Copia",
-      "gasto": 34094.29,
+      "gasto": 37210.22,
       "leads": 0,
       "estado": "ACTIVE",
       "canal": "whatsapp"
@@ -34,8 +34,8 @@
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 47490.75,
-      "leads": 19,
+      "gasto": 51314.2,
+      "leads": 20,
       "estado": "ACTIVE",
       "canal": "formulario"
     },
@@ -56,27 +56,27 @@
     "aprobados": false
   },
   "stats": {
-    "total": 17,
+    "total": 21,
     "clientes": 5,
     "clientes_sin_avisar": 4,
     "a_confirmar": 2,
-    "sin_grupo": 3,
+    "sin_grupo": 7,
     "confirmaron": 14,
     "en_espera": 0,
     "se_bajaron": 2,
     "asistieron": 0,
     "no_vinieron": 0,
-    "sin_confirmar": 3,
+    "sin_confirmar": 7,
     "derivados_agenda": 0,
     "en_bitrix_agenda": 8,
-    "meta_leads": 19,
+    "meta_leads": 20,
     "derivaciones": 1,
     "cierres": 0,
     "prospectos_abiertos": 8,
     "leads_prospecto": 10,
     "leads_negociacion": 1,
-    "reactivaciones": 11,
-    "nuevos": 6,
+    "reactivaciones": 13,
+    "nuevos": 8,
     "sin_dato_existente": 0
   },
   "grupos": [
@@ -140,7 +140,7 @@
   ],
   "por_origen": {
     "Meta · WhatsApp": 6,
-    "Meta · formulario": 10,
+    "Meta · formulario": 14,
     "Línea de Yamila": 1
   },
   "pendientes": [
@@ -184,9 +184,19 @@
       "acumulado": 16
     },
     {
+      "fecha": "2026-12-10",
+      "nuevos": 2,
+      "acumulado": 18
+    },
+    {
       "fecha": "2026-12-11",
       "nuevos": 1,
-      "acumulado": 17
+      "acumulado": 19
+    },
+    {
+      "fecha": "2026-12-13",
+      "nuevos": 2,
+      "acumulado": 21
     }
   ],
   "agenda": [],
