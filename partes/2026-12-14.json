@@ -62,6 +62,57 @@
         "origenes_automaticos": []
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:02",
+      "resumen": "Panel Meta Ads republicado (v97) con datos hasta 13/12. Guardia: 1 alerta (costo por resultado de JY | Conversiones sube), no se envía; 3 alertas G2 resueltas. 3 campañas siguen a confirmar.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "1 alerta que aplica (JY | Conversiones: costo por resultado de 2.110 a 3.416 ARS de un día al otro); se resolvieron CalcFiado-Pregunta, Form Placa Workshop IA y WA Placa Workshop IA (G2); no se envía nada",
+        "alertas_no_enviadas": [
+          "G3:cpl:120252699641360427"
+        ],
+        "resueltas": [
+          "G2:120255577772090427",
+          "G2:120255656860970427",
+          "G2:120255714135670427"
+        ],
+        "gasto_ayer_ars": 60883,
+        "conciliacion": {
+          "leads_meta_ayer": 11,
+          "crm_ayer": 15,
+          "avisados_slack": 3,
+          "faltan": 0
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"
+        ],
+        "cambios_cuenta": "registro de actividad leído desde 10/12: 0 cambios nuevos (páginas 3 y 4 repetían cambios del 11/12 ya registrados; no se guardaron)",
+        "reingresos_13_12": 2,
+        "panel": {
+          "meta_crm_pct": 99,
+          "cpl_real_ars": 4537,
+          "derivacion_pct": 13.9,
+          "campanas_activas": 9,
+          "anuncios_activos": 26,
+          "presupuesto_diario_ars": 62000
+        },
+        "anuncios_sin_drive": null
+      },
+      "para": []
     }
   },
   "preparacion": {
