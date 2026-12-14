@@ -140,6 +140,11 @@ eventos:
     codigo: WEB-1712                   # n8n lo busca en el nombre del anuncio o del conjunto
     filas_prueba:                      # prueba de ClickUp del 07/12 02:33: no es inscripto
       - {nombre: jotest, apellido: ""}
+    fuente_meta_manual:                # Vent, 14/12: el trigger de Meta en n8n dejó de recibir leads el
+                                       # 10/12 22:46 (último Meta de la planilla, verificado). Estos 10
+                                       # leads de Meta se cargaron a mano por ClickUp el 14/12 09:07-09:15
+                                       # y se cuentan como Meta («ID Registro» de la planilla).
+      ["6234", "19310", "4968", "25994", "29232", "10978", "6322", "6324", "6326", "27466"]
     meta:
       cuenta: "725901852075382"
       campanas:                        # solo esta; nunca «JY | Cursos y Webinars»

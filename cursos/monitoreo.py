@@ -197,7 +197,11 @@ def medir(slug, cfg, filas, avisos_planilla, bitrix, meta, fecha):
     clientes_no = cliente.get("no", 0)
     estado_crm = Counter(f["Estado CRM"] for f in filas)
     tipo_bitrix = Counter(f["Tipo Bitrix"] for f in filas)
-    fuente = Counter(f["Fuente"] for f in filas)
+    # Leads de Meta cargados a mano por ClickUp cuando n8n no los tomó: se cuentan como Meta
+    # (`fuente_meta_manual` del evento, por «ID Registro»; lo avisa Vent).
+    manual = {str(i) for i in cfg.get("fuente_meta_manual") or []}
+    fuente = Counter("Meta" if f.get("ID Registro", "").strip() in manual else f["Fuente"]
+                     for f in filas)
     asistentes = sum(1 for f in filas if es_si(f["Asistió"]))
 
     por_dia = Counter()

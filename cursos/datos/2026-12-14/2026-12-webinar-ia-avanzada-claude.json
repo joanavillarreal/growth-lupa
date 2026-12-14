@@ -7,16 +7,16 @@
     "2026-12-17"
   ],
   "stats": {
-    "total": 16,
+    "total": 26,
     "clientes_si": 4,
-    "clientes_no": 12,
+    "clientes_no": 22,
     "asistentes": 0,
-    "meta_leads": 16,
+    "meta_leads": 26,
     "derivaciones": 0,
     "cierres": 0,
-    "leads_prospecto": 10,
-    "leads_negociacion": 1,
-    "prospectos_abiertos": 8
+    "leads_prospecto": 15,
+    "leads_negociacion": 6,
+    "prospectos_abiertos": 11
   },
   "inversion_total": 52752.27,
   "inversion_detalle": [
@@ -46,56 +46,67 @@
       "fecha": "2026-12-10",
       "nuevos": 5,
       "acumulado": 16
+    },
+    {
+      "fecha": "2026-12-14",
+      "nuevos": 10,
+      "acumulado": 26
     }
   ],
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 8
+      "n": 11
     }
   ],
   "composicion": {
     "estado_crm": {
       "No procesado": 1,
-      "Existente — reactivación": 3,
+      "Existente — reactivación": 10,
       "Dice ser cliente — no está en el CRM": 2,
       "Cliente Boxer": 2,
-      "Nuevo — creado en CRM": 8
+      "Nuevo — creado en CRM": 11
     },
     "tipo_bitrix": {
       "—": 1,
-      "Negociación": 1,
+      "Negociación": 6,
       "Contacto sin registro": 2,
       "Negociación cerrada": 2,
-      "Prospecto": 10
+      "Prospecto": 15
     },
     "fuente": {
-      "Meta": 16
+      "Meta": 26
     },
     "asistentes_por_estado_crm": {}
   },
   "bitrix": {
-    "prospectos": 8,
+    "prospectos": 11,
     "negociaciones": 0,
     "derivaciones": 0,
-    "prospectos_abiertos": 8,
+    "prospectos_abiertos": 11,
     "cierres": 0
   },
   "ritmo": {
     "objetivo": "más de 40",
     "dias_corridos": 8,
     "faltan_dias": 3,
-    "por_dia": 2.0,
-    "faltan_inscriptos": 25,
-    "necesario_por_dia": 8.3
+    "por_dia": 3.2,
+    "faltan_inscriptos": 15,
+    "necesario_por_dia": 5.0
   },
   "alertas": [
     "1 teléfono(s) inválido(s): no recibieron la confirmación ni entraron al CRM (corregir a mano)",
-    "1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)",
-    "ritmo de inscripción bajo: 16 inscriptos a 3 días (menos de la mitad del objetivo de más de 40)"
+    "1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)"
   ],
   "filas_prueba_excluidas": 1,
   "cambios": [
-    "inversion_total: 44855.7 → 52752.27"
+    "total: 16 → 26",
+    "clientes_no: 12 → 22",
+    "meta_leads: 16 → 26",
+    "leads_prospecto: 10 → 15",
+    "leads_negociacion: 1 → 6",
+    "prospectos_abiertos: 8 → 11",
+    "signups_por_dia: actualizado",
+    "etapas_crm: actualizado"
   ]
 }
