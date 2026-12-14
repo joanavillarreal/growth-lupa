@@ -1,0 +1,31 @@
+{
+  "semana": "2026-W50",
+  "prospectos_redes": 0,
+  "por_dia": {},
+  "por_estado": {},
+  "inversion_usd": 328.53,
+  "inversion_por_canal": {
+    "Inversión Meta Ads": 280.73,
+    "Inversión Google Ads": 47.8
+  },
+  "dias_con_inversion_cargada": 7,
+  "inversion_redes": 40912.36,
+  "moneda_inversion_redes": "ARS",
+  "campanas_awareness": [
+    {
+      "campana": "JY | Awareness Boxer Taller (AGENTE META)",
+      "monto": 22098.07
+    },
+    {
+      "campana": "JY | Awareness",
+      "monto": 18814.29
+    }
+  ],
+  "costo_por_prospecto": null,
+  "nota": null,
+  "monedas_no_usd_excluidas": null,
+  "comparativa": {
+    "semana_previa": "2026-W49",
+    "prospectos_redes_var_pct": -100.0
+  }
+}

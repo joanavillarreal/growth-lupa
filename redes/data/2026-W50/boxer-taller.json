@@ -1,0 +1,162 @@
+{
+  "semana": "2026-W50",
+  "marca": "boxer-taller",
+  "nombre": "Boxer Taller",
+  "modo_lectura": "lanzamiento",
+  "desde": "2026-12-07",
+  "hasta": "2026-12-13",
+  "instagram": {
+    "formatos": [
+      {
+        "formato": "Post",
+        "views": 17,
+        "alcance": 6,
+        "interacciones": 1,
+        "engagement_pct": 16.7,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Reel",
+        "views": 33,
+        "alcance": 17,
+        "interacciones": 1,
+        "engagement_pct": 5.9,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Carrusel",
+        "views": 130,
+        "alcance": 38,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      },
+      {
+        "formato": "Story",
+        "views": 5,
+        "alcance": 1,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      }
+    ],
+    "organico": {
+      "views": 185,
+      "alcance": 62,
+      "interacciones": 2,
+      "engagement_pct": 3.2
+    },
+    "pauta": {
+      "views": 12564,
+      "alcance": 11717
+    },
+    "pct_views_de_pauta": 98.5,
+    "alcance_total_cuenta": 11779,
+    "audiencia": {
+      "views_seguidores": 79,
+      "views_no_seguidores": 12662,
+      "pct_seguidores": 0.6,
+      "pct_no_seguidores": 99.3,
+      "incluye_pauta": true,
+      "advertencia": "Incluye pauta: Metricool no permite cruzar audiencia con tipo de contenido. Con pauta alta, el % de no seguidores mide la campaña, no el alcance del contenido."
+    },
+    "seguidores": {
+      "inicio": 157,
+      "fin": 158,
+      "delta": 1,
+      "delta_pct": 0.6
+    },
+    "publicaciones": 2,
+    "stories_publicadas": 0,
+    "piezas": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261209",
+        "url": "https://www.instagram.com/p/DgvA_c-m0YK/",
+        "texto": "Entra un auto nuevo y empieza la copia de datos 📄 Con Boxer Taller cargás la patente y el sistema trae los datos del registro. Los revisás y arrancás la orden de trabajo, sin copia",
+        "views": 47,
+        "alcance": 17,
+        "interacciones": 1,
+        "guardados": 0,
+        "compartidos": 1,
+        "follows": 0,
+        "engagement_pct": 5.9
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261211",
+        "url": "https://www.instagram.com/p/Dg0wZAIJRt8/",
+        "texto": "\"Retiré el auto y tiene un rayón que antes no tenía.\" 👀 Cuando las fotos de los daños, el kilometraje y el combustible quedan cargados al recibir el auto, la respuesta sale en un m",
+        "views": 29,
+        "alcance": 11,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      }
+    ],
+    "top_por_engagement": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261209",
+        "url": "https://www.instagram.com/p/DgvA_c-m0YK/",
+        "texto": "Entra un auto nuevo y empieza la copia de datos 📄 Con Boxer Taller cargás la patente y el sistema trae los datos del registro. Los revisás y arrancás la orden de trabajo, sin copia",
+        "views": 47,
+        "alcance": 17,
+        "interacciones": 1,
+        "guardados": 0,
+        "compartidos": 1,
+        "follows": 0,
+        "engagement_pct": 5.9
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261211",
+        "url": "https://www.instagram.com/p/Dg0wZAIJRt8/",
+        "texto": "\"Retiré el auto y tiene un rayón que antes no tenía.\" 👀 Cuando las fotos de los daños, el kilometraje y el combustible quedan cargados al recibir el auto, la respuesta sale en un m",
+        "views": 29,
+        "alcance": 11,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      }
+    ],
+    "top_por_seguidores_ganados": [],
+    "guardados_totales": 0,
+    "compartidos_totales": 1,
+    "muestra_chica": true
+  },
+  "facebook": {
+    "views_contenido": 14698,
+    "publicaciones": 2,
+    "interacciones": 0,
+    "reels_publicados": 0,
+    "views_reels": 0,
+    "seguidores": {
+      "inicio": 4,
+      "fin": 5,
+      "delta": 1
+    }
+  },
+  "comparativa": {
+    "hay_semana_previa": true,
+    "semana_previa": "2026-W49",
+    "instagram": {
+      "views_organicas": 105.6,
+      "alcance_organico": 87.9,
+      "interacciones": 100.0,
+      "engagement_pct": 6.7,
+      "seguidores": 1.3,
+      "publicaciones": null,
+      "guardados": null
+    },
+    "facebook": {
+      "views_contenido": 0.9,
+      "interacciones": null,
+      "seguidores": 25.0
+    }
+  }
+}

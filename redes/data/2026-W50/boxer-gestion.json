@@ -1,0 +1,182 @@
+{
+  "semana": "2026-W50",
+  "marca": "boxer-gestion",
+  "nombre": "Boxer Gestion",
+  "modo_lectura": "optimizacion",
+  "desde": "2026-12-07",
+  "hasta": "2026-12-13",
+  "instagram": {
+    "formatos": [
+      {
+        "formato": "Post",
+        "views": 60,
+        "alcance": 24,
+        "interacciones": 4,
+        "engagement_pct": 16.7,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Reel",
+        "views": 627,
+        "alcance": 280,
+        "interacciones": 20,
+        "engagement_pct": 7.1,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Carrusel",
+        "views": 835,
+        "alcance": 234,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      },
+      {
+        "formato": "Story",
+        "views": 151,
+        "alcance": 13,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      }
+    ],
+    "organico": {
+      "views": 1673,
+      "alcance": 551,
+      "interacciones": 24,
+      "engagement_pct": 4.4
+    },
+    "pauta": {
+      "views": 50795,
+      "alcance": 39007
+    },
+    "pct_views_de_pauta": 96.8,
+    "alcance_total_cuenta": 39558,
+    "audiencia": {
+      "views_seguidores": 9433,
+      "views_no_seguidores": 43027,
+      "pct_seguidores": 18.0,
+      "pct_no_seguidores": 82.0,
+      "incluye_pauta": true,
+      "advertencia": "Incluye pauta: Metricool no permite cruzar audiencia con tipo de contenido. Con pauta alta, el % de no seguidores mide la campaña, no el alcance del contenido."
+    },
+    "seguidores": {
+      "inicio": 6241,
+      "fin": 6262,
+      "delta": 21,
+      "delta_pct": 0.3
+    },
+    "publicaciones": 2,
+    "stories_publicadas": 0,
+    "piezas": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261212",
+        "url": "https://www.instagram.com/p/Dg3Og5PFZa2/",
+        "texto": "Hay tareas que se comen el día del dueño, y la IA te las acorta ⏱️\n\nResponder una consulta, armar una publicación, entender cómo vino el mes. Le pasás lo que tenés, te devuelve un ",
+        "views": 292,
+        "alcance": 91,
+        "interacciones": 2,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 2.2
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261209",
+        "url": "https://www.instagram.com/p/Dgu3R9hG0Ui/",
+        "texto": "¿Tu casa de repuestos publica sin un plan? 📱 Tus ventas y tu stock ya te dicen qué conviene promocionar. 📣\n\nEn el webinar Marketing con IA para casas de repuestos, Joana, de Boxer,",
+        "views": 394,
+        "alcance": 133,
+        "interacciones": 2,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 1.5
+      }
+    ],
+    "top_por_engagement": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261212",
+        "url": "https://www.instagram.com/p/Dg3Og5PFZa2/",
+        "texto": "Hay tareas que se comen el día del dueño, y la IA te las acorta ⏱️\n\nResponder una consulta, armar una publicación, entender cómo vino el mes. Le pasás lo que tenés, te devuelve un ",
+        "views": 292,
+        "alcance": 91,
+        "interacciones": 2,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 2.2
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261209",
+        "url": "https://www.instagram.com/p/Dgu3R9hG0Ui/",
+        "texto": "¿Tu casa de repuestos publica sin un plan? 📱 Tus ventas y tu stock ya te dicen qué conviene promocionar. 📣\n\nEn el webinar Marketing con IA para casas de repuestos, Joana, de Boxer,",
+        "views": 394,
+        "alcance": 133,
+        "interacciones": 2,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 1.5
+      }
+    ],
+    "top_por_seguidores_ganados": [],
+    "guardados_totales": 0,
+    "compartidos_totales": 0,
+    "muestra_chica": false
+  },
+  "facebook": {
+    "views_contenido": 48746,
+    "publicaciones": 2,
+    "interacciones": 0,
+    "reels_publicados": 0,
+    "views_reels": 0,
+    "seguidores": {
+      "inicio": 1012,
+      "fin": 1013,
+      "delta": 1
+    }
+  },
+  "linkedin": {
+    "impresiones": 0,
+    "publicaciones": 0,
+    "interacciones": 0,
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "clics": 0,
+    "engagement_pct_sobre_impresiones": null,
+    "seguidores": {
+      "inicio": 109,
+      "fin": 109,
+      "delta": 0
+    }
+  },
+  "comparativa": {
+    "hay_semana_previa": true,
+    "semana_previa": "2026-W49",
+    "instagram": {
+      "views_organicas": 22.4,
+      "alcance_organico": -1.1,
+      "interacciones": -56.4,
+      "engagement_pct": -55.6,
+      "seguidores": 0.5,
+      "publicaciones": -33.3,
+      "guardados": null
+    },
+    "facebook": {
+      "views_contenido": 19.8,
+      "interacciones": null,
+      "seguidores": 0.2
+    },
+    "linkedin": {
+      "impresiones": -100.0,
+      "interacciones": null,
+      "seguidores": 0.9
+    }
+  }
+}

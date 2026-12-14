@@ -144,6 +144,18 @@ direcciones propuestas (para no repetirlas la semana siguiente).
 
 ---
 
+## 2026-W50 — Boxer Gestión y Boxer Taller
+
+Lectura completa en `data/2026-W50/lectura.json` y en el Panel de redes. Volvió el detalle de posts
+(el de reels vino vacío, y no consta que se haya publicado ningún reel): Gestión publicó dos
+carruseles —la promo del webinar Marketing con IA (09/12, con "Comentá para reservar tu lugar") y la
+pregunta sobre tareas que la IA acorta (12/12)— y los dos cerraron con 2 interacciones, 0 guardados,
+0 compartidos y 0 follows. Es una semana más del lado de "el carrusel retiene, no capta" (Parte 1),
+sin cambiarla: ni siquiera devolvió guardados. Las interacciones orgánicas cayeron 56,4% con el
+alcance estable; las 20 que hubo en reels son de piezas anteriores. Los seguidores crecieron +21 sin
+que ninguna pieza de la semana trajera altas. Taller: dos carruseles de pregunta, el de la patente
+con el único compartido. Prospectos de redes: 0, con 40.912 ARS en awareness.
+
 ## 2026-W49 — Boxer Gestión y Boxer Taller
 
 Lectura completa en `data/2026-W49/lectura.json` y en el Panel de redes. Metricool devolvió vacíos
