@@ -574,6 +574,24 @@
         ]
       },
       "para": []
+    },
+    "limpieza": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:10",
+      "resumen": "Borrados 10 crudos de más de 8 semanas (0,2 MB): redes/data/raw/2026-W42 y redes/general/raw del 12/10 al 18/10.",
+      "error": null,
+      "herramientas": [],
+      "artefacto": null,
+      "datos": {
+        "borrados": [
+          "redes/data/raw/2026-W42/ (4 archivos)",
+          "redes/general/raw/2026-10-12..2026-10-18 (6 carpetas)"
+        ],
+        "elementos": 10,
+        "mb": 0.2
+      },
+      "para": []
     }
   },
   "preparacion": {
