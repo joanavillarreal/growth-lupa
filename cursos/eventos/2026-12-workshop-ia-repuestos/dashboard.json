@@ -20,13 +20,13 @@
   "sheet_url": "",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
-  "inversion_total": 102740.96,
+  "inversion_total": 114349.26,
   "inversion_moneda": "$",
   "inversion_detalle": [
     {
       "id": "120255714135690427",
       "nombre": "Conjunto 2 - WhatsApp - Publico probado - Copia",
-      "gasto": 37210.22,
+      "gasto": 43438.98,
       "leads": 0,
       "estado": "ACTIVE",
       "canal": "whatsapp"
@@ -34,8 +34,8 @@
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 51314.2,
-      "leads": 20,
+      "gasto": 56693.74,
+      "leads": 21,
       "estado": "ACTIVE",
       "canal": "formulario"
     },
@@ -59,24 +59,24 @@
     "total": 21,
     "clientes": 5,
     "clientes_sin_avisar": 4,
-    "a_confirmar": 2,
-    "sin_grupo": 7,
-    "confirmaron": 14,
+    "a_confirmar": 3,
+    "sin_grupo": 4,
+    "confirmaron": 17,
     "en_espera": 0,
-    "se_bajaron": 2,
+    "se_bajaron": 3,
     "asistieron": 0,
     "no_vinieron": 0,
-    "sin_confirmar": 7,
+    "sin_confirmar": 4,
     "derivados_agenda": 0,
-    "en_bitrix_agenda": 8,
-    "meta_leads": 20,
+    "en_bitrix_agenda": 9,
+    "meta_leads": 21,
     "derivaciones": 1,
     "cierres": 0,
-    "prospectos_abiertos": 8,
-    "leads_prospecto": 10,
+    "prospectos_abiertos": 10,
+    "leads_prospecto": 12,
     "leads_negociacion": 1,
-    "reactivaciones": 13,
-    "nuevos": 8,
+    "reactivaciones": 12,
+    "nuevos": 9,
     "sin_dato_existente": 0
   },
   "grupos": [
@@ -86,15 +86,15 @@
       "hora": "13:00",
       "cupo": 11,
       "estado": "Abierto",
-      "anotados": 10,
-      "confirmaron": 10,
+      "anotados": 12,
+      "confirmaron": 12,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
       "sin_confirmar": 0,
       "derivados_agenda": 0,
-      "reactivaciones": 5,
+      "reactivaciones": 7,
       "nuevos": 5,
       "sin_dato_existente": 0,
       "en_bitrix_agenda": 6
@@ -105,8 +105,8 @@
       "hora": "13:00",
       "cupo": 10,
       "estado": "Abierto",
-      "anotados": 4,
-      "confirmaron": 4,
+      "anotados": 5,
+      "confirmaron": 5,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
@@ -114,9 +114,9 @@
       "sin_confirmar": 0,
       "derivados_agenda": 0,
       "reactivaciones": 3,
-      "nuevos": 1,
+      "nuevos": 2,
       "sin_dato_existente": 0,
-      "en_bitrix_agenda": 2
+      "en_bitrix_agenda": 3
     },
     {
       "id": "x8svxm7eiagywa28t6nu",
@@ -139,8 +139,8 @@
     }
   ],
   "por_origen": {
-    "Meta · WhatsApp": 6,
-    "Meta · formulario": 14,
+    "Meta · WhatsApp": 7,
+    "Meta · formulario": 13,
     "Línea de Yamila": 1
   },
   "pendientes": [
@@ -170,32 +170,37 @@
     },
     {
       "fecha": "2026-12-07",
-      "nuevos": 4,
-      "acumulado": 12
+      "nuevos": 3,
+      "acumulado": 11
     },
     {
       "fecha": "2026-12-08",
       "nuevos": 2,
-      "acumulado": 14
+      "acumulado": 13
     },
     {
       "fecha": "2026-12-09",
       "nuevos": 2,
-      "acumulado": 16
+      "acumulado": 15
     },
     {
       "fecha": "2026-12-10",
       "nuevos": 2,
-      "acumulado": 18
+      "acumulado": 17
     },
     {
       "fecha": "2026-12-11",
       "nuevos": 1,
-      "acumulado": 19
+      "acumulado": 18
     },
     {
       "fecha": "2026-12-13",
       "nuevos": 2,
+      "acumulado": 20
+    },
+    {
+      "fecha": "2026-12-14",
+      "nuevos": 1,
       "acumulado": 21
     }
   ],
@@ -203,7 +208,7 @@
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 8
+      "n": 10
     },
     {
       "nombre": "Convertido",

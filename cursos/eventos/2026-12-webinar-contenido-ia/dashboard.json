@@ -24,11 +24,11 @@
     "clientes_no": 30,
     "asistentes": 11,
     "meta_leads": 34,
-    "derivaciones": 2,
+    "derivaciones": 4,
     "cierres": 0,
     "leads_prospecto": 24,
     "leads_negociacion": 5,
-    "prospectos_abiertos": 21
+    "prospectos_abiertos": 19
   },
   "signups_por_dia": [
     {
@@ -71,15 +71,15 @@
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 19
+      "n": 10
     },
     {
       "nombre": "Prospecto inactivo",
-      "n": 2
+      "n": 9
     },
     {
       "nombre": "Convertido",
-      "n": 2
+      "n": 4
     }
   ]
 }
