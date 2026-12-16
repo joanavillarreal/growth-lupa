@@ -1,7 +1,69 @@
 {
   "fecha": "2026-12-16",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "Snapshot 16/12 (2312 prospectos, 1345 negociaciones). Alarma: leads cerrados y MRR cerrado -29% vs mismo tramo de Q3, y origen sin mapear Webinar Rutinas/GitHub (4 ayer); no se envía. 9 orígenes sin canal a decidir por Joana. Monitor republicado (v121).",
+      "error": null,
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "alarma": "**Agente Growth · Alarma de adquisición** — 16 de diciembre\n\n🔴 **Leads cerrados en desmejora: -29%**\nQ4 2026 a 77 días: 20, contra 28 en el mismo tramo de Q3 2026.\n_→ Mirar Ventas en el Monitor: cierres por asesor y cartera a futuro sin agenda._\n\n🔴 **MRR cerrado en desmejora: -29%**\nQ4 2026 a 77 días: $4.384,44, contra $6.184,00 en el mismo tramo de Q3 2026.\n_→ Mirar Ventas en el Monitor: cierres y MRR por asesor._\n\n🟠 **Origen sin mapear: Webinar - Rutinas, GitHub y buenas prácticas**\n4 prospectos ayer con un origen que no pertenece a ningún canal.\n_→ Asignarlo a un canal en config/definitions.yaml._",
+        "origenes_a_decidir": [
+          {
+            "id": "AGENTE_APPER",
+            "nombre": "Agente Apper",
+            "prospectos": 13
+          },
+          {
+            "id": "UC_8CUC9U",
+            "nombre": "Webinar - Marketing con IA",
+            "prospectos": 23
+          },
+          {
+            "id": "UC_AQMO17",
+            "nombre": "Itca 2026",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_CCDPGU",
+            "nombre": "Expomecanico",
+            "prospectos": 1
+          },
+          {
+            "id": "UC_ERP4TY",
+            "nombre": "Visitas presenciales - Lu",
+            "prospectos": 6
+          },
+          {
+            "id": "UC_G0J52G",
+            "nombre": "Webinar - Rutinas, GitHub y buenas prácticas",
+            "prospectos": 18
+          },
+          {
+            "id": "UC_KWTGAF",
+            "nombre": "Webinar - Cuenta corriente con IA",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_NCC84N",
+            "nombre": "Visitas presenciales - Santi",
+            "prospectos": 3
+          },
+          {
+            "id": "UC_TI2G28",
+            "nombre": "Workshop IA Casas de Repuestos",
+            "prospectos": 12
+          }
+        ],
+        "origenes_automaticos": []
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
