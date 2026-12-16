@@ -12,23 +12,23 @@
   "sheet_url": "https://docs.google.com/spreadsheets/d/1wckLh8Mmv_1as1VBkvE4TA-8R6SJ-pQcEhJv0zYSedk/edit",
   "origen_crm": "Webinar - Rutinas, GitHub y buenas prácticas",
   "origen_source_id": "UC_G0J52G",
-  "inversion_total": 64487.66,
+  "inversion_total": 72055.6,
   "inversion_moneda": "$",
   "objetivos": {
     "inscriptos_min": 40,
     "derivacion_pct_min": 15
   },
   "stats": {
-    "total": 27,
-    "clientes_si": 4,
-    "clientes_no": 23,
+    "total": 34,
+    "clientes_si": 5,
+    "clientes_no": 29,
     "asistentes": 0,
-    "meta_leads": 27,
+    "meta_leads": 33,
     "derivaciones": 0,
     "cierres": 0,
-    "leads_prospecto": 16,
+    "leads_prospecto": 22,
     "leads_negociacion": 6,
-    "prospectos_abiertos": 12
+    "prospectos_abiertos": 17
   },
   "signups_por_dia": [
     {
@@ -55,13 +55,27 @@
       "fecha": "2026-12-14",
       "nuevos": 11,
       "acumulado": 27
+    },
+    {
+      "fecha": "2026-12-15",
+      "nuevos": 5,
+      "acumulado": 32
+    },
+    {
+      "fecha": "2026-12-16",
+      "nuevos": 2,
+      "acumulado": 34
     }
   ],
   "agenda": [],
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 12
+      "n": 17
+    },
+    {
+      "nombre": "Prospecto no útil",
+      "n": 1
     }
   ]
 }

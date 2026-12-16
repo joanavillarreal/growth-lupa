@@ -20,13 +20,13 @@
   "sheet_url": "",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
-  "inversion_total": 114349.26,
+  "inversion_total": 123913.46,
   "inversion_moneda": "$",
   "inversion_detalle": [
     {
       "id": "120255714135690427",
       "nombre": "Conjunto 2 - WhatsApp - Publico probado - Copia",
-      "gasto": 43438.98,
+      "gasto": 48553.08,
       "leads": 0,
       "estado": "ACTIVE",
       "canal": "whatsapp"
@@ -34,7 +34,7 @@
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 56693.74,
+      "gasto": 61143.84,
       "leads": 21,
       "estado": "ACTIVE",
       "canal": "formulario"
@@ -57,8 +57,8 @@
   },
   "stats": {
     "total": 21,
-    "clientes": 5,
-    "clientes_sin_avisar": 4,
+    "clientes": 6,
+    "clientes_sin_avisar": 5,
     "a_confirmar": 3,
     "sin_grupo": 4,
     "confirmaron": 17,
@@ -67,14 +67,14 @@
     "asistieron": 0,
     "no_vinieron": 0,
     "sin_confirmar": 4,
-    "derivados_agenda": 0,
+    "derivados_agenda": 1,
     "en_bitrix_agenda": 9,
     "meta_leads": 21,
-    "derivaciones": 1,
+    "derivaciones": 4,
     "cierres": 0,
-    "prospectos_abiertos": 10,
+    "prospectos_abiertos": 7,
     "leads_prospecto": 12,
-    "leads_negociacion": 1,
+    "leads_negociacion": 4,
     "reactivaciones": 12,
     "nuevos": 9,
     "sin_dato_existente": 0
@@ -93,7 +93,7 @@
       "asistieron": 0,
       "no_vinieron": 0,
       "sin_confirmar": 0,
-      "derivados_agenda": 0,
+      "derivados_agenda": 1,
       "reactivaciones": 7,
       "nuevos": 5,
       "sin_dato_existente": 0,
@@ -208,11 +208,11 @@
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 10
+      "n": 7
     },
     {
       "nombre": "Convertido",
-      "n": 1
+      "n": 4
     },
     {
       "nombre": "Prospecto no útil",
