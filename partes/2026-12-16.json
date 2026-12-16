@@ -62,6 +62,64 @@
         "origenes_automaticos": []
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:56",
+      "resumen": "Panel Meta Ads republicado (v99) con datos al 15/12: gasto de ayer 59.716 ARS, CPL real del Q 4.575 ARS, Meta→CRM 99%, 9 campañas y 40 anuncios activos. Guardia: 4 alertas nuevas (3 G2 sin resultados, 1 G3 en Lead Magnet), no se envían.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "5 alertas que aplican, 4 nuevas: CalcFiado-Pregunta (Lead Magnet, conjunto nuevo LAL envío/apertura) 3.066 ARS en 2 días sin resultados, Form | Placa | Workshop IA 6.428 ARS en 2 días sin resultados, CalcFiado-Costo (Frio repuesteras) 3.325 ARS en 2 días sin resultados (G2); costo por resultado de Lead Magnet Calculadora Fiado sube de 2.402 a 8.822 ARS (G3). ControlNegocio ya avisada. Se resolvieron las G3 de Conversiones, Clientes potenciales Boxer Taller y Webinar IA avanzada Claude. No se envía nada.",
+        "alertas_no_enviadas": [
+          "G2:120255770084560427",
+          "G2:120255656860970427",
+          "G2:120255577783830427",
+          "G3:cpl:120255364860950427"
+        ],
+        "silenciadas": [
+          "G2:120255185335240427"
+        ],
+        "resueltas": [
+          "G3:cpl:120252699641360427",
+          "G3:cpl:120255330571790427",
+          "G3:cpl:120255734278580427"
+        ],
+        "gasto_ayer_ars": 59716,
+        "conciliacion": {
+          "leads_meta_ayer": 7,
+          "crm_ayer": 6,
+          "avisados_slack": 0,
+          "faltan": 1
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"
+        ],
+        "cambios_cuenta": "registro de actividad leído desde 13/12 (3 páginas, hasta 14/12 14:03, ya cubierto ayer): 2 cambios nuevos (pasaje a Active de anuncios del conjunto nuevo del Lead Magnet, 14/12 14:58)",
+        "reingresos_15_12": 0,
+        "creativos_nuevos": 0,
+        "panel": {
+          "meta_crm_pct": 99,
+          "cpl_real_ars": 4575,
+          "derivacion_pct": 13.8,
+          "campanas_activas": 9,
+          "anuncios_activos": 40,
+          "presupuesto_diario_ars": 69300
+        },
+        "anuncios_sin_drive": null
+      },
+      "para": []
     }
   },
   "preparacion": {
