@@ -120,6 +120,42 @@
         "anuncios_sin_drive": null
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:57",
+      "resumen": "Cuentas al 15/12: Gestión 6.274 seguidores (+19 en 7 días), alcance 7d 40.269 (orgánico 688), engagement orgánico 4,4%; Taller 159 (+2), alcance 11.306 (orgánico 56), 3,6% (muestra chica). Leads de redes Q4: 11. Panel de redes republicado (v77).",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "metricas": {
+          "boxer-gestion": {
+            "seguidores": 6274,
+            "seguidores_delta_7d": 19,
+            "alcance_7d": 40269,
+            "alcance_organico_7d": 688,
+            "alcance_pago_7d": 39581,
+            "engagement_pct": 4.4,
+            "muestra_chica": false
+          },
+          "boxer-taller": {
+            "seguidores": 159,
+            "seguidores_delta_7d": 2,
+            "alcance_7d": 11306,
+            "alcance_organico_7d": 56,
+            "alcance_pago_7d": 11250,
+            "engagement_pct": 3.6,
+            "muestra_chica": true
+          },
+          "leads_redes_q4": 11
+        },
+        "datos_hasta": "2026-12-15"
+      },
+      "para": []
     }
   },
   "preparacion": {
