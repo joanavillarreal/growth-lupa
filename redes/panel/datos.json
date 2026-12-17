@@ -1,36 +1,36 @@
 {
- "generado": "2026-12-16T07:56-03:00",
- "hoy": "2026-12-16",
+ "generado": "2026-12-17T08:07-03:00",
+ "hoy": "2026-12-17",
  "general": {
-  "fecha": "2026-12-16",
-  "datos_hasta": "2026-12-15",
+  "fecha": "2026-12-17",
+  "datos_hasta": "2026-12-16",
   "ventana": {
-   "desde": "2026-12-09",
-   "hasta": "2026-12-15"
+   "desde": "2026-12-10",
+   "hasta": "2026-12-16"
   },
   "previa": {
-   "desde": "2026-12-02",
-   "hasta": "2026-12-08"
+   "desde": "2026-12-03",
+   "hasta": "2026-12-09"
   },
   "marcas": {
    "boxer-gestion": {
     "nombre": "Boxer Gestión",
     "ultimos_7": {
-     "seguidores": 6274,
-     "seguidores_delta": 19,
-     "alcance_organico": 688,
-     "alcance_pago": 39581,
-     "alcance_total": 40269,
-     "views_organicas": 2056,
-     "pct_views_pauta": 96.2,
-     "interacciones": 30,
-     "engagement_pct": 4.4,
+     "seguidores": 6280,
+     "seguidores_delta": 21,
+     "alcance_organico": 844,
+     "alcance_pago": 38280,
+     "alcance_total": 39124,
+     "views_organicas": 2436,
+     "pct_views_pauta": 95.0,
+     "interacciones": 40,
+     "engagement_pct": 4.7,
      "muestra_chica": false,
-     "engagement_no_confiable": false,
+     "engagement_no_confiable": true,
      "fb": {
-      "seguidores": 1013,
-      "seguidores_delta": 1,
-      "views": 48062
+      "seguidores": 1014,
+      "seguidores_delta": 2,
+      "views": 46238
      },
      "li": {
       "seguidores": 109,
@@ -39,43 +39,37 @@
      }
     },
     "previos_7": {
-     "seguidores": 6247,
-     "seguidores_delta": 26,
-     "alcance_organico": 597,
-     "alcance_pago": 31640,
-     "alcance_total": 32237,
-     "views_organicas": 1581,
-     "pct_views_pauta": 95.8,
-     "interacciones": 59,
-     "engagement_pct": 9.9,
+     "seguidores": 6255,
+     "seguidores_delta": 35,
+     "alcance_organico": 577,
+     "alcance_pago": 34003,
+     "alcance_total": 34580,
+     "views_organicas": 1622,
+     "pct_views_pauta": 96.5,
+     "interacciones": 56,
+     "engagement_pct": 9.7,
      "muestra_chica": false,
      "engagement_no_confiable": false,
      "fb": {
       "seguidores": 1012,
       "seguidores_delta": 2,
-      "views": 47849
+      "views": 49329
      },
      "li": {
       "seguidores": 109,
       "seguidores_delta": 1,
-      "impresiones": 5
+      "impresiones": 3
      }
     },
     "variacion_pct": {
-     "alcance_organico": 15.2,
-     "alcance_pago": 25.1,
-     "alcance_total": 24.9,
-     "interacciones": -49.2,
-     "engagement_pp": -5.5
+     "alcance_organico": 46.3,
+     "alcance_pago": 12.6,
+     "alcance_total": 13.1,
+     "interacciones": -28.6,
+     "engagement_pp": -5.0
     },
-    "seguidores_delta_30d": 145,
+    "seguidores_delta_30d": 141,
     "serie_30d": [
-     {
-      "fecha": "2026-11-16",
-      "seguidores": 6129,
-      "alcance_organico": 50,
-      "alcance_pago": 5241
-     },
      {
       "fecha": "2026-11-17",
       "seguidores": 6139,
@@ -249,37 +243,43 @@
       "seguidores": 6274,
       "alcance_organico": 151,
       "alcance_pago": 6625
+     },
+     {
+      "fecha": "2026-12-16",
+      "seguidores": 6280,
+      "alcance_organico": 208,
+      "alcance_pago": 6212
      }
     ]
    },
    "boxer-taller": {
     "nombre": "Boxer Taller",
     "ultimos_7": {
-     "seguidores": 159,
-     "seguidores_delta": 2,
-     "alcance_organico": 56,
-     "alcance_pago": 11250,
-     "alcance_total": 11306,
-     "views_organicas": 171,
-     "pct_views_pauta": 98.6,
+     "seguidores": 160,
+     "seguidores_delta": 3,
+     "alcance_organico": 58,
+     "alcance_pago": 10645,
+     "alcance_total": 10703,
+     "views_organicas": 173,
+     "pct_views_pauta": 98.5,
      "interacciones": 2,
-     "engagement_pct": 3.6,
+     "engagement_pct": 3.4,
      "muestra_chica": true,
      "engagement_no_confiable": false,
      "fb": {
       "seguidores": 5,
       "seguidores_delta": 1,
-      "views": 13785
+      "views": 13346
      }
     },
     "previos_7": {
      "seguidores": 157,
      "seguidores_delta": 2,
-     "alcance_organico": 35,
-     "alcance_pago": 11006,
-     "alcance_total": 11041,
-     "views_organicas": 97,
-     "pct_views_pauta": 99.2,
+     "alcance_organico": 29,
+     "alcance_pago": 10805,
+     "alcance_total": 10834,
+     "views_organicas": 60,
+     "pct_views_pauta": 99.5,
      "interacciones": 0,
      "engagement_pct": 0.0,
      "muestra_chica": true,
@@ -287,24 +287,18 @@
      "fb": {
       "seguidores": 4,
       "seguidores_delta": 0,
-      "views": 15002
+      "views": 14646
      }
     },
     "variacion_pct": {
-     "alcance_organico": 60.0,
-     "alcance_pago": 2.2,
-     "alcance_total": 2.4,
+     "alcance_organico": 100.0,
+     "alcance_pago": -1.5,
+     "alcance_total": -1.2,
      "interacciones": null,
-     "engagement_pp": 3.6
+     "engagement_pp": 3.4
     },
     "seguidores_delta_30d": 15,
     "serie_30d": [
-     {
-      "fecha": "2026-11-16",
-      "seguidores": 144,
-      "alcance_organico": 3,
-      "alcance_pago": 2470
-     },
      {
       "fecha": "2026-11-17",
       "seguidores": 145,
@@ -478,6 +472,12 @@
       "seguidores": 159,
       "alcance_organico": 1,
       "alcance_pago": 1584
+     },
+     {
+      "fecha": "2026-12-16",
+      "seguidores": 160,
+      "alcance_organico": 9,
+      "alcance_pago": 1404
      }
     ]
    }
@@ -485,12 +485,12 @@
   "al_dia": true
  },
  "leads": {
-  "corte_snapshot": "2026-12-16",
+  "corte_snapshot": "2026-12-17",
   "trimestres": [
    {
     "etiqueta": "Q4 2026",
     "desde": "2026-10-01",
-    "hasta": "2026-12-16",
+    "hasta": "2026-12-17",
     "en_curso": true,
     "total": 11,
     "por_semana": [
@@ -617,7 +617,7 @@
     "inactivos": 5,
     "en_gestion": 0,
     "mismo_tramo": {
-     "hasta": "2026-09-15",
+     "hasta": "2026-09-16",
      "total": 24
     }
    }
