@@ -1,0 +1,108 @@
+{
+  "corrida": "2026-12-17",
+  "datos_hasta": "2026-12-16",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 746374.42,
+      "gasto_total": 746374.42,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 746374.42,
+      "gasto_total": 746374.42,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 56628.71,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-10": 10,
+      "2026-12-11": 14,
+      "2026-12-12": 11,
+      "2026-12-13": 11,
+      "2026-12-14": 2,
+      "2026-12-15": 7,
+      "2026-12-16": 5
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-10": 8,
+        "2026-12-11": 12,
+        "2026-12-12": 9,
+        "2026-12-13": 15,
+        "2026-12-14": 1,
+        "2026-12-15": 6,
+        "2026-12-16": 4
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-10": 3,
+      "2026-12-11": 2,
+      "2026-12-12": 2,
+      "2026-12-13": 3,
+      "2026-12-14": 1,
+      "2026-12-15": 0,
+      "2026-12-16": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120255577772090427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255577772090427",
+      "entidad": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11: 4.677 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio repuesteras - LAL CRM + intereses. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 2,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-17"
+    },
+    {
+      "clave": "G3:ctr:120252699394250427",
+      "tipo": "ctr_cayendo",
+      "nivel": "anuncio",
+      "entidad_id": "120252699394250427",
+      "entidad": "Conocimiento - Estado del rubro",
+      "titulo": "Conocimiento - Estado del rubro: el CTR cae hace 1 dia",
+      "detalle": "De 4.00% a 2.70% de un dia para el otro. Campana JY | Awareness. Suele ser fatiga de creativo: se confirma mirando la frecuencia del periodo, no subiendo el presupuesto.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-17"
+    },
+    {
+      "clave": "G3:cpl:120255330571790427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120255330571790427",
+      "entidad": "JY | Clientes potenciales Boxer Taller (AGENTE META)",
+      "titulo": "JY | Clientes potenciales Boxer Taller (AGENTE META): el costo por resultado sube hace 3 dias",
+      "detalle": "2026-12-14: 2.005 ARS/lead · 2026-12-15: 2.331 ARS/lead · 2026-12-16: sin leads ese dia — contra un promedio de 1.271 ARS/lead en los 7 dias previos. Subio y no volvio a bajar. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 3,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-17"
+    }
+  ],
+  "se_mandan": [
+    "G2:120255577772090427",
+    "G3:ctr:120252699394250427",
+    "G3:cpl:120255330571790427"
+  ],
+  "silenciadas": [],
+  "resueltas": [
+    "G2:120255185335240427",
+    "G2:120255577783830427",
+    "G2:120255656860970427",
+    "G2:120255770084560427",
+    "G3:cpl:120255364860950427"
+  ]
+}

@@ -66,6 +66,63 @@
         }
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:04",
+      "resumen": "Panel Meta Ads republicado (v100) con datos al 16/12: gasto de ayer 56.629 ARS, CPL real del Q 4.590 ARS, Meta→CRM 99%, 9 campañas y 40 anuncios activos. Guardia: 3 alertas nuevas (1 G2 en Lead Magnet, 2 G3), 5 resueltas; no se envían.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "3 alertas que aplican, todas nuevas: CalcFiado-Pregunta (Frio repuesteras - LAL CRM + intereses) 4.677 ARS en 2 días sin resultados (G2); costo por resultado de Clientes potenciales Boxer Taller sube hace 3 días (G3 cpl); CTR de Conocimiento - Estado del rubro cae de 4,00% a 2,70% (G3 ctr). Se resolvieron 5 (G2 ControlNegocio, CalcFiado-Costo, Form | Placa | Workshop IA, CalcFiado-Pregunta del conjunto nuevo; G3 cpl Lead Magnet). No se envía nada.",
+        "alertas_no_enviadas": [
+          "G2:120255577772090427",
+          "G3:ctr:120252699394250427",
+          "G3:cpl:120255330571790427"
+        ],
+        "silenciadas": [],
+        "resueltas": [
+          "G2:120255185335240427",
+          "G2:120255577783830427",
+          "G2:120255656860970427",
+          "G2:120255770084560427",
+          "G3:cpl:120255364860950427"
+        ],
+        "gasto_ayer_ars": 56629,
+        "conciliacion": {
+          "leads_meta_ayer": 5,
+          "crm_ayer": 4,
+          "avisados_slack": 1,
+          "faltan": 0
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"
+        ],
+        "cambios_cuenta": "registro de actividad leído desde 13/12 (3 páginas): solo cobros de la cuenta (15, 16 y 17/12) y eventos de entrega del 14-15/12 ya cubiertos ayer; 0 cambios nuevos",
+        "reingresos_16_12": 0,
+        "creativos_nuevos": 0,
+        "panel": {
+          "meta_crm_pct": 99,
+          "cpl_real_ars": 4590,
+          "derivacion_pct": 13.5,
+          "campanas_activas": 9,
+          "anuncios_activos": 40,
+          "presupuesto_diario_ars": 69300
+        },
+        "anuncios_sin_drive": null
+      },
+      "para": []
     }
   },
   "preparacion": {
