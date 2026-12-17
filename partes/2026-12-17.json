@@ -123,6 +123,79 @@
         "anuncios_sin_drive": null
       },
       "para": []
+    },
+    "inversion": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:05",
+      "resumen": "Cargados 6 registros al SPA 1052 (14 a 16/12, Meta y Google): USD 141,00. Hueco previo de Google el 29/11 (posible día en $0). Tabla enviada a #adqui-notificaciones-canales.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": null,
+      "datos": {
+        "rango": {
+          "desde": "2026-12-14",
+          "hasta": "2026-12-16"
+        },
+        "creados": [
+          {
+            "dia": "2026-12-14",
+            "canal": "Google Ads",
+            "ars": 11043.12,
+            "usd": 7.36,
+            "id": 1036
+          },
+          {
+            "dia": "2026-12-14",
+            "canal": "Meta Ads",
+            "ars": 59379.61,
+            "usd": 39.59,
+            "id": 1030
+          },
+          {
+            "dia": "2026-12-15",
+            "canal": "Google Ads",
+            "ars": 12056.5,
+            "usd": 8.04,
+            "id": 1038
+          },
+          {
+            "dia": "2026-12-15",
+            "canal": "Meta Ads",
+            "ars": 59901.04,
+            "usd": 39.93,
+            "id": 1032
+          },
+          {
+            "dia": "2026-12-16",
+            "canal": "Google Ads",
+            "ars": 12477.41,
+            "usd": 8.32,
+            "id": 1040
+          },
+          {
+            "dia": "2026-12-16",
+            "canal": "Meta Ads",
+            "ars": 56639.5,
+            "usd": 37.76,
+            "id": 1034
+          }
+        ],
+        "total_usd": 141.0,
+        "huecos_previos": {
+          "google": [
+            "2026-11-29"
+          ]
+        },
+        "reporte": "## Carga de inversión — 14/12 a 16/12\n\nCotización: 1500 ARS = 1 USD\n\n- **Meta Ads**: 3 registros creados, USD 117.28\n- **Google Ads**: 3 registros creados, USD 23.72\n- **Total**: USD 141.00\n\n| Día | Canal | ARS | USD | ID |\n|---|---|---:|---:|---|\n| 14/12 | Google Ads | 11,043.12 | 7.36 | 1036 |\n| 14/12 | Meta Ads | 59,379.61 | 39.59 | 1030 |\n| 15/12 | Google Ads | 12,056.50 | 8.04 | 1038 |\n| 15/12 | Meta Ads | 59,901.04 | 39.93 | 1032 |\n| 16/12 | Google Ads | 12,477.41 | 8.32 | 1040 |\n| 16/12 | Meta Ads | 56,639.50 | 37.76 | 1034 |\n\n**Huecos anteriores al rango** (días sin registro en los últimos 60; pueden ser días en $0, revisar):\n- Google Ads: 29/11\n\n\n",
+        "slack": {
+          "canal": "C0C2XKTLT9N",
+          "ts": "1797505527.556949"
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
