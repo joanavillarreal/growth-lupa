@@ -67,6 +67,61 @@
         }
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:56",
+      "resumen": "Panel Meta Ads republicado (v101) con datos al 17/12: gasto de ayer 56.014 ARS, CPL real del Q 4.535 ARS, Meta→CRM 99%, 9 campañas y 40 anuncios activos. Guardia: 2 alertas (1 nueva G2 en WA | Video | Workshop IA, 1 ya registrada), 2 resueltas; no se envían. 6 cambios nuevos en la cuenta (17/12, conjunto nuevo del lead magnet).",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "2 alertas que aplican: 1 nueva, WA | Video | Workshop IA (Conjunto 2 - WhatsApp) 5.704 ARS en 2 días sin resultados (G2); 1 ya registrada ayer, costo por resultado de Clientes potenciales Boxer Taller sube hace 3 días (G3 cpl). Se resolvieron 2 (G2 CalcFiado-Pregunta; G3 ctr Conocimiento - Estado del rubro). No se envía nada.",
+        "alertas_no_enviadas": [
+          "G2:120255714135680427",
+          "G3:cpl:120255330571790427"
+        ],
+        "silenciadas": [
+          "G3:cpl:120255330571790427"
+        ],
+        "resueltas": [
+          "G2:120255577772090427",
+          "G3:ctr:120252699394250427"
+        ],
+        "gasto_ayer_ars": 56014,
+        "conciliacion": {
+          "leads_meta_ayer": 11,
+          "crm_ayer": 12,
+          "avisados_slack": 0,
+          "faltan": 0
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"
+        ],
+        "cambios_cuenta": "registro de actividad leído desde 13/12 (5 páginas, hasta el 15/12 02:17): 6 cambios nuevos del 17/12 (Joana, MCP IA): baja del presupuesto de Frio repuesteras - LAL CRM + intereses de 5.000 a 4.000 ARS/día, conjunto Frio formularios - LAL envio y apertura pasado a inactivo, alta del conjunto Frio calculadora - LAL 1% interaccion Instagram (4.000 ARS/día) con 3 anuncios CalcFiado, activos desde las 16:58",
+        "reingresos_17_12": 0,
+        "creativos_nuevos": 3,
+        "panel": {
+          "meta_crm_pct": 99,
+          "cpl_real_ars": 4535,
+          "derivacion_pct": 13.3,
+          "campanas_activas": 9,
+          "anuncios_activos": 40,
+          "presupuesto_diario_ars": 68300
+        },
+        "anuncios_sin_drive": null
+      },
+      "para": []
     }
   },
   "preparacion": {
