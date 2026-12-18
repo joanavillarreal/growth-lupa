@@ -20,13 +20,13 @@
   "sheet_url": "",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
-  "inversion_total": 131749.96,
+  "inversion_total": 138605.77,
   "inversion_moneda": "$",
   "inversion_detalle": [
     {
       "id": "120255714135690427",
       "nombre": "Conjunto 2 - WhatsApp - Publico probado - Copia",
-      "gasto": 52565.15,
+      "gasto": 56386.45,
       "leads": 0,
       "estado": "ACTIVE",
       "canal": "whatsapp"
@@ -34,7 +34,7 @@
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 64968.27,
+      "gasto": 68002.78,
       "leads": 23,
       "estado": "ACTIVE",
       "canal": "formulario"
@@ -56,17 +56,17 @@
     "aprobados": false
   },
   "stats": {
-    "total": 21,
+    "total": 23,
     "clientes": 6,
-    "clientes_sin_avisar": 5,
+    "clientes_sin_avisar": 4,
     "a_confirmar": 3,
-    "sin_grupo": 4,
+    "sin_grupo": 5,
     "confirmaron": 17,
-    "en_espera": 0,
+    "en_espera": 1,
     "se_bajaron": 3,
     "asistieron": 0,
     "no_vinieron": 0,
-    "sin_confirmar": 4,
+    "sin_confirmar": 5,
     "derivados_agenda": 1,
     "en_bitrix_agenda": 9,
     "meta_leads": 23,
@@ -75,7 +75,7 @@
     "prospectos_abiertos": 7,
     "leads_prospecto": 12,
     "leads_negociacion": 4,
-    "reactivaciones": 12,
+    "reactivaciones": 14,
     "nuevos": 9,
     "sin_dato_existente": 0
   },
@@ -105,15 +105,15 @@
       "hora": "13:00",
       "cupo": 10,
       "estado": "Abierto",
-      "anotados": 5,
+      "anotados": 6,
       "confirmaron": 5,
       "en_espera": 0,
       "se_bajaron": 0,
       "asistieron": 0,
       "no_vinieron": 0,
-      "sin_confirmar": 0,
+      "sin_confirmar": 1,
       "derivados_agenda": 0,
-      "reactivaciones": 3,
+      "reactivaciones": 4,
       "nuevos": 2,
       "sin_dato_existente": 0,
       "en_bitrix_agenda": 3
@@ -140,7 +140,7 @@
   ],
   "por_origen": {
     "Meta · WhatsApp": 7,
-    "Meta · formulario": 13,
+    "Meta · formulario": 15,
     "Línea de Yamila": 1
   },
   "pendientes": [
@@ -202,13 +202,18 @@
       "fecha": "2026-12-14",
       "nuevos": 1,
       "acumulado": 21
+    },
+    {
+      "fecha": "2026-12-16",
+      "nuevos": 2,
+      "acumulado": 23
     }
   ],
   "agenda": [],
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 7
+      "n": 6
     },
     {
       "nombre": "Convertido",
@@ -216,6 +221,10 @@
     },
     {
       "nombre": "Prospecto no útil",
+      "n": 1
+    },
+    {
+      "nombre": "Prospecto inactivo",
       "n": 1
     }
   ],
