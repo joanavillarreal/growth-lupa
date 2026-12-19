@@ -20,13 +20,13 @@
   "sheet_url": "",
   "origen_crm": "Workshop IA Casas de Repuestos",
   "origen_source_id": "UC_TI2G28",
-  "inversion_total": 138605.77,
+  "inversion_total": 144922.93,
   "inversion_moneda": "$",
   "inversion_detalle": [
     {
       "id": "120255714135690427",
       "nombre": "Conjunto 2 - WhatsApp - Publico probado - Copia",
-      "gasto": 56386.45,
+      "gasto": 59148.12,
       "leads": 0,
       "estado": "ACTIVE",
       "canal": "whatsapp"
@@ -34,7 +34,7 @@
     {
       "id": "120255656522700427",
       "nombre": "Conjunto 1 - Formulario - Publico probado",
-      "gasto": 68002.78,
+      "gasto": 71558.27,
       "leads": 23,
       "estado": "ACTIVE",
       "canal": "formulario"
@@ -59,7 +59,7 @@
     "total": 23,
     "clientes": 6,
     "clientes_sin_avisar": 4,
-    "a_confirmar": 3,
+    "a_confirmar": 4,
     "sin_grupo": 5,
     "confirmaron": 17,
     "en_espera": 1,
@@ -72,8 +72,8 @@
     "meta_leads": 23,
     "derivaciones": 4,
     "cierres": 0,
-    "prospectos_abiertos": 7,
-    "leads_prospecto": 12,
+    "prospectos_abiertos": 8,
+    "leads_prospecto": 13,
     "leads_negociacion": 4,
     "reactivaciones": 14,
     "nuevos": 9,
@@ -213,7 +213,7 @@
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 6
+      "n": 7
     },
     {
       "nombre": "Convertido",
