@@ -1,0 +1,118 @@
+{
+  "corrida": "2026-12-19",
+  "datos_hasta": "2026-12-18",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 754172.64,
+      "gasto_total": 754172.64,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 754172.64,
+      "gasto_total": 754172.64,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 52092.53,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-12": 11,
+      "2026-12-13": 11,
+      "2026-12-14": 2,
+      "2026-12-15": 7,
+      "2026-12-16": 5,
+      "2026-12-17": 11,
+      "2026-12-18": 9
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-12": 9,
+        "2026-12-13": 15,
+        "2026-12-14": 1,
+        "2026-12-15": 6,
+        "2026-12-16": 4,
+        "2026-12-17": 12,
+        "2026-12-18": 5
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-12": 2,
+      "2026-12-13": 3,
+      "2026-12-14": 1,
+      "2026-12-15": 0,
+      "2026-12-16": 1,
+      "2026-12-17": 0,
+      "2026-12-18": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120255961614500427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255961614500427",
+      "entidad": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11: 4.729 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio calculadora - LAL 1% interaccion Instagram. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 2,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-19"
+    },
+    {
+      "clave": "G2:120255656860970427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255656860970427",
+      "entidad": "Form | Placa | Workshop IA | v1 | 2026-12",
+      "titulo": "Form | Placa | Workshop IA | v1 | 2026-12: 5.139 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+      "detalle": "Campana JY | Workshop IA Casas de Repuestos (AGENTE META) · conjunto Conjunto 1 - Formulario - Publico probado. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 2,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-19"
+    },
+    {
+      "clave": "G2:120252699641370427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120252699641370427",
+      "entidad": "Video Lu - Actualización de precios y stock",
+      "titulo": "Video Lu - Actualización de precios y stock: 10.983 ARS en 1 dia sin un solo resultado",
+      "detalle": "Campana JY | Conversiones · conjunto Conversión segmentación similar. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-19"
+    },
+    {
+      "clave": "G3:cpl:120252699641360427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120252699641360427",
+      "entidad": "JY | Conversiones",
+      "titulo": "JY | Conversiones: el costo por resultado sube hace 1 dia",
+      "detalle": "De 2.169 a 5.431 ARS de un dia para el otro. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-19"
+    }
+  ],
+  "se_mandan": [
+    "G2:120255961614500427",
+    "G2:120255656860970427",
+    "G2:120252699641370427",
+    "G3:cpl:120252699641360427"
+  ],
+  "silenciadas": [],
+  "resueltas": [
+    "G2:120255714135680427",
+    "G3:cpl:120255330571790427"
+  ]
+}
