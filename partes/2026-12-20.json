@@ -163,6 +163,75 @@
         "datos_hasta": "2026-12-19"
       },
       "para": []
+    },
+    "cursos": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:58",
+      "resumen": "Medidos 3 de 4 eventos abiertos (Cuenta corriente con IA: falta planilla, la pasa Vent). Marketing con IA (realizado 10/12): 38 inscriptos, 11 asistieron, 6 derivaciones (16%, objetivo >15%). IA avanzada Claude (realizado 17/12): 35 inscriptos, 13 asistieron, 0 derivaciones aún; Meta $ 79.991. Workshop: 23 no clientes (15/12: 12 anotados para cupo 11, sin «Asistió»/«No vino»; 22/12: 6; 5 sin grupo), 4 derivaciones en Bitrix, Meta $ 151.671 y 24 leads. Cursos en Vivo republicado (v111); lo publicado coincidía con lo de ayer.",
+      "error": null,
+      "herramientas": [
+        "mcp__Google-Sheets__get_values",
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "ArtifactData"
+      ],
+      "artefacto": "https://claude.ai/artifact/7Vh4FWB6jmE8asFYec5w6A",
+      "datos": {
+        "eventos": {
+          "2026-12-webinar-contenido-ia": {
+            "estado": "realizado",
+            "inscriptos": 38,
+            "asistentes": 11,
+            "derivaciones": 6,
+            "cierres": 0,
+            "inversion_total": 51133.35,
+            "ritmo": null
+          },
+          "2026-12-webinar-ia-avanzada-claude": {
+            "estado": "realizado",
+            "inscriptos": 35,
+            "asistentes": 13,
+            "derivaciones": 0,
+            "cierres": 0,
+            "inversion_total": 79990.93,
+            "ritmo": null
+          },
+          "2026-12-workshop-ia-repuestos": {
+            "estado": "inscripcion_abierta",
+            "inscriptos": 23,
+            "asistentes": 0,
+            "derivaciones": 4,
+            "cierres": 0,
+            "inversion_total": 151670.63,
+            "ritmo": null
+          }
+        },
+        "alertas": [
+          "Webinar: Marketing con IA para casas de repuestos: 1 teléfono(s) inválido(s): no recibieron la confirmación ni entraron al CRM (corregir a mano)",
+          "Webinar: Marketing con IA para casas de repuestos: 1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)",
+          "Webinar: Marketing con IA para casas de repuestos: 1 sin «Estado CRM»: el flujo se cortó después de la confirmación",
+          "Webinar: Marketing con IA para casas de repuestos: valores de «Estado CRM» fuera de la lista (quedan sin mensaje de cosecha): «Pendiente» (2)",
+          "Webinar: Marketing con IA para casas de repuestos: 4 «Dice ser cliente — no está en el CRM»: revisar a mano antes de la cosecha",
+          "Webinar: Marketing con IA para casas de repuestos: 1 fila(s) con Timestamp que no se pudo leer (no entran en la curva)",
+          "Webinar: Marketing con IA para casas de repuestos: 1 prospecto(s) con el origen del evento en Bitrix que no están en la planilla (IDs 6188): entraron por otro lado; avisar, no tocar",
+          "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude: 1 teléfono(s) inválido(s): no recibieron la confirmación ni entraron al CRM (corregir a mano)",
+          "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude: 1 con «Mensaje Enviado» = No enviado (mirar el historial de n8n)",
+          "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude: 3 «Dice ser cliente — no está en el CRM»: revisar a mano antes de la cosecha",
+          "Workshop de IA para Casas de Repuestos: 1 en un grupo con estado «Anotado»: sin confirmación registrada en la agenda",
+          "Workshop de IA para Casas de Repuestos: grupo del 2026-12-15: 12 anotados activos para un cupo de 11",
+          "Workshop de IA para Casas de Repuestos: grupo del 2026-12-15: pasó y 12 siguen sin «Asistió» / «No vino»",
+          "Workshop de IA para Casas de Repuestos: 4 cliente(s) sin avisar de las capacitaciones para clientes",
+          "Workshop de IA para Casas de Repuestos: 4 pendiente(s) de confirmar si es cliente (no se cuentan como inscriptos)",
+          "Workshop de IA para Casas de Repuestos: la agenda anota prospecto(s) que no tienen el origen del workshop en Bitrix: 5202, 6170"
+        ],
+        "sin_medir": [],
+        "sin_datos": {
+          "2026-12-webinar-cuenta-corriente-ia": [
+            "planilla"
+          ]
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
