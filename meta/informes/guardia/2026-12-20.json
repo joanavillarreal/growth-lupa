@@ -1,0 +1,83 @@
+{
+  "corrida": "2026-12-20",
+  "datos_hasta": "2026-12-19",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 792539.72,
+      "gasto_total": 792539.72,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 792539.72,
+      "gasto_total": 792539.72,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 46619.75,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-13": 11,
+      "2026-12-14": 2,
+      "2026-12-15": 7,
+      "2026-12-16": 5,
+      "2026-12-17": 11,
+      "2026-12-18": 9,
+      "2026-12-19": 7
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-13": 15,
+        "2026-12-14": 1,
+        "2026-12-15": 6,
+        "2026-12-16": 4,
+        "2026-12-17": 12,
+        "2026-12-18": 5,
+        "2026-12-19": 6
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-13": 3,
+      "2026-12-14": 1,
+      "2026-12-15": 0,
+      "2026-12-16": 1,
+      "2026-12-17": 0,
+      "2026-12-18": 1,
+      "2026-12-19": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120255961614500427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255961614500427",
+      "entidad": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11: 6.568 ARS en 3 dias sin un solo resultado (3 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio calculadora - LAL 1% interaccion Instagram. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 3,
+      "primer_aviso": "2026-12-19",
+      "motivo_aviso": "ya avisada"
+    }
+  ],
+  "se_mandan": [],
+  "silenciadas": [
+    {
+      "clave": "G2:120255961614500427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G2:120252699641370427",
+    "G2:120255656860970427",
+    "G3:cpl:120252699641360427"
+  ]
+}

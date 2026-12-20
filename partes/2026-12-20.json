@@ -67,6 +67,64 @@
         }
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:56",
+      "resumen": "Panel Meta Ads republicado (v103) con datos al 19/12: gasto de ayer 46.620 ARS, CPL real del Q 4.545 ARS, Meta→CRM 99%, 9 campañas y 40 anuncios activos. Guardia: sin novedades (1 alerta ya avisada, 3 resueltas); no se envía. Conciliación de ayer: Meta 7, CRM 6, 1 aviso en Slack, faltan 0. Sin cambios nuevos en la cuenta.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "1 alerta que aplica, ya avisada (no se envía): G2 CalcFiado-Pregunta (Frio calculadora - LAL 1%) 6.568 ARS en 3 días sin resultados. Se resolvieron 3 (G2 Video Lu - Actualización de precios y stock; G2 Form | Placa | Workshop IA; G3 cpl JY | Conversiones). Errores del MCP: 50, 0 sobre entidades vivas.",
+        "alertas_no_enviadas": [
+          "G2:120255961614500427"
+        ],
+        "silenciadas": [
+          {
+            "clave": "G2:120255961614500427",
+            "motivo": "ya avisada"
+          }
+        ],
+        "resueltas": [
+          "G2:120252699641370427",
+          "G2:120255656860970427",
+          "G3:cpl:120252699641360427"
+        ],
+        "gasto_ayer_ars": 46620,
+        "conciliacion": {
+          "leads_meta_ayer": 7,
+          "crm_ayer": 6,
+          "avisados_slack": 1,
+          "faltan": 0
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)"
+        ],
+        "cambios_cuenta": "registro de actividad leído desde 16/12 (3 páginas, hasta el 17/12 16:52, antes del último cambio registrado 17/12 17:24): 0 cambios nuevos; solo los cobros de Meta del 18, 19 y 20/12.",
+        "reingresos_19_12": 1,
+        "creativos_nuevos": 0,
+        "panel": {
+          "meta_crm_pct": 99,
+          "cpl_real_ars": 4545,
+          "derivacion_pct": 13.1,
+          "campanas_activas": 9,
+          "anuncios_activos": 40,
+          "presupuesto_diario_ars": 68300
+        },
+        "anuncios_sin_drive": null
+      },
+      "para": []
     }
   },
   "preparacion": {
