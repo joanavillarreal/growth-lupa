@@ -235,7 +235,16 @@
       },
       "para": [
         "conti"
-      ]
+      ],
+      "disparos": {
+        "conti": {
+          "estado": "fallido",
+          "hora": "08:13",
+          "trigger_id": "trig_01WJUXuorZ5W7948yNGHU85c",
+          "sesion": null,
+          "error": "no apareció ninguna herramienta que termine en __fire_trigger después de 3 búsquedas con ToolSearch (fire_trigger, 'trigger remote routine fire', '+fire_trigger'); la sesión no tiene ningún conector que la provea"
+        }
+      }
     },
     "redes_general": {
       "estado": "ok",
