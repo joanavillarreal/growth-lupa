@@ -1,0 +1,2 @@
+slack_read_channel C0BRW04QSUF oldest=1797735600 (20/12 00:00 ART) latest=1797822000 (21/12 00:00 ART), limit 100:
+{"messages":"Channel: #adqui-automatizaciones (C0BRW04QSUF)\n\n","pagination_info":"There are no more messages available.\n"}
