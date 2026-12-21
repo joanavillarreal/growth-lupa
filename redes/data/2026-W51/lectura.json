@@ -1,0 +1,25 @@
+{
+  "titular": "Gestión: Instagram orgánico 957 de alcance (+73,7% vs W50), 2.491 views (+48,9%) y 45 interacciones (+87,5%), 4,7% de engagement; +34 seguidores. Tres carruseles de eventos, ninguno con follows; el del webinar de Claude (15/12) fue la pieza de la semana. Taller +3, con 0 interacciones orgánicas. Prospectos de redes: 1 (0 en la W50).",
+  "puntos": [
+    "Boxer Gestión, captación: 6.268 a 6.302 (+34), contra +21 en la W50. Las tres piezas de la semana (carruseles del 14, 15 y 19/12) cerraron con 0 follows: las altas no salieron de una pieza de la semana. El bloque de reels vino vacío (no hubo reels publicados en la semana).",
+    "Boxer Gestión, Instagram orgánico por formato: carruseles 1.679 views y 510 de alcance, sin dato de interacciones; reels 637 views, 420 de alcance, 25 interacciones (6,0%), de reels anteriores; posts 34 views, 17 de alcance, 20 interacciones (muestra chica); stories 141 views, 10 de alcance. Total orgánico: 2.491 views (+48,9%), 957 de alcance (+73,7%), 45 interacciones (+87,5%), 4,7% (+6,8%).",
+    "Boxer Gestión, piezas: el carrusel del 15/12 (webinar de Claude, \"Comentá y te anotamos\") sacó 237 de alcance, 650 views, 12 interacciones (5,1%), 1 guardado y 1 compartido; el del 14/12 (Workshop de IA, \"Comentá para reservar tu lugar\") 125 de alcance, 362 views, 6 interacciones (4,8%) y 2 compartidos; el del 19/12 (webinar de cuenta corriente del 28/12) 90 de alcance, 274 views y 0 interacciones.",
+    "Boxer Taller: 3 carruseles (15, 17 y 19/12) con 12, 14 y 4 de alcance y 0 interacciones cada uno. Orgánico 148 views (-20,0%) y 53 de alcance (-14,5%), bajo el umbral de 200: los % son ruido. Seguidores 159 a 162 (+3).",
+    "La pauta pesa casi todo: 94,3% de las views de Instagram en Gestión (40.972 de pauta contra 2.491 orgánicas) y 98,7% en Taller (11.390 contra 148). Facebook de Gestión: 43.922 views (-9,9%), 3 publicaciones, 1 interacción, +3 seguidores (1.013 a 1.016). Facebook de Taller: 13.085 views (-11,0%), 3 publicaciones, 0 interacciones, 5 seguidores. LinkedIn de Gestión: 0 publicaciones por novena semana, 1 impresión, 109 seguidores.",
+    "Prospectos de origen redes: 1 (creado el 18/12, hoy convertido), contra 0 en la W50. Gasto en awareness de Meta: 58.293,60 ARS (JY | Awareness 37.352,01 y JY | Awareness Boxer Taller 20.941,59). Inversión del SPA completa (7 de 7 días): 299,34 USD. Los prospectos son del canal y no se atribuyen a ninguna pieza."
+  ],
+  "funciono": [
+    "Boxer Gestión: alcance orgánico de Instagram 957 (+73,7%) e interacciones 45 (+87,5%), con 3 publicaciones contra 2 de la W50.",
+    "Boxer Gestión: +34 seguidores (6.268 a 6.302), más que en la W50 (+21).",
+    "Boxer Gestión: el carrusel del webinar de Claude (15/12), con CTA de comentario, fue la pieza de más alcance (237) e interacciones (12) de la semana, con 1 guardado y 1 compartido; el del Workshop (14/12) sumó 2 compartidos.",
+    "Prospectos de redes: 1, después de una semana en 0."
+  ],
+  "no_funciono": [
+    "Boxer Gestión: las tres piezas cerraron con 0 follows y el carrusel del 19/12 (webinar de cuenta corriente) con 0 interacciones sobre 90 de alcance.",
+    "Boxer Taller: 0 interacciones orgánicas con 3 carruseles publicados (4 a 14 de alcance cada uno).",
+    "Facebook de las dos marcas: 1 interacción en total con 3 publicaciones en cada una; views de contenido -9,9% (Gestión) y -11,0% (Taller).",
+    "LinkedIn de Gestión sin publicar por novena semana.",
+    "Sin reels publicados en ninguna de las dos marcas."
+  ],
+  "fuente_lectura": "Lupa de growth-lupa (21/12/2026), sobre data/2026-W51/. Metricool devolvió vacío el bloque ig_reels de las dos marcas (rows: []); el de posts trajo 3 piezas por marca. La semana se mide una sola vez: no se re-extrae."
+}

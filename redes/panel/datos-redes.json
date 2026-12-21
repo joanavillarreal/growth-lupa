@@ -1,61 +1,61 @@
 {
  "formato": 1,
- "generado": "2026-12-14T08:07-03:00",
+ "generado": "2026-12-21T08:08-03:00",
  "fuente": "Lupa (growth-lupa), análisis redes · semana. Orgánico y pago van separados; null = sin dato, nunca cero.",
  "semana": {
-  "semana": "2026-W50",
-  "desde": "2026-12-07",
-  "hasta": "2026-12-13",
+  "semana": "2026-W51",
+  "desde": "2026-12-14",
+  "hasta": "2026-12-20",
   "marcas": {
    "boxer-gestion": {
     "nombre": "Boxer Gestión",
     "instagram": {
-     "seguidores": 6262,
-     "seguidores_delta": 21,
-     "alcance_organico": 551,
-     "alcance_pago": 39007,
-     "alcance_total": 39558,
-     "views_organicas": 1673,
-     "views_pago": 50795,
-     "pct_views_pauta": 96.8,
-     "engagement_pct": 4.4,
-     "interacciones": 24,
-     "publicaciones": 2,
+     "seguidores": 6302,
+     "seguidores_delta": 34,
+     "alcance_organico": 957,
+     "alcance_pago": 38136,
+     "alcance_total": 39093,
+     "views_organicas": 2491,
+     "views_pago": 40972,
+     "pct_views_pauta": 94.3,
+     "engagement_pct": 4.7,
+     "interacciones": 45,
+     "publicaciones": 3,
      "stories": 0,
-     "guardados": 0,
-     "compartidos": 0,
+     "guardados": 1,
+     "compartidos": 3,
      "muestra_chica": false,
-     "var_alcance_organico": -1.1,
-     "var_engagement": -55.6,
+     "var_alcance_organico": 73.7,
+     "var_engagement": 6.8,
      "formatos": [
       {
        "formato": "Post",
-       "views": 60,
-       "alcance": 24,
-       "interacciones": 4,
-       "engagement_pct": 16.7,
+       "views": 34,
+       "alcance": 17,
+       "interacciones": 20,
+       "engagement_pct": 117.6,
        "sin_datos_interaccion": false
       },
       {
        "formato": "Reel",
-       "views": 627,
-       "alcance": 280,
-       "interacciones": 20,
-       "engagement_pct": 7.1,
+       "views": 637,
+       "alcance": 420,
+       "interacciones": 25,
+       "engagement_pct": 6.0,
        "sin_datos_interaccion": false
       },
       {
        "formato": "Carrusel",
-       "views": 835,
-       "alcance": 234,
+       "views": 1679,
+       "alcance": 510,
        "interacciones": null,
        "engagement_pct": null,
        "sin_datos_interaccion": true
       },
       {
        "formato": "Story",
-       "views": 151,
-       "alcance": 13,
+       "views": 141,
+       "alcance": 10,
        "interacciones": null,
        "engagement_pct": null,
        "sin_datos_interaccion": true
@@ -63,47 +63,47 @@
      ]
     },
     "facebook": {
-     "seguidores": 1013,
-     "seguidores_delta": 1,
-     "views": 48746,
-     "publicaciones": 2
+     "seguidores": 1016,
+     "seguidores_delta": 3,
+     "views": 43922,
+     "publicaciones": 3
     },
     "linkedin": {
      "seguidores": 109,
      "seguidores_delta": 0,
-     "impresiones": 0,
+     "impresiones": 1,
      "publicaciones": 0,
-     "engagement_pct": null
+     "engagement_pct": 0.0
     },
     "mejores_piezas": [
      {
       "formato": "Carrusel",
-      "fecha": "20261212",
-      "url": "https://www.instagram.com/p/Dg3Og5PFZa2/",
-      "tema": "Hay tareas que se comen el día del dueño, y la IA te las acorta ⏱️",
-      "alcance": 91,
-      "interacciones": 2,
-      "engagement_pct": 2.2,
-      "guardados": 0,
-      "compartidos": 0,
+      "fecha": "20261215",
+      "url": "https://www.instagram.com/p/Dg_KfHEGw3z/",
+      "tema": "La IA es cada vez más aliada de las casas de repuestos 🤖 Por eso armamos un webinar avanzado de Claude. Vas a aprender a armar rutinas (tareas que Claude hace solo, a la hora que l",
+      "alcance": 237,
+      "interacciones": 12,
+      "engagement_pct": 5.1,
+      "guardados": 1,
+      "compartidos": 1,
       "follows": 0,
-      "views": 292,
+      "views": 650,
       "view_rate_pct": null
      }
     ],
     "peores_piezas": [
      {
       "formato": "Carrusel",
-      "fecha": "20261209",
-      "url": "https://www.instagram.com/p/Dgu3R9hG0Ui/",
-      "tema": "¿Tu casa de repuestos publica sin un plan? 📱 Tus ventas y tu stock ya te dicen qué conviene promocionar. 📣",
-      "alcance": 133,
-      "interacciones": 2,
-      "engagement_pct": 1.5,
+      "fecha": "20261219",
+      "url": "https://www.instagram.com/p/DhJQA_DjteL/",
+      "tema": "¿Sabés quién te debe y desde cuándo? 📒 Si la respuesta es \"más o menos\", este webinar es para vos. Lu y Joana te muestran cómo ver cuánto tenés para cobrar  y cómo usar la IA para ",
+      "alcance": 90,
+      "interacciones": 0,
+      "engagement_pct": 0.0,
       "guardados": 0,
       "compartidos": 0,
       "follows": 0,
-      "views": 394,
+      "views": 274,
       "view_rate_pct": null
      }
     ]
@@ -111,52 +111,52 @@
    "boxer-taller": {
     "nombre": "Boxer Taller",
     "instagram": {
-     "seguidores": 158,
-     "seguidores_delta": 1,
-     "alcance_organico": 62,
-     "alcance_pago": 11717,
-     "alcance_total": 11779,
-     "views_organicas": 185,
-     "views_pago": 12564,
-     "pct_views_pauta": 98.5,
-     "engagement_pct": 3.2,
-     "interacciones": 2,
-     "publicaciones": 2,
+     "seguidores": 162,
+     "seguidores_delta": 3,
+     "alcance_organico": 53,
+     "alcance_pago": 10623,
+     "alcance_total": 10676,
+     "views_organicas": 148,
+     "views_pago": 11390,
+     "pct_views_pauta": 98.7,
+     "engagement_pct": 0.0,
+     "interacciones": 0,
+     "publicaciones": 3,
      "stories": 0,
      "guardados": 0,
-     "compartidos": 1,
+     "compartidos": 0,
      "muestra_chica": true,
-     "var_alcance_organico": 87.9,
-     "var_engagement": 6.7,
+     "var_alcance_organico": -14.5,
+     "var_engagement": -100.0,
      "formatos": [
       {
+       "formato": "Carrusel",
+       "views": 109,
+       "alcance": 42,
+       "interacciones": null,
+       "engagement_pct": null,
+       "sin_datos_interaccion": true
+      },
+      {
        "formato": "Post",
-       "views": 17,
-       "alcance": 6,
-       "interacciones": 1,
-       "engagement_pct": 16.7,
-       "sin_datos_interaccion": false
+       "views": 15,
+       "alcance": 1,
+       "interacciones": null,
+       "engagement_pct": null,
+       "sin_datos_interaccion": true
       },
       {
        "formato": "Reel",
-       "views": 33,
-       "alcance": 17,
-       "interacciones": 1,
-       "engagement_pct": 5.9,
-       "sin_datos_interaccion": false
-      },
-      {
-       "formato": "Carrusel",
-       "views": 130,
-       "alcance": 38,
+       "views": 17,
+       "alcance": 8,
        "interacciones": null,
        "engagement_pct": null,
        "sin_datos_interaccion": true
       },
       {
        "formato": "Story",
-       "views": 5,
-       "alcance": 1,
+       "views": 7,
+       "alcance": 2,
        "interacciones": null,
        "engagement_pct": null,
        "sin_datos_interaccion": true
@@ -165,34 +165,34 @@
     },
     "facebook": {
      "seguidores": 5,
-     "seguidores_delta": 1,
-     "views": 14698,
-     "publicaciones": 2
+     "seguidores_delta": 0,
+     "views": 13085,
+     "publicaciones": 3
     },
     "linkedin": null,
     "mejores_piezas": [
      {
       "formato": "Carrusel",
-      "fecha": "20261209",
-      "url": "https://www.instagram.com/p/DgvA_c-m0YK/",
-      "tema": "Entra un auto nuevo y empieza la copia de datos 📄 Con Boxer Taller cargás la patente y el sistema trae los datos del registro. Los revisás y arrancás la orden de trabajo, sin copia",
-      "alcance": 17,
-      "interacciones": 1,
-      "engagement_pct": 5.9,
+      "fecha": "20261219",
+      "url": "https://www.instagram.com/p/DhIgJJTFOaq/",
+      "tema": "No tenés que cambiar cómo anotás. Solo dónde 📓 En Boxer Taller las notas generales arman la línea de tiempo de cada auto, como un diario, y las internas quedan para el equipo.",
+      "alcance": 4,
+      "interacciones": 0,
+      "engagement_pct": 0.0,
       "guardados": 0,
-      "compartidos": 1,
+      "compartidos": 0,
       "follows": 0,
-      "views": 47,
+      "views": 8,
       "view_rate_pct": null
      }
     ],
     "peores_piezas": [
      {
       "formato": "Carrusel",
-      "fecha": "20261211",
-      "url": "https://www.instagram.com/p/Dg0wZAIJRt8/",
-      "tema": "\"Retiré el auto y tiene un rayón que antes no tenía.\" 👀 Cuando las fotos de los daños, el kilometraje y el combustible quedan cargados al recibir el auto, la respuesta sale en un m",
-      "alcance": 11,
+      "fecha": "20261215",
+      "url": "https://www.instagram.com/p/Dg-M8oiG9Q5/",
+      "tema": "Hay talleres que no recalculan la alineación cada vez que entra un auto 🔧 Tienen sus servicios de siempre cargados con precio fijo: Los suman a la orden y el cliente sabe cuánto sa",
+      "alcance": 12,
       "interacciones": 0,
       "engagement_pct": 0.0,
       "guardados": 0,
@@ -204,44 +204,44 @@
     ]
    }
   },
-  "titular": "Gestión: Instagram orgánico 551 de alcance (-1,1% vs W49) y 1.673 views (+22,4%), pero 24 interacciones (-56,4%) y 4,4% de engagement; +21 seguidores. Las dos piezas de la semana fueron carruseles con 0 follows, 0 guardados y 0 compartidos. Taller +1. Prospectos de redes: 0 (1 en la W49).",
+  "titular": "Gestión: Instagram orgánico 957 de alcance (+73,7% vs W50), 2.491 views (+48,9%) y 45 interacciones (+87,5%), 4,7% de engagement; +34 seguidores. Tres carruseles de eventos, ninguno con follows; el del webinar de Claude (15/12) fue la pieza de la semana. Taller +3, con 0 interacciones orgánicas. Prospectos de redes: 1 (0 en la W50).",
   "funciono": [
-   "Boxer Gestión: +21 seguidores (6.241 a 6.262), más que en la W49 (+17).",
-   "Boxer Gestión: las views orgánicas de Instagram subieron 22,4% (1.673) con el alcance estable (551, -1,1%).",
-   "Boxer Gestión: los reels siguen siendo el formato orgánico con más interacciones (20 de 24) y 7,1% de engagement, aunque en la semana no se publicó ninguno.",
-   "Boxer Taller: el carrusel del 09/12 (patente) fue la única pieza de las dos marcas con un compartido."
+   "Boxer Gestión: alcance orgánico de Instagram 957 (+73,7%) e interacciones 45 (+87,5%), con 3 publicaciones contra 2 de la W50.",
+   "Boxer Gestión: +34 seguidores (6.268 a 6.302), más que en la W50 (+21).",
+   "Boxer Gestión: el carrusel del webinar de Claude (15/12), con CTA de comentario, fue la pieza de más alcance (237) e interacciones (12) de la semana, con 1 guardado y 1 compartido; el del Workshop (14/12) sumó 2 compartidos.",
+   "Prospectos de redes: 1, después de una semana en 0."
   ],
   "no_funciono": [
-   "Boxer Gestión: interacciones orgánicas de Instagram 24 (-56,4%) y engagement 4,4% (-55,6%).",
-   "Boxer Gestión: los dos carruseles (09/12 y 12/12) sacaron 2 interacciones cada uno (1,5% y 2,2%), con 0 guardados, 0 compartidos y 0 follows. El del 09/12 pedía comentario para reservar lugar en el webinar.",
-   "Prospectos de redes: 0, con 40.912,36 ARS de gasto en awareness.",
-   "Facebook de las dos marcas: 0 interacciones con 2 publicaciones en cada una.",
-   "LinkedIn de Gestión sin publicar por octava semana."
+   "Boxer Gestión: las tres piezas cerraron con 0 follows y el carrusel del 19/12 (webinar de cuenta corriente) con 0 interacciones sobre 90 de alcance.",
+   "Boxer Taller: 0 interacciones orgánicas con 3 carruseles publicados (4 a 14 de alcance cada uno).",
+   "Facebook de las dos marcas: 1 interacción en total con 3 publicaciones en cada una; views de contenido -9,9% (Gestión) y -11,0% (Taller).",
+   "LinkedIn de Gestión sin publicar por novena semana.",
+   "Sin reels publicados en ninguna de las dos marcas."
   ],
   "alertas": [
-   "Boxer Gestión: el 96,8% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
+   "Boxer Gestión: el engagement de Post da más de 100% (interacciones de piezas de semanas anteriores). El % orgánico de la cuenta no es confiable esta semana: vale el ranking pieza por pieza.",
+   "Boxer Gestión: el 94,3% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
    "Boxer Gestión: ninguna pieza de la semana trajo seguidores (0 follows por pieza).",
-   "Boxer Taller: alcance orgánico de 62 personas. Con tan poco alcance los % de engagement son ruido: no se sacan conclusiones de ellos.",
-   "Boxer Taller: el 98,5% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
-   "Boxer Taller: ninguna pieza de la semana trajo seguidores (0 follows por pieza).",
-   "Las redes no trajeron ningún prospecto al CRM esta semana."
+   "Boxer Taller: alcance orgánico de 53 personas. Con tan poco alcance los % de engagement son ruido: no se sacan conclusiones de ellos.",
+   "Boxer Taller: el 98,7% de las views de Instagram fueron pauta. Lo que se dice del contenido sale del orgánico.",
+   "Boxer Taller: ninguna pieza de la semana trajo seguidores (0 follows por pieza)."
   ],
   "prospectos_redes_semana": {
-   "prospectos_redes": 0,
-   "inversion_redes_ars": 40912.36,
-   "costo_por_prospecto_ars": null,
-   "var_pct": -100.0
+   "prospectos_redes": 1,
+   "inversion_redes_ars": 58293.6,
+   "costo_por_prospecto_ars": 58293.6,
+   "var_pct": null
   }
  },
  "leads_trimestre": {
-  "corte_snapshot": "2026-12-14",
+  "corte_snapshot": "2026-12-21",
   "trimestres": [
    {
     "etiqueta": "Q4 2026",
     "desde": "2026-10-01",
-    "hasta": "2026-12-14",
+    "hasta": "2026-12-21",
     "en_curso": true,
-    "total": 10,
+    "total": 12,
     "por_semana": [
      {
       "semana": "2026-W40",
@@ -285,14 +285,18 @@
      },
      {
       "semana": "2026-W50",
-      "leads": 0
+      "leads": 1
      },
      {
       "semana": "2026-W51",
+      "leads": 1
+     },
+     {
+      "semana": "2026-W52",
       "leads": 0
      }
     ],
-    "derivados": 7,
+    "derivados": 9,
     "no_utiles": 0,
     "inactivos": 3,
     "en_gestion": 0
@@ -366,7 +370,7 @@
     "inactivos": 5,
     "en_gestion": 0,
     "mismo_tramo": {
-     "hasta": "2026-09-13",
+     "hasta": "2026-09-20",
      "total": 24
     }
    }

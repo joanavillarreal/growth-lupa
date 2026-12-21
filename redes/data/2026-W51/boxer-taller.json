@@ -1,0 +1,188 @@
+{
+  "semana": "2026-W51",
+  "marca": "boxer-taller",
+  "nombre": "Boxer Taller",
+  "modo_lectura": "lanzamiento",
+  "desde": "2026-12-14",
+  "hasta": "2026-12-20",
+  "instagram": {
+    "formatos": [
+      {
+        "formato": "Carrusel",
+        "views": 109,
+        "alcance": 42,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      },
+      {
+        "formato": "Post",
+        "views": 15,
+        "alcance": 1,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      },
+      {
+        "formato": "Reel",
+        "views": 17,
+        "alcance": 8,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      },
+      {
+        "formato": "Story",
+        "views": 7,
+        "alcance": 2,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      }
+    ],
+    "organico": {
+      "views": 148,
+      "alcance": 53,
+      "interacciones": 0,
+      "engagement_pct": 0.0
+    },
+    "pauta": {
+      "views": 11390,
+      "alcance": 10623
+    },
+    "pct_views_de_pauta": 98.7,
+    "alcance_total_cuenta": 10676,
+    "audiencia": {
+      "views_seguidores": 83,
+      "views_no_seguidores": 11452,
+      "pct_seguidores": 0.7,
+      "pct_no_seguidores": 99.2,
+      "incluye_pauta": true,
+      "advertencia": "Incluye pauta: Metricool no permite cruzar audiencia con tipo de contenido. Con pauta alta, el % de no seguidores mide la campaña, no el alcance del contenido."
+    },
+    "seguidores": {
+      "inicio": 159,
+      "fin": 162,
+      "delta": 3,
+      "delta_pct": 1.9
+    },
+    "publicaciones": 3,
+    "stories_publicadas": 0,
+    "piezas": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261219",
+        "url": "https://www.instagram.com/p/DhIgJJTFOaq/",
+        "texto": "No tenés que cambiar cómo anotás. Solo dónde 📓 En Boxer Taller las notas generales arman la línea de tiempo de cada auto, como un diario, y las internas quedan para el equipo.\n\nCon",
+        "views": 8,
+        "alcance": 4,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261217",
+        "url": "https://www.instagram.com/p/DhD_ydPFWEs/",
+        "texto": "Diciembre: El taller lleno con los autos que salen a la ruta 🚗 Y la pregunta de siempre: ¿Quién tiene la camioneta blanca?\n\n En Boxer Taller cada orden dice qué mecánico tiene el a",
+        "views": 39,
+        "alcance": 14,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261215",
+        "url": "https://www.instagram.com/p/Dg-M8oiG9Q5/",
+        "texto": "Hay talleres que no recalculan la alineación cada vez que entra un auto 🔧 Tienen sus servicios de siempre cargados con precio fijo: Los suman a la orden y el cliente sabe cuánto sa",
+        "views": 29,
+        "alcance": 12,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      }
+    ],
+    "top_por_engagement": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261219",
+        "url": "https://www.instagram.com/p/DhIgJJTFOaq/",
+        "texto": "No tenés que cambiar cómo anotás. Solo dónde 📓 En Boxer Taller las notas generales arman la línea de tiempo de cada auto, como un diario, y las internas quedan para el equipo.\n\nCon",
+        "views": 8,
+        "alcance": 4,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261217",
+        "url": "https://www.instagram.com/p/DhD_ydPFWEs/",
+        "texto": "Diciembre: El taller lleno con los autos que salen a la ruta 🚗 Y la pregunta de siempre: ¿Quién tiene la camioneta blanca?\n\n En Boxer Taller cada orden dice qué mecánico tiene el a",
+        "views": 39,
+        "alcance": 14,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261215",
+        "url": "https://www.instagram.com/p/Dg-M8oiG9Q5/",
+        "texto": "Hay talleres que no recalculan la alineación cada vez que entra un auto 🔧 Tienen sus servicios de siempre cargados con precio fijo: Los suman a la orden y el cliente sabe cuánto sa",
+        "views": 29,
+        "alcance": 12,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      }
+    ],
+    "top_por_seguidores_ganados": [],
+    "guardados_totales": 0,
+    "compartidos_totales": 0,
+    "muestra_chica": true
+  },
+  "facebook": {
+    "views_contenido": 13085,
+    "publicaciones": 3,
+    "interacciones": 0,
+    "reels_publicados": 0,
+    "views_reels": 0,
+    "seguidores": {
+      "inicio": 5,
+      "fin": 5,
+      "delta": 0
+    }
+  },
+  "comparativa": {
+    "hay_semana_previa": true,
+    "semana_previa": "2026-W50",
+    "instagram": {
+      "views_organicas": -20.0,
+      "alcance_organico": -14.5,
+      "interacciones": -100.0,
+      "engagement_pct": -100.0,
+      "seguidores": 2.5,
+      "publicaciones": 50.0,
+      "guardados": null
+    },
+    "facebook": {
+      "views_contenido": -11.0,
+      "interacciones": null,
+      "seguidores": 0.0
+    }
+  }
+}

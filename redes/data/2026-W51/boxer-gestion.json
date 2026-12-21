@@ -1,0 +1,208 @@
+{
+  "semana": "2026-W51",
+  "marca": "boxer-gestion",
+  "nombre": "Boxer Gestion",
+  "modo_lectura": "optimizacion",
+  "desde": "2026-12-14",
+  "hasta": "2026-12-20",
+  "instagram": {
+    "formatos": [
+      {
+        "formato": "Post",
+        "views": 34,
+        "alcance": 17,
+        "interacciones": 20,
+        "engagement_pct": 117.6,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Reel",
+        "views": 637,
+        "alcance": 420,
+        "interacciones": 25,
+        "engagement_pct": 6.0,
+        "sin_datos_interaccion": false
+      },
+      {
+        "formato": "Carrusel",
+        "views": 1679,
+        "alcance": 510,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      },
+      {
+        "formato": "Story",
+        "views": 141,
+        "alcance": 10,
+        "interacciones": null,
+        "engagement_pct": null,
+        "sin_datos_interaccion": true
+      }
+    ],
+    "organico": {
+      "views": 2491,
+      "alcance": 957,
+      "interacciones": 45,
+      "engagement_pct": 4.7
+    },
+    "pauta": {
+      "views": 40972,
+      "alcance": 38136
+    },
+    "pct_views_de_pauta": 94.3,
+    "alcance_total_cuenta": 39093,
+    "audiencia": {
+      "views_seguidores": 6886,
+      "views_no_seguidores": 36573,
+      "pct_seguidores": 15.8,
+      "pct_no_seguidores": 84.1,
+      "incluye_pauta": true,
+      "advertencia": "Incluye pauta: Metricool no permite cruzar audiencia con tipo de contenido. Con pauta alta, el % de no seguidores mide la campaña, no el alcance del contenido."
+    },
+    "seguidores": {
+      "inicio": 6268,
+      "fin": 6302,
+      "delta": 34,
+      "delta_pct": 0.5
+    },
+    "publicaciones": 3,
+    "stories_publicadas": 0,
+    "piezas": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261215",
+        "url": "https://www.instagram.com/p/Dg_KfHEGw3z/",
+        "texto": "La IA es cada vez más aliada de las casas de repuestos 🤖 Por eso armamos un webinar avanzado de Claude. Vas a aprender a armar rutinas (tareas que Claude hace solo, a la hora que l",
+        "views": 650,
+        "alcance": 237,
+        "interacciones": 12,
+        "guardados": 1,
+        "compartidos": 1,
+        "follows": 0,
+        "engagement_pct": 5.1
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261214",
+        "url": "https://www.instagram.com/p/Dg7veJFm_w-/",
+        "texto": "Aprendé las funciones de Claude que pueden ayudarte en tu Casa de Repuestos💻\n\n¿Dónde? En el Workshop de IA para Casas de Repuestos. Gratis, en grupos de 10, los martes 15, 22 y 29 ",
+        "views": 362,
+        "alcance": 125,
+        "interacciones": 6,
+        "guardados": 0,
+        "compartidos": 2,
+        "follows": 0,
+        "engagement_pct": 4.8
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261219",
+        "url": "https://www.instagram.com/p/DhJQA_DjteL/",
+        "texto": "¿Sabés quién te debe y desde cuándo? 📒 Si la respuesta es \"más o menos\", este webinar es para vos. Lu y Joana te muestran cómo ver cuánto tenés para cobrar  y cómo usar la IA para ",
+        "views": 274,
+        "alcance": 90,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      }
+    ],
+    "top_por_engagement": [
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261215",
+        "url": "https://www.instagram.com/p/Dg_KfHEGw3z/",
+        "texto": "La IA es cada vez más aliada de las casas de repuestos 🤖 Por eso armamos un webinar avanzado de Claude. Vas a aprender a armar rutinas (tareas que Claude hace solo, a la hora que l",
+        "views": 650,
+        "alcance": 237,
+        "interacciones": 12,
+        "guardados": 1,
+        "compartidos": 1,
+        "follows": 0,
+        "engagement_pct": 5.1
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261214",
+        "url": "https://www.instagram.com/p/Dg7veJFm_w-/",
+        "texto": "Aprendé las funciones de Claude que pueden ayudarte en tu Casa de Repuestos💻\n\n¿Dónde? En el Workshop de IA para Casas de Repuestos. Gratis, en grupos de 10, los martes 15, 22 y 29 ",
+        "views": 362,
+        "alcance": 125,
+        "interacciones": 6,
+        "guardados": 0,
+        "compartidos": 2,
+        "follows": 0,
+        "engagement_pct": 4.8
+      },
+      {
+        "tipo": "FEED_CAROUSEL_ALBUM",
+        "fecha": "20261219",
+        "url": "https://www.instagram.com/p/DhJQA_DjteL/",
+        "texto": "¿Sabés quién te debe y desde cuándo? 📒 Si la respuesta es \"más o menos\", este webinar es para vos. Lu y Joana te muestran cómo ver cuánto tenés para cobrar  y cómo usar la IA para ",
+        "views": 274,
+        "alcance": 90,
+        "interacciones": 0,
+        "guardados": 0,
+        "compartidos": 0,
+        "follows": 0,
+        "engagement_pct": 0.0
+      }
+    ],
+    "top_por_seguidores_ganados": [],
+    "guardados_totales": 1,
+    "compartidos_totales": 3,
+    "muestra_chica": false
+  },
+  "facebook": {
+    "views_contenido": 43922,
+    "publicaciones": 3,
+    "interacciones": 1,
+    "reels_publicados": 0,
+    "views_reels": 0,
+    "seguidores": {
+      "inicio": 1013,
+      "fin": 1016,
+      "delta": 3
+    }
+  },
+  "linkedin": {
+    "impresiones": 1,
+    "publicaciones": 0,
+    "interacciones": 0,
+    "reacciones": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "clics": 0,
+    "engagement_pct_sobre_impresiones": 0.0,
+    "seguidores": {
+      "inicio": 109,
+      "fin": 109,
+      "delta": 0
+    }
+  },
+  "comparativa": {
+    "hay_semana_previa": true,
+    "semana_previa": "2026-W50",
+    "instagram": {
+      "views_organicas": 48.9,
+      "alcance_organico": 73.7,
+      "interacciones": 87.5,
+      "engagement_pct": 6.8,
+      "seguidores": 0.6,
+      "publicaciones": 50.0,
+      "guardados": null
+    },
+    "facebook": {
+      "views_contenido": -9.9,
+      "interacciones": null,
+      "seguidores": 0.3
+    },
+    "linkedin": {
+      "impresiones": null,
+      "interacciones": null,
+      "seguidores": 0.0
+    }
+  }
+}

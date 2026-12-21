@@ -144,6 +144,17 @@ direcciones propuestas (para no repetirlas la semana siguiente).
 
 ---
 
+## 2026-W51 — Boxer Gestión y Boxer Taller
+
+Lectura completa en `data/2026-W51/lectura.json` y en el Panel de redes. Semana de eventos en
+Gestión: tres carruseles (Workshop de IA 14/12, webinar de Claude 15/12, webinar de cuenta corriente
+19/12), sin reels. Los dos que pedían comentario para anotarse fueron las piezas de la semana
+(5,1% y 4,8%, los únicos guardado y compartidos); el de cuenta corriente, publicado un sábado, sacó 0
+interacciones. Va del lado del CTA de comentario ya confirmado y de "el carrusel retiene, no capta"
+(0 follows en las tres), sin cambiar ninguna de las dos. Gestión sumó +34 sin que ninguna pieza
+trajera altas. Taller: tres carruseles de producto en 0 interacciones, otra semana del lado de "el
+consejo genérico no circula". Prospectos de redes: 1, con 58.294 ARS en awareness.
+
 ## 2026-W50 — Boxer Gestión y Boxer Taller
 
 Lectura completa en `data/2026-W50/lectura.json` y en el Panel de redes. Volvió el detalle de posts
