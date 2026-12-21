@@ -10,6 +10,17 @@ lado. Campaña eventual con origen propio: **no entra en el CPL del núcleo de G
   anteriores, de mayo y agosto, son de otro lead magnet).
 - Secuencia de WhatsApp: el paso de cada prospecto sale de su **último comentario `[Lead magnet]`**
   (los escribe n8n). «Ya es cliente» también se toma de la marca en el título del prospecto.
+- **Los clientes no cuentan** (Joana, 21/12/2026, vía Turbo): el avance hacia los 50 es sobre
+  **leads válidos** = leads de Meta − clientes, y el panel muestra aparte «N clientes descargaron
+  la calculadora». Cliente = prospecto con «[Dice que ya es cliente]» en el título, «¿Ya es
+  cliente de Boxer?: si» en COMMENTS o el paso «ya es cliente» de la secuencia, más los clientes
+  que no se cargaron en Bitrix (`leadmagnet/ajustes.json`, `clientes_sin_prospecto`). La tabla de
+  prospectos y el embudo muestran solo válidos.
+- Válidos que ya estaban en el CRM no crean prospecto nuevo: se suman a mano en
+  `leadmagnet/ajustes.json` (`validos_en_contacto`: contacto, prospecto viejo y fecha). Su
+  secuencia se lee en el contacto y la etapa en el prospecto viejo. Esos ajustes llegan por Turbo.
+- Si «leads válidos» (Meta) es mayor que «válidos en el CRM», faltan prospectos en Bitrix (por
+  ejemplo, n8n caído desde el 16/12/2026): el panel lo dice en el título.
 - Llamados: actividades «Llamar: …» (secuencia) y «Volver a intentar por llamado» (a mano)
   completadas.
 

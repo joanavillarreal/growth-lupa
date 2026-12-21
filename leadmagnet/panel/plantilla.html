@@ -62,6 +62,8 @@ tr:last-child td{border-bottom:0}
 .tag.blue{background:var(--blue-soft);color:var(--blue)}
 .tag.warn{background:var(--warn-bg);color:var(--warn)}
 .falta{color:var(--warn);font-weight:600}
+.cli{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+.cli b{color:var(--ink)}
 ul.notas{margin:0;padding-left:18px;color:var(--ink-2);font-size:14px}
 ul.notas li{margin:4px 0}
 details.solapa{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
@@ -88,7 +90,8 @@ details.solapa .in .card{box-shadow:none}
       <h2>Avance hacia la roca</h2>
       <div class="big" id="avance"></div>
       <div class="roca" id="roca" aria-label="50 casilleros, uno por lead"></div>
-      <div class="ley"><span><b></b>Lead del formulario de Meta</span><span><b style="background:var(--flat-bg);border:1px solid var(--line)"></b>Falta</span></div>
+      <div class="ley"><span><b></b>Lead válido (no es cliente)</span><span><b style="background:var(--flat-bg);border:1px solid var(--line)"></b>Falta</span></div>
+      <p class="cli" id="clientes"></p>
     </section>
     <section class="card">
       <h2>Embudo</h2>
@@ -150,19 +153,23 @@ const fecha = s => { const [y, m, dd] = s.slice(0, 10).split("-"); return dd + "
 const E = d.embudo;
 
 document.getElementById("hallazgo").textContent =
-  `${d.leads_meta} de ${d.objetivo} leads en ${d.diario.filter(x => x.gasto > 0).length} días de pauta, a ${ars(d.cpl_meta)} cada uno según Meta. ` +
-  `${d.prospectos} llegaron al CRM; ${E.demo} pidieron la demo y ${E.derivados} se derivaron.`;
+  `${d.leads_validos} de ${d.objetivo} leads válidos en ${d.diario.filter(x => x.gasto > 0).length} días de pauta. ` +
+  `${d.clientes} clientes también descargaron la calculadora y no cuentan. ` +
+  `${d.validos_crm} válidos están en el CRM; ${E.demo} pidieron la demo y ${E.derivados} se derivaron.` +
+  (d.validos_crm < d.leads_validos ? ` Faltan ${d.leads_validos - d.validos_crm} en el CRM.` : "");
 document.getElementById("pie").textContent =
   `Meta del 25/11 al ${fecha(d.meta_hasta)} (guardia del ${fecha(d.guardia)}) · CRM al ${fecha(d.fecha)} · origen Lead Magnet desde el 25/11/2026`;
 
-document.getElementById("avance").innerHTML = `${d.leads_meta}<small> / ${d.objetivo} leads · ${pct(100 * d.leads_meta / d.objetivo)}</small>`;
-document.getElementById("roca").innerHTML = Array.from({length: d.objetivo}, (_, i) => `<i class="${i < d.leads_meta ? "on" : ""}"></i>`).join("");
+document.getElementById("avance").innerHTML = `${d.leads_validos}<small> / ${d.objetivo} leads válidos · ${pct(100 * d.leads_validos / d.objetivo)}</small>`;
+document.getElementById("roca").innerHTML = Array.from({length: d.objetivo}, (_, i) => `<i class="${i < d.leads_validos ? "on" : ""}"></i>`).join("");
+document.getElementById("clientes").innerHTML =
+  `<b>${d.clientes} clientes descargaron la calculadora</b> y no cuentan para los ${d.objetivo}. Meta trajo ${d.leads_meta} leads en total.`;
 
 const K = [
   ["Gasto", ars(d.gasto), `${d.clics} clics al anuncio`, true],
   ["Clics → formulario", pct(d.ctr_form), `${d.leads_meta} formularios de ${d.clics} clics`],
   ["CPL Meta", ars(d.cpl_meta), `gasto / ${d.leads_meta} leads de Meta`, true],
-  ["CPL real", ars(d.cpl_real), `gasto / ${d.prospectos} prospectos del CRM`, true],
+  ["CPL real", ars(d.cpl_real), `gasto / ${d.validos_crm} válidos en el CRM`, true],
   ["Costo por «quiere demo»", ars(d.costo_demo), `${E.demo} tocaron «Quiero ver la demo»`],
   ["Costo por derivado", ars(d.costo_derivado), `${E.derivados} derivados (Convertido)`],
 ];
@@ -170,16 +177,16 @@ document.getElementById("kpis").innerHTML = K.map(([l, v, s, par]) =>
   `<div class="kpi${par ? " par" : ""}"><div class="l">${esc(l)}</div><div class="v">${esc(v)}</div><div class="d">${esc(s)}</div></div>`).join("");
 
 document.getElementById("nota-embudo").textContent =
-  `${d.en_secuencia} de ${d.prospectos} prospectos ya tienen pasos de la secuencia. Los primeros 4 (26/11 al 30/11) entraron antes de que existiera.`;
-const top = Math.max(E.leads_meta, E.prospectos, 1);
+  `Sin clientes. ${d.en_secuencia} de ${d.validos_crm} válidos en el CRM ya tienen pasos de la secuencia. Los primeros 4 (26/11 al 30/11) entraron antes de que existiera.`;
+const top = Math.max(E.leads_meta, 1);
 const fila = (l, n, cls = "") => `<span>${esc(l)}</span><div class="bar"><span class="${cls}" style="width:${100 * n / top}%"></span></div><span class="n">${n}</span>`;
 document.getElementById("embudo").innerHTML = [
-  fila("Leads de Meta", E.leads_meta), fila("Prospectos en el CRM", E.prospectos),
+  fila("Leads de Meta", E.leads_meta), fila("Clientes (no cuentan)", E.clientes, "no"),
+  fila("Leads válidos", E.leads_validos), fila("Válidos en el CRM", E.prospectos),
   `<div class="sep"></div>`,
   fila("Mensaje 1", E.m1, "alt"), fila("Mensaje 2", E.m2, "alt"), fila("Mensaje 3", E.m3, "alt"),
   `<div class="sep"></div>`,
   fila("Quiere ver la demo", E.demo, "ok"), fila("Ahora no", E.ahora_no, "no"), fila("Sin respuesta a los 3", E.sin_resp, "no"),
-  fila("Dijo que ya es cliente", E.cliente, "no"),
   `<div class="sep"></div>`,
   fila("Llamados por Yamila", E.llamados), fila("Derivados", E.derivados, "ok"),
 ].join("");
@@ -206,19 +213,18 @@ const draw = () => {
 const ro = new ResizeObserver(draw); ro.observe(s);
 
 document.getElementById("anuncios").innerHTML =
-  `<thead><tr><th>Anuncio</th><th class="r">Gasto</th><th class="r">Clics</th><th class="r">Leads</th><th class="r">Clic→form</th><th class="r">CPL</th><th class="r">CRM</th></tr></thead><tbody>` +
-  d.anuncios.map(a => `<tr><td data-l="Anuncio"><b>${esc(a.corto.replace("CalcFiado-", ""))}</b></td><td class="r" data-l="Gasto">${ars(a.gasto)}</td><td class="r" data-l="Clics">${a.clics}</td><td class="r" data-l="Leads Meta">${a.leads_meta}</td><td class="r" data-l="Clic→form">${pct(a.ctr_form)}</td><td class="r" data-l="CPL Meta">${ars(a.cpl_meta)}</td><td class="r" data-l="En CRM">${a.prospectos}</td></tr>`).join("") +
-  (P.some(p => p.anuncio === "Sin anuncio") ? `<tr><td data-l="Anuncio" style="color:var(--ink-2)">Sin anuncio en el UTM</td><td class="r" data-l="Gasto">—</td><td class="r" data-l="Clics">—</td><td class="r" data-l="Leads Meta">—</td><td class="r" data-l="Clic→form">—</td><td class="r" data-l="CPL Meta">—</td><td class="r" data-l="En CRM">${P.filter(p => p.anuncio === "Sin anuncio").length}</td></tr>` : "") + `</tbody>`;
+  `<thead><tr><th>Anuncio</th><th class="r">Gasto</th><th class="r">Clics</th><th class="r">Leads</th><th class="r">Clic→form</th><th class="r">CPL</th><th class="r">Clientes</th><th class="r">CRM</th></tr></thead><tbody>` +
+  d.anuncios.map(a => `<tr><td data-l="Anuncio"><b>${esc(a.corto.replace("CalcFiado-", ""))}</b></td><td class="r" data-l="Gasto">${ars(a.gasto)}</td><td class="r" data-l="Clics">${a.clics}</td><td class="r" data-l="Leads Meta">${a.leads_meta}</td><td class="r" data-l="Clic→form">${pct(a.ctr_form)}</td><td class="r" data-l="CPL Meta">${ars(a.cpl_meta)}</td><td class="r" data-l="Clientes">${a.clientes}</td><td class="r" data-l="Válidos en CRM">${a.prospectos}</td></tr>`).join("") +
+  (P.some(p => p.anuncio === "Sin anuncio") ? `<tr><td data-l="Anuncio" style="color:var(--ink-2)">Sin anuncio en el UTM</td><td class="r" data-l="Gasto">—</td><td class="r" data-l="Clics">—</td><td class="r" data-l="Leads Meta">—</td><td class="r" data-l="Clic→form">—</td><td class="r" data-l="CPL Meta">—</td><td class="r" data-l="Clientes">—</td><td class="r" data-l="Válidos en CRM">${P.filter(p => p.anuncio === "Sin anuncio").length}</td></tr>` : "") + `</tbody>`;
 
 document.getElementById("grupos").innerHTML =
   `<thead><tr><th>Grupo</th><th>Tipos</th><th class="r">Prospectos</th><th class="r">Quiere demo</th><th class="r">Derivados</th></tr></thead><tbody>` +
   d.grupos.map(g => `<tr><td data-l="Grupo"><b>${esc(g.grupo)}</b></td><td data-l="Tipos">${Object.entries(g.tipos).map(([t, n]) => esc(t) + " (" + n + ")").join(", ")}</td><td class="r" data-l="Prospectos">${g.prospectos}</td><td class="r" data-l="Quiere demo">${g.demo}</td><td class="r" data-l="Derivados">${g.derivados}</td></tr>`).join("") + `</tbody>`;
 
 const etapaTag = p => `<span class="tag ${p.etapa_id === "CONVERTED" ? "good" : p.etapa_id === "UC_LG671J" || p.etapa_id === "JUNK" ? "bad" : ""}">${esc(p.etapa)}</span>`;
-const pasoTag = p => (p.paso_actual ? `<span class="tag ${p.paso_actual === "demo" ? "good" : "blue"}">${esc(PASOS[p.paso_actual] || "Otro")}</span>` : `<span class="tag warn">Antes de la secuencia</span>`)
-  + (p.ya_cliente && p.paso_actual !== "cliente" ? ` <span class="tag">Dice que ya es cliente</span>` : "");
+const pasoTag = p => (p.paso_actual ? `<span class="tag ${p.paso_actual === "demo" ? "good" : "blue"}">${esc(PASOS[p.paso_actual] || "Otro")}</span>` : `<span class="tag warn">Antes de la secuencia</span>`);
 const cab = `<thead><tr><th>Prospecto</th><th>Negocio</th><th>Tipo de negocio</th><th>Anuncio</th><th class="r">Entró</th>`;
-const celdas = p => `<td data-l="Prospecto"><b>${esc(p.nombre || "#" + p.id)}</b><br><span class="meta">#${esc(p.id)}</span></td><td data-l="Negocio">${esc(p.negocio)}</td><td data-l="Tipo">${esc(p.tipo)}</td><td data-l="Anuncio">${esc(p.anuncio.replace("CalcFiado-", ""))}</td><td class="r" data-l="Entró">${esc(fecha(p.fecha))}</td>`;
+const celdas = p => `<td data-l="Prospecto"><b>${esc(p.nombre || "#" + p.id)}</b><br><span class="meta">${p.en_contacto ? "Ya estaba en el CRM · contacto #" + esc(p.contacto) : "#" + esc(p.id)}</span></td><td data-l="Negocio">${esc(p.negocio)}</td><td data-l="Tipo">${esc(p.tipo)}</td><td data-l="Anuncio">${esc(p.anuncio.replace("CalcFiado-", ""))}</td><td class="r" data-l="Entró">${esc(fecha(p.fecha))}</td>`;
 const modos = [["todos", "Todos", P], ["inactivos", "Inactivos", P.filter(p => p.etapa_id === "UC_LG671J")]];
 const pintar = modo => {
   const lista = modos.find(m => m[0] === modo)[2];
@@ -232,11 +238,12 @@ document.getElementById("filtro").addEventListener("click", e => { const b = e.t
 pintar("todos");
 
 const notas = [
-  `Leads de Meta: formularios enviados según Meta (resultados «Leads (form)»), del 25/11 a ayer. El avance hacia los ${d.objetivo} se cuenta sobre ellos, no sobre prospectos.`,
-  `CPL Meta = gasto / leads de Meta. CPL real = gasto / prospectos que llegaron al CRM. Costo por demo y por derivado, sobre el mismo gasto.`,
+  `Leads válidos = leads de Meta (formularios enviados, del 25/11 a ayer) menos los que son clientes de Boxer. Los clientes no cuentan para los ${d.objetivo} (Joana, 21/12/2026).`,
+  `Clientes: ${d.clientes_en_crm} con prospecto marcado («[Dice que ya es cliente]» en el título, «¿Ya es cliente de Boxer?: si» en el formulario o el paso de la secuencia) y ${d.clientes_ajuste} que no se cargaron en Bitrix a pedido de Joana (ajuste a mano).`,
+  `CPL Meta = gasto / todos los leads de Meta. CPL real = gasto / válidos en el CRM. Costo por demo y por derivado, sobre el mismo gasto.`,
   `CRM: prospectos con origen «Lead Magnet» (UC_CT8131) creados desde el 25/11/2026. Los 2 anteriores son de otro lead magnet y no se cuentan.`,
-  `<span class="falta">[FALTA]</span> Quienes ya estaban en el CRM no crean prospecto: sus pasos quedan en el contacto. Todavía no los cuento, así que la diferencia entre leads de Meta y prospectos puede incluirlos.`,
-  `Secuencia: último comentario «[Lead magnet]» del prospecto. «Ya es cliente»: por ese comentario o por la marca en el título del prospecto. Llamados: actividades «Llamar: …» y «Volver a intentar por llamado» completadas (hechas / creadas).`,
+  `Válidos en el CRM: prospectos sin marca de cliente, más ${d.validos_en_contacto} que ya estaban en el CRM (no crean prospecto nuevo; su secuencia se lee en el contacto y la etapa en su prospecto viejo). La fecha «Entró» es la de carga en Bitrix: los cargados a mano muestran el día de la carga.`,
+  `Secuencia: último comentario «[Lead magnet]» del prospecto (o del contacto). Llamados: actividades «Llamar: …» y «Volver a intentar por llamado» completadas (hechas / creadas).`,
   `Derivados: etapa «Convertido». Hasta que exista el workflow completo puede haber días de demora entre Meta y el CRM.`,
 ];
 document.getElementById("notas").innerHTML = notas.map(n => `<li>${n}</li>`).join("");

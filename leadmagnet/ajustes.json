@@ -1,0 +1,21 @@
+{
+  "_comentario": [
+    "Ajustes a mano del conteo del lead magnet que Bitrix no puede dar. Sin nombres: no hacen falta.",
+    "Regla de Joana (21/12/2026, vía Turbo): los clientes NO cuentan para los 50; se muestra aparte",
+    "cuántos clientes descargaron la calculadora.",
+    "clientes_sin_prospecto: leads de Meta que dijeron ser clientes y que no están en Bitrix (Joana",
+    "  pidió no cargarlos). Suman a 'clientes'.",
+    "validos_en_contacto: leads válidos que ya estaban en el CRM; n8n no crea prospecto nuevo y su",
+    "  secuencia queda en el contacto. Suman a 'válidos en el CRM'."
+  ],
+  "clientes_sin_prospecto": [
+    {"fecha": "2026-12-19", "anuncio": "CalcFiado-Pregunta", "conjunto": "Frio repuesteras - LAL CRM + intereses",
+     "fuente": "Turbo 21/12/2026: cliente, borrado de Bitrix a pedido de Joana"},
+    {"fecha": "2026-12-19", "anuncio": "CalcFiado-Costo", "conjunto": "Frio calculadora - LAL 1% interaccion Instagram",
+     "fuente": "Turbo 21/12/2026: cliente, borrado de Bitrix a pedido de Joana"}
+  ],
+  "validos_en_contacto": [
+    {"contacto": "21530", "prospecto_viejo": "2232", "fecha": "2026-12-06", "fuente": "Turbo 21/12/2026"},
+    {"contacto": "23808", "prospecto_viejo": "4418", "fecha": "2026-12-17", "fuente": "Turbo 21/12/2026"}
+  ]
+}
