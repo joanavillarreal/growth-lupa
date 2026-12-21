@@ -638,6 +638,25 @@
         ]
       },
       "para": []
+    },
+    "limpieza": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:14",
+      "resumen": "15 elementos borrados (4,2 MB): crudos de Metricool de la W43 y del 19 al 25/10, y 4 fotos diarias del CRM de la W38 (queda la del 19/09).",
+      "error": null,
+      "herramientas": [],
+      "artefacto": null,
+      "datos": {
+        "borrados": [
+          "redes/data/raw/2026-W43/ (4 archivos; queda crm.json)",
+          "redes/general/raw/2026-10-19..2026-10-25 (7 carpetas)",
+          "data/snapshots/2026-09-15..2026-09-18 (4 fotos diarias; queda 2026-09-19 para la W38)"
+        ],
+        "elementos": 15,
+        "mb": 4.2
+      },
+      "para": []
     }
   },
   "preparacion": {
