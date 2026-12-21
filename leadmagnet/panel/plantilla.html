@@ -34,6 +34,7 @@ h2{font-size:18px;margin:0 0 4px;letter-spacing:-.01em}
 .ley{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink-2)}
 .ley b{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px;background:var(--blue)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px}
+.kpis2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .kpi{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px}
 .kpi .l{font-size:13px;color:var(--ink-2)}
 .kpi .v{font-size:26px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;line-height:1.2}
@@ -62,6 +63,13 @@ tr:last-child td{border-bottom:0}
 .tag.blue{background:var(--blue-soft);color:var(--blue)}
 .tag.warn{background:var(--warn-bg);color:var(--warn)}
 .falta{color:var(--warn);font-weight:600}
+select.sdr{font:500 14px var(--f);color:var(--ink);background:var(--card);border:1px solid var(--line-2);border-radius:8px;padding:6px 28px 6px 10px;min-height:36px;min-width:9.5em;cursor:pointer}
+select.sdr:disabled{color:var(--ink-3);cursor:default}
+select.sdr[data-v=Derivado]{background:var(--good-bg);border-color:#bfe6cc;color:var(--good)}
+select.sdr[data-v=Inactivo]{background:var(--bad-bg);border-color:#f5c9c9;color:var(--bad)}
+select.sdr[data-v^=Llamada]{background:var(--blue-soft);border-color:#d3e0ff;color:var(--blue)}
+.sdr-nota{font-size:13px;color:var(--ink-2);margin:-4px 0 12px}
+.sdr-nota.err{color:var(--bad)}
 .cli{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--ink-2)}
 .cli b{color:var(--ink)}
 ul.notas{margin:0;padding-left:18px;color:var(--ink-2);font-size:14px}
@@ -94,22 +102,17 @@ details.solapa .in .card{box-shadow:none}
       <p class="cli" id="clientes"></p>
     </section>
     <section class="card">
-      <h2>Embudo</h2>
-      <p class="nota" id="nota-embudo"></p>
-      <div class="fun" id="embudo"></div>
+      <h2>Costos</h2>
+      <p class="nota">Campaña eventual con origen propio: no entra en el CPL del núcleo de Gestión.</p>
+      <div class="kpis kpis2" id="kpis"></div>
     </section>
   </div>
-
-  <section class="card" style="margin-top:16px">
-    <h2>Costos</h2>
-    <p class="nota">Campaña eventual con origen propio: no entra en el CPL del núcleo de Gestión.</p>
-    <div class="kpis" id="kpis"></div>
-  </section>
 
   <section class="card" style="margin-top:16px">
     <h2>Todos los prospectos</h2>
     <p class="nota">Etapa del CRM y último paso de la secuencia de WhatsApp (último comentario «[Lead magnet]»). «Inactivos» es la base para planificar la reactivación.</p>
     <div class="filtro" id="filtro"></div>
+    <p class="sdr-nota" id="sdr-nota">El «Estado SDR» se guarda solo en este tablero (no en Bitrix) y lo ven todos igual.</p>
     <div class="scroll"><table class="stack" id="prospectos"></table></div>
   </section>
 
@@ -176,21 +179,6 @@ const K = [
 document.getElementById("kpis").innerHTML = K.map(([l, v, s, par]) =>
   `<div class="kpi${par ? " par" : ""}"><div class="l">${esc(l)}</div><div class="v">${esc(v)}</div><div class="d">${esc(s)}</div></div>`).join("");
 
-document.getElementById("nota-embudo").textContent =
-  `Sin clientes. ${d.en_secuencia} de ${d.validos_crm} válidos en el CRM ya tienen pasos de la secuencia. Los primeros 4 (26/11 al 30/11) entraron antes de que existiera.`;
-const top = Math.max(E.leads_meta, 1);
-const fila = (l, n, cls = "") => `<span>${esc(l)}</span><div class="bar"><span class="${cls}" style="width:${100 * n / top}%"></span></div><span class="n">${n}</span>`;
-document.getElementById("embudo").innerHTML = [
-  fila("Leads de Meta", E.leads_meta), fila("Clientes (no cuentan)", E.clientes, "no"),
-  fila("Leads válidos", E.leads_validos), fila("Válidos en el CRM", E.prospectos),
-  `<div class="sep"></div>`,
-  fila("Mensaje 1", E.m1, "alt"), fila("Mensaje 2", E.m2, "alt"), fila("Mensaje 3", E.m3, "alt"),
-  `<div class="sep"></div>`,
-  fila("Quiere ver la demo", E.demo, "ok"), fila("Ahora no", E.ahora_no, "no"), fila("Sin respuesta a los 3", E.sin_resp, "no"),
-  `<div class="sep"></div>`,
-  fila("Llamados por Yamila", E.llamados), fila("Derivados", E.derivados, "ok"),
-].join("");
-
 const s = document.getElementById("diario");
 const dias = d.diario;
 const draw = () => {
@@ -225,17 +213,65 @@ const etapaTag = p => `<span class="tag ${p.etapa_id === "CONVERTED" ? "good" : 
 const pasoTag = p => (p.paso_actual ? `<span class="tag ${p.paso_actual === "demo" ? "good" : "blue"}">${esc(PASOS[p.paso_actual] || "Otro")}</span>` : `<span class="tag warn">Antes de la secuencia</span>`);
 const cab = `<thead><tr><th>Prospecto</th><th>Negocio</th><th>Tipo de negocio</th><th>Anuncio</th><th class="r">Entró</th>`;
 const celdas = p => `<td data-l="Prospecto"><b>${esc(p.nombre || "#" + p.id)}</b><br><span class="meta">${p.en_contacto ? "Ya estaba en el CRM · contacto #" + esc(p.contacto) : "#" + esc(p.id)}</span></td><td data-l="Negocio">${esc(p.negocio)}</td><td data-l="Tipo">${esc(p.tipo)}</td><td data-l="Anuncio">${esc(p.anuncio.replace("CalcFiado-", ""))}</td><td class="r" data-l="Entró">${esc(fecha(p.fecha))}</td>`;
+const SDR = ["Derivado", "Llamada 1", "Llamada 2", "Llamada 3", "Inactivo"];
+const clave = p => p.en_contacto ? "c-" + p.contacto : "p-" + p.id;
+const estados = {};
+let col = null, puedeEscribir = false;
+const sdrNota = (txt, err) => { const n = document.getElementById("sdr-nota"); n.textContent = txt; n.classList.toggle("err", !!err); };
+const selectSdr = p => {
+  const v = estados[clave(p)] || "";
+  return `<select class="sdr" data-k="${esc(clave(p))}" data-v="${esc(v)}" aria-label="Estado SDR"${puedeEscribir ? "" : " disabled"}>` +
+    `<option value=""${v ? "" : " selected"}></option>` +
+    SDR.map(o => `<option${o === v ? " selected" : ""}>${o}</option>`).join("") + `</select>`;
+};
 const modos = [["todos", "Todos", P], ["inactivos", "Inactivos", P.filter(p => p.etapa_id === "UC_LG671J")]];
 const pintar = modo => {
   const lista = modos.find(m => m[0] === modo)[2];
   document.getElementById("filtro").innerHTML = modos.map(([k, l, xs]) =>
     `<button type="button" data-k="${k}" aria-pressed="${k === modo}">${l} (${xs.length})</button>`).join("");
-  document.getElementById("prospectos").innerHTML = cab + `<th>Etapa</th><th>Secuencia</th><th class="r">Llamadas</th></tr></thead><tbody>` +
-    (lista.length ? lista.slice().reverse().map(p => `<tr>${celdas(p)}<td data-l="Etapa">${etapaTag(p)}</td><td data-l="Secuencia">${pasoTag(p)}</td><td class="r" data-l="Llamadas">${p.llamar_hechas}/${p.llamar_creadas}</td></tr>`).join("")
-      : `<tr><td colspan="8">Ningún prospecto en esta lista por ahora.</td></tr>`) + `</tbody>`;
+  document.getElementById("prospectos").innerHTML = cab + `<th>Estado SDR</th><th>Etapa</th><th>Secuencia</th><th class="r">Llamadas</th></tr></thead><tbody>` +
+    (lista.length ? lista.slice().reverse().map(p => `<tr>${celdas(p)}<td data-l="Estado SDR">${selectSdr(p)}</td><td data-l="Etapa">${etapaTag(p)}</td><td data-l="Secuencia">${pasoTag(p)}</td><td class="r" data-l="Llamadas">${p.llamar_hechas}/${p.llamar_creadas}</td></tr>`).join("")
+      : `<tr><td colspan="9">Ningún prospecto en esta lista por ahora.</td></tr>`) + `</tbody>`;
 };
 document.getElementById("filtro").addEventListener("click", e => { const b = e.target.closest("button"); if (b) pintar(b.dataset.k); });
 pintar("todos");
+
+// Estado SDR: un documento por fila en la base compartida del artefacto (colección estado_sdr,
+// id = p-<prospecto> o c-<contacto>). No escribe en Bitrix y no se pierde al republicar.
+const tabla = document.getElementById("prospectos");
+const repintarSelects = () => tabla.querySelectorAll("select.sdr").forEach(el => {
+  if (el === document.activeElement) return;
+  const v = estados[el.dataset.k] || "";
+  el.value = v; el.dataset.v = v; el.disabled = !puedeEscribir;
+});
+tabla.addEventListener("change", async e => {
+  const el = e.target.closest("select.sdr"); if (!el || !col) return;
+  const k = el.dataset.k, v = el.value, antes = estados[k] || "";
+  el.dataset.v = v; estados[k] = v;
+  try {
+    if (v) await col.doc(k).set({estado: v, cuando: new Date().toISOString()});
+    else await col.doc(k).delete();
+    sdrNota("Guardado. El «Estado SDR» queda solo en este tablero (no en Bitrix) y lo ven todos igual.");
+  } catch (err) {
+    estados[k] = antes; el.value = antes; el.dataset.v = antes;
+    sdrNota(err && (err.code === "not_granted" || err.code === "permission_denied")
+      ? "No tenés permiso para cambiar el estado: pedile a Joana acceso de edición al tablero."
+      : "No se pudo guardar el estado. Probá de nuevo.", true);
+  }
+});
+(async () => {
+  const db = await window.claude?.use?.("db");
+  if (!db) { sdrNota("Desde esta vista no se pueden ver ni cambiar los estados SDR.", true); return; }
+  col = db.collection("estado_sdr");
+  const espera = setTimeout(() => sdrNota("Los estados SDR tardan en cargar…", true), 10000);
+  col.onSnapshot(snap => {
+    clearTimeout(espera);
+    for (const k of Object.keys(estados)) delete estados[k];
+    snap.docs.forEach(d => { if (d.exists) estados[d.id] = (d.data() || {}).estado || ""; });
+    puedeEscribir = true;
+    repintarSelects();
+  }, err => { clearTimeout(espera); sdrNota("No se pudieron leer los estados SDR.", true); });
+})();
 
 const notas = [
   `Leads válidos = leads de Meta (formularios enviados, del 25/11 a ayer) menos los que son clientes de Boxer. Los clientes no cuentan para los ${d.objetivo} (Joana, 21/12/2026).`,
@@ -243,6 +279,7 @@ const notas = [
   `CPL Meta = gasto / todos los leads de Meta. CPL real = gasto / válidos en el CRM. Costo por demo y por derivado, sobre el mismo gasto.`,
   `CRM: prospectos con origen «Lead Magnet» (UC_CT8131) creados desde el 25/11/2026. Los 2 anteriores son de otro lead magnet y no se cuentan.`,
   `Válidos en el CRM: prospectos sin marca de cliente, más ${d.validos_en_contacto} que ya estaban en el CRM (no crean prospecto nuevo; su secuencia se lee en el contacto y la etapa en su prospecto viejo). La fecha «Entró» es la de carga en Bitrix: los cargados a mano muestran el día de la carga.`,
+  `Estado SDR: lo eligen Yamila y Joana en la lista; se guarda solo en el tablero, no en Bitrix, y no cambia ningún número. «Llamadas» y «Etapa» siguen saliendo de Bitrix.`,
   `Secuencia: último comentario «[Lead magnet]» del prospecto (o del contacto). Llamados: actividades «Llamar: …» y «Volver a intentar por llamado» completadas (hechas / creadas).`,
   `Derivados: etapa «Convertido». Hasta que exista el workflow completo puede haber días de demora entre Meta y el CRM.`,
 ];

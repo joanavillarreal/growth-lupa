@@ -21,6 +21,9 @@ lado. Campaña eventual con origen propio: **no entra en el CPL del núcleo de G
   secuencia se lee en el contacto y la etapa en el prospecto viejo. Esos ajustes llegan por Turbo.
 - Si «leads válidos» (Meta) es mayor que «válidos en el CRM», faltan prospectos en Bitrix (por
   ejemplo, n8n caído desde el 16/12/2026): el panel lo dice en el título.
+- Panel (Joana, 21/12/2026): solo grilla, costos y lista; sin embudo. La lista tiene el select
+  «Estado SDR» (Derivado · Llamada 1 · Llamada 2 · Llamada 3 · Inactivo), guardado en la base
+  compartida del artefacto.
 - Llamados: actividades «Llamar: …» (secuencia) y «Volver a intentar por llamado» (a mano)
   completadas.
 
@@ -36,6 +39,11 @@ lado. Campaña eventual con origen propio: **no entra en el CPL del núcleo de G
    nombres: están en `.gitignore`).
 3. Leer el panel (`Artifact` read de https://claude.ai/artifact/779bS3z1LbyxgviD6Ug12K, regla 7) y
    republicar `leadmagnet/panel/index.html` en ese mismo link.
+   **Al republicar NO pasar `capabilities` ni `contract`:** el panel declara `db` (contrato
+   0.2.111) y omitirlos conserva lo guardado. La colección `estado_sdr` de la base del artefacto
+   (un documento por fila, id `p-<prospecto>` o `c-<contacto>`, campo `estado`) es el «Estado SDR»
+   que eligen Yamila y Joana (Joana, 21/12/2026): no la leo para medir, no la escribo y no se pierde
+   al republicar. No va a Bitrix.
 4. `python3 parte.py lead_magnet ok --resumen "..." --datos leadmagnet/datos/<hoy>.json`.
    Commit de `leadmagnet/datos/` y `partes/`; push a `main`.
 5. **Sin aviso en Slack** (Joana, 06/12/2026: ya no hay resumen de cierre). Solo si algo falla

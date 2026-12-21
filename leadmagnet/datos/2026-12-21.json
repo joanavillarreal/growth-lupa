@@ -28,7 +28,7 @@
   "clientes": 4,
   "leads_validos": 28,
   "prospectos": 28,
-  "m1": 13,
+  "m1": 23,
   "m2": 3,
   "m3": 3,
   "demo": 0,
@@ -37,7 +37,7 @@
   "llamados": 7,
   "derivados": 0
  },
- "en_secuencia": 13,
+ "en_secuencia": 23,
  "costo_demo": null,
  "costo_derivado": null,
  "etapas": {
