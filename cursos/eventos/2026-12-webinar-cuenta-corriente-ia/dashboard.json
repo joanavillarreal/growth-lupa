@@ -12,25 +12,41 @@
   "sheet_url": "https://docs.google.com/spreadsheets/d/1RtwPUh8RsoVF5O4mlitROfeq7ytbfkbMVunFSlv0D9I/edit",
   "origen_crm": "Webinar - Cuenta corriente con IA",
   "origen_source_id": "UC_KWTGAF",
-  "inversion_total": null,
+  "inversion_total": 7391.83,
   "inversion_moneda": "$",
   "objetivos": {
     "inscriptos_min": 40,
     "derivacion_pct_min": 15
   },
   "stats": {
-    "total": 0,
+    "total": 3,
     "clientes_si": 0,
-    "clientes_no": 0,
+    "clientes_no": 3,
     "asistentes": 0,
-    "meta_leads": 0,
+    "meta_leads": 3,
     "derivaciones": 0,
     "cierres": 0,
-    "leads_prospecto": 0,
+    "leads_prospecto": 3,
     "leads_negociacion": 0,
-    "prospectos_abiertos": 0
+    "prospectos_abiertos": 3
   },
-  "signups_por_dia": [],
+  "signups_por_dia": [
+    {
+      "fecha": "2026-12-21",
+      "nuevos": 2,
+      "acumulado": 2
+    },
+    {
+      "fecha": "2026-12-22",
+      "nuevos": 1,
+      "acumulado": 3
+    }
+  ],
   "agenda": [],
-  "etapas_crm": []
+  "etapas_crm": [
+    {
+      "nombre": "Webinars",
+      "n": 3
+    }
+  ]
 }
