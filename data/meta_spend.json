@@ -1,6 +1,6 @@
 {
   "_nota": "Gasto diario de la cuenta publicitaria de Meta, leído del conector MCP y separado por campaña. `redes_ars` es lo que corresponde a las campañas clasificadas como Redes Sociales; `performance_ars` es todo el resto, que es el canal Meta Ads. El dashboard divide estos montos por la cotización para expresarlos en dólares. Se lee de acá y NO del SPA de Bitrix, porque el SPA guarda un único monto diario y ahí adentro no se puede distinguir qué parte fue awareness. Lo actualiza el skill de growth.",
-  "generado_en": "2026-12-21",
+  "generado_en": "2026-12-22",
   "cuenta": "725901852075382",
   "campanas_redes": [
     {
@@ -1320,14 +1320,19 @@
       "performance_ars": 47031.64
     },
     "2026-12-19": {
-      "total_ars": 46661.88,
+      "total_ars": 46669.58,
       "redes_ars": 5173.23,
-      "performance_ars": 41488.65
+      "performance_ars": 41496.35
     },
     "2026-12-20": {
-      "total_ars": 56110.56,
-      "redes_ars": 5540.41,
-      "performance_ars": 50570.15
+      "total_ars": 56201.99,
+      "redes_ars": 5541.04,
+      "performance_ars": 50660.95
+    },
+    "2026-12-21": {
+      "total_ars": 55359.13,
+      "redes_ars": 5644.86,
+      "performance_ars": 49714.27
     }
   }
 }
