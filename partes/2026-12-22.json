@@ -67,6 +67,67 @@
         }
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:57",
+      "resumen": "Datos de Meta al 21/12 validados (cuadran). Guardia: 5 alertas que aplican (4 nuevas, 1 ya avisada), no se envían. Gasto de ayer 55.359 ARS. Campaña nueva WEB-2812 sumada como a_confirmar. Panel Meta Ads republicado (v105).",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "5 alertas que aplican (4 nuevas + 1 ya avisada), ninguna se envía: G2 Video Lu - Actualización de precios y stock 7.015 ARS en 1 día sin resultado; G3 CPL sube en Lead Magnet Calculadora Fiado (3.273 → 7.735 ARS) y en Clientes potenciales Boxer Taller (3 días, 2.714 vs 1.409 ARS de promedio); G3 CTR cae en Conocimiento - Estado del rubro (2,89% → 2,13%). Silenciada: G2 CalcFiado-Pregunta (ya avisada). Errores del MCP: 50, 0 sobre entidades vivas.",
+        "alertas_no_enviadas": [
+          "G2:120252699641370427",
+          "G3:ctr:120252699394250427",
+          "G3:cpl:120255364860950427",
+          "G3:cpl:120255330571790427"
+        ],
+        "silenciadas": [
+          {
+            "clave": "G2:120255961614500427",
+            "motivo": "ya avisada"
+          }
+        ],
+        "resueltas": [],
+        "gasto_ayer_ars": 55359,
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)",
+          "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812"
+        ],
+        "campanas_nuevas": [
+          "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812"
+        ],
+        "cambios_cuenta": "registro de actividad leído desde 16/12 (6 páginas, hasta el 21/12 06:14, antes del último cambio que ya estaba registrado): 8 cambios nuevos del 21/12 — Joana pausó el conjunto 'Conjunto 2 - WhatsApp - Publico probado - Copia' del Workshop y sus 2 anuncios (09:25); creó la campaña WEB-2812 (webinar Cuenta corriente con IA) con 2 conjuntos de 4.000 ARS/día (12:00); subió 'Conversión - LAL Vieron videos producto 2%' de 7.500 a 9.000 ARS/día y bajó 'Conversión segmentación similar' de 13.000 a 11.500 ARS/día (12:06); sumó el anuncio 'ControlNegocio | Video35 | Segmentacion' en Conversión segmentación similar.",
+        "conciliacion": {
+          "leads_meta_ayer": 8,
+          "crm_ayer": 13,
+          "avisados_slack": 1,
+          "faltan": 0
+        },
+        "reingresos_21_12": 0,
+        "creativos_nuevos": 3,
+        "panel": {
+          "meta_crm_pct": 99,
+          "cpl_real_ars": 4492,
+          "derivacion_pct": 12.8,
+          "campanas_activas": 10,
+          "anuncios_activos": 43,
+          "presupuesto_diario_ars": 72300
+        },
+        "anuncios_sin_drive": null
+      },
+      "para": []
     }
   },
   "preparacion": {

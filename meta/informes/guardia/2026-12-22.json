@@ -1,0 +1,132 @@
+{
+  "corrida": "2026-12-22",
+  "datos_hasta": "2026-12-21",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 792079.45,
+      "gasto_total": 792079.45,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 792079.45,
+      "gasto_total": 792079.45,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 55359.13,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-15": 7,
+      "2026-12-16": 5,
+      "2026-12-17": 11,
+      "2026-12-18": 9,
+      "2026-12-19": 7,
+      "2026-12-20": 7,
+      "2026-12-21": 8
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-15": 6,
+        "2026-12-16": 4,
+        "2026-12-17": 12,
+        "2026-12-18": 5,
+        "2026-12-19": 6,
+        "2026-12-20": 6,
+        "2026-12-21": 13
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-15": 0,
+      "2026-12-16": 1,
+      "2026-12-17": 0,
+      "2026-12-18": 1,
+      "2026-12-19": 1,
+      "2026-12-20": 0,
+      "2026-12-21": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120255961614500427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255961614500427",
+      "entidad": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11: 9.950 ARS en 5 dias sin un solo resultado (5 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio calculadora - LAL 1% interaccion Instagram. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 5,
+      "primer_aviso": "2026-12-19",
+      "motivo_aviso": "ya avisada"
+    },
+    {
+      "clave": "G2:120252699641370427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120252699641370427",
+      "entidad": "Video Lu - Actualización de precios y stock",
+      "titulo": "Video Lu - Actualización de precios y stock: 7.015 ARS en 1 dia sin un solo resultado",
+      "detalle": "Campana JY | Conversiones · conjunto Conversión segmentación similar. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-22"
+    },
+    {
+      "clave": "G3:ctr:120252699394250427",
+      "tipo": "ctr_cayendo",
+      "nivel": "anuncio",
+      "entidad_id": "120252699394250427",
+      "entidad": "Conocimiento - Estado del rubro",
+      "titulo": "Conocimiento - Estado del rubro: el CTR cae hace 1 dia",
+      "detalle": "De 2.89% a 2.13% de un dia para el otro. Campana JY | Awareness. Suele ser fatiga de creativo: se confirma mirando la frecuencia del periodo, no subiendo el presupuesto.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-22"
+    },
+    {
+      "clave": "G3:cpl:120255364860950427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120255364860950427",
+      "entidad": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
+      "titulo": "JY | Lead Magnet Calculadora Fiado (AGENTE META): el costo por resultado sube hace 1 dia",
+      "detalle": "De 3.273 a 7.735 ARS de un dia para el otro. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-22"
+    },
+    {
+      "clave": "G3:cpl:120255330571790427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120255330571790427",
+      "entidad": "JY | Clientes potenciales Boxer Taller (AGENTE META)",
+      "titulo": "JY | Clientes potenciales Boxer Taller (AGENTE META): el costo por resultado sube hace 3 dias",
+      "detalle": "2026-12-19: sin leads ese dia · 2026-12-20: 2.465 ARS/lead · 2026-12-21: 2.714 ARS/lead — contra un promedio de 1.409 ARS/lead en los 7 dias previos. Subio y no volvio a bajar. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 3,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-22"
+    }
+  ],
+  "se_mandan": [
+    "G2:120252699641370427",
+    "G3:ctr:120252699394250427",
+    "G3:cpl:120255364860950427",
+    "G3:cpl:120255330571790427"
+  ],
+  "silenciadas": [
+    {
+      "clave": "G2:120255961614500427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": []
+}
