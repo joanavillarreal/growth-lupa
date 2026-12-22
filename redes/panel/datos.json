@@ -1,59 +1,36 @@
 {
- "generado": "2026-12-21T08:10-03:00",
- "hoy": "2026-12-21",
+ "generado": "2026-12-22T07:57-03:00",
+ "hoy": "2026-12-22",
  "general": {
-  "fecha": "2026-12-21",
-  "datos_hasta": "2026-12-20",
+  "fecha": "2026-12-22",
+  "datos_hasta": "2026-12-21",
   "ventana": {
-   "desde": "2026-12-14",
-   "hasta": "2026-12-20"
+   "desde": "2026-12-15",
+   "hasta": "2026-12-21"
   },
   "previa": {
-   "desde": "2026-12-07",
-   "hasta": "2026-12-13"
+   "desde": "2026-12-08",
+   "hasta": "2026-12-14"
   },
   "marcas": {
    "boxer-gestion": {
     "nombre": "Boxer Gestión",
     "ultimos_7": {
-     "seguidores": 6302,
-     "seguidores_delta": 34,
-     "alcance_organico": 957,
-     "alcance_pago": 38136,
-     "alcance_total": 39093,
-     "views_organicas": 2491,
-     "pct_views_pauta": 94.3,
-     "interacciones": 45,
-     "engagement_pct": 4.7,
-     "muestra_chica": false,
-     "engagement_no_confiable": true,
-     "fb": {
-      "seguidores": 1016,
-      "seguidores_delta": 3,
-      "views": 43922
-     },
-     "li": {
-      "seguidores": 109,
-      "seguidores_delta": 0,
-      "impresiones": 1
-     }
-    },
-    "previos_7": {
-     "seguidores": 6262,
-     "seguidores_delta": 21,
-     "alcance_organico": 551,
-     "alcance_pago": 39007,
-     "alcance_total": 39558,
-     "views_organicas": 1673,
-     "pct_views_pauta": 96.8,
-     "interacciones": 24,
-     "engagement_pct": 4.4,
+     "seguidores": 6304,
+     "seguidores_delta": 30,
+     "alcance_organico": 947,
+     "alcance_pago": 37400,
+     "alcance_total": 38347,
+     "views_organicas": 2472,
+     "pct_views_pauta": 93.7,
+     "interacciones": 43,
+     "engagement_pct": 4.5,
      "muestra_chica": false,
      "engagement_no_confiable": false,
      "fb": {
-      "seguidores": 1013,
-      "seguidores_delta": 1,
-      "views": 54813
+      "seguidores": 1017,
+      "seguidores_delta": 4,
+      "views": 42966
      },
      "li": {
       "seguidores": 109,
@@ -61,21 +38,38 @@
       "impresiones": 0
      }
     },
+    "previos_7": {
+     "seguidores": 6268,
+     "seguidores_delta": 21,
+     "alcance_organico": 590,
+     "alcance_pago": 39909,
+     "alcance_total": 40499,
+     "views_organicas": 1798,
+     "pct_views_pauta": 96.7,
+     "interacciones": 25,
+     "engagement_pct": 4.2,
+     "muestra_chica": false,
+     "engagement_no_confiable": false,
+     "fb": {
+      "seguidores": 1013,
+      "seguidores_delta": 1,
+      "views": 55286
+     },
+     "li": {
+      "seguidores": 109,
+      "seguidores_delta": 0,
+      "impresiones": 1
+     }
+    },
     "variacion_pct": {
-     "alcance_organico": 73.7,
-     "alcance_pago": -2.2,
-     "alcance_total": -1.2,
-     "interacciones": 87.5,
+     "alcance_organico": 60.5,
+     "alcance_pago": -6.3,
+     "alcance_total": -5.3,
+     "interacciones": 72.0,
      "engagement_pp": 0.3
     },
-    "seguidores_delta_30d": 150,
+    "seguidores_delta_30d": 144,
     "serie_30d": [
-     {
-      "fecha": "2026-11-21",
-      "seguidores": 6152,
-      "alcance_organico": 63,
-      "alcance_pago": 4046
-     },
      {
       "fecha": "2026-11-22",
       "seguidores": 6160,
@@ -249,6 +243,12 @@
       "seguidores": 6302,
       "alcance_organico": 115,
       "alcance_pago": 4173
+     },
+     {
+      "fecha": "2026-12-21",
+      "seguidores": 6304,
+      "alcance_organico": 67,
+      "alcance_pago": 4880
      }
     ]
    },
@@ -257,54 +257,48 @@
     "ultimos_7": {
      "seguidores": 162,
      "seguidores_delta": 3,
-     "alcance_organico": 53,
-     "alcance_pago": 10623,
-     "alcance_total": 10676,
-     "views_organicas": 148,
-     "pct_views_pauta": 98.7,
-     "interacciones": 0,
-     "engagement_pct": 0.0,
+     "alcance_organico": 50,
+     "alcance_pago": 10859,
+     "alcance_total": 10909,
+     "views_organicas": 145,
+     "pct_views_pauta": 98.8,
+     "interacciones": 1,
+     "engagement_pct": 2.0,
      "muestra_chica": true,
      "engagement_no_confiable": false,
      "fb": {
       "seguidores": 5,
       "seguidores_delta": 0,
-      "views": 13085
+      "views": 13368
      }
     },
     "previos_7": {
-     "seguidores": 158,
-     "seguidores_delta": 1,
-     "alcance_organico": 62,
-     "alcance_pago": 11717,
-     "alcance_total": 11779,
-     "views_organicas": 185,
-     "pct_views_pauta": 98.5,
+     "seguidores": 159,
+     "seguidores_delta": 2,
+     "alcance_organico": 61,
+     "alcance_pago": 11541,
+     "alcance_total": 11602,
+     "views_organicas": 179,
+     "pct_views_pauta": 98.6,
      "interacciones": 2,
-     "engagement_pct": 3.2,
+     "engagement_pct": 3.3,
      "muestra_chica": true,
      "engagement_no_confiable": false,
      "fb": {
       "seguidores": 5,
       "seguidores_delta": 1,
-      "views": 16281
+      "views": 16079
      }
     },
     "variacion_pct": {
-     "alcance_organico": -14.5,
-     "alcance_pago": -9.3,
-     "alcance_total": -9.4,
-     "interacciones": -100.0,
-     "engagement_pp": -3.2
+     "alcance_organico": -18.0,
+     "alcance_pago": -5.9,
+     "alcance_total": -6.0,
+     "interacciones": -50.0,
+     "engagement_pp": -1.3
     },
-    "seguidores_delta_30d": 15,
+    "seguidores_delta_30d": 14,
     "serie_30d": [
-     {
-      "fecha": "2026-11-21",
-      "seguidores": 147,
-      "alcance_organico": 3,
-      "alcance_pago": 2124
-     },
      {
       "fecha": "2026-11-22",
       "seguidores": 148,
@@ -478,6 +472,12 @@
       "seguidores": 162,
       "alcance_organico": 9,
       "alcance_pago": 1582
+     },
+     {
+      "fecha": "2026-12-21",
+      "seguidores": 162,
+      "alcance_organico": 3,
+      "alcance_pago": 1688
      }
     ]
    }
@@ -485,12 +485,12 @@
   "al_dia": true
  },
  "leads": {
-  "corte_snapshot": "2026-12-21",
+  "corte_snapshot": "2026-12-22",
   "trimestres": [
    {
     "etiqueta": "Q4 2026",
     "desde": "2026-10-01",
-    "hasta": "2026-12-21",
+    "hasta": "2026-12-22",
     "en_curso": true,
     "total": 12,
     "por_semana": [
@@ -621,8 +621,8 @@
     "inactivos": 5,
     "en_gestion": 0,
     "mismo_tramo": {
-     "hasta": "2026-09-20",
-     "total": 24
+     "hasta": "2026-09-21",
+     "total": 25
     }
    }
   ],
