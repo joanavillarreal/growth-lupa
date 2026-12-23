@@ -22,5 +22,6 @@
   "objetivos": {
     "inscriptos_min": 40,
     "derivacion_pct_min": 15
-  }
+  },
+  "solo_leads_nuevos": true
 }

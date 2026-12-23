@@ -541,6 +541,7 @@ function drawCalendar(k) {
   const pie = planes.length ? `<div class="panel-foot"><b>Planificados:</b> los nombres son provisorios y las fechas pueden cambiar
       cuando confirmen los oradores. Sus métricas aparecen cuando abra la inscripción de cada uno.
       ${metas.length ? `<br><b>Objetivo de cada evento:</b> ${esc(metas.join(' / '))}.` : ''}
+      ${planes.every(c => c.solo_leads_nuevos) ? '<br><b>Solo para leads nuevos:</b> el objetivo es que no se anoten clientes Boxer.' : ''}
       ${faltan.length ? `<br><b>${esc(faltan.join(', '))}:</b> ${PEND}` : ''}</div>` : '';
 
   document.getElementById('body').innerHTML = `

@@ -7,7 +7,7 @@
     "2027-01-14"
   ],
   "hora": "13:00",
-  "expositor": null,
+  "expositor": "Diego Abanto y Nahuel Salomón",
   "planificado": {
     "cargado": "2026-12-23",
     "apertura_prevista": "2027-01-04",
@@ -20,5 +20,6 @@
   "objetivos": {
     "inscriptos_min": 40,
     "derivacion_pct_min": 15
-  }
+  },
+  "solo_leads_nuevos": true
 }

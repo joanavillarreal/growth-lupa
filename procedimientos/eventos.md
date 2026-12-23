@@ -64,6 +64,12 @@ Cuando Vent avisa que uno se abre, es un alta normal (pasos de arriba): el `dash
 desde la plantilla, sin `planificado`. Si cambió el slug provisorio, se renombra la carpeta para que
 no quede duplicado. Hasta ese aviso no se mide, aunque haya pasado la apertura prevista.
 
+**Los siete del Q1 2027 son solo para leads nuevos** (Joana, 23/12/2026, vía Vent): el objetivo es
+que no se anoten clientes Boxer. Llevan `"solo_leads_nuevos": true` en su `dashboard.json`, que se
+conserva al rehacerlo en el alta. Al medirlos, mostrar **aparte cuántos clientes se anotaron**.
+PENDIENTE (avisa Vent, no resolverlo): si un no cliente que ya estaba en el CRM cuenta para el
+objetivo de más de 40. Preguntarlo al dar de alta el primero si todavía no llegó.
+
 ## Cierre de un evento
 
 Vent lo pide cuando terminó el ciclo de mensajes y llamados y va a escribir el post-mortem.

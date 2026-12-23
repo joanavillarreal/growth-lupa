@@ -31,7 +31,8 @@ Un evento **planificado** (desde el 23/12/2026, los del Q1 2027) lleva `"planifi
 {"cargado", "apertura_prevista", "pendientes": [...]}` y **no lleva `stats`**: va solo en el
 calendario y en la lista del trimestre, como «Planificado · Inscripción sin abrir», sin pestaña ni
 métricas (no se muestran ceros). `expositor: null` se ve como PENDIENTE. Tampoco está en
-`cursos/eventos.yaml`, así que no se monitorea. Cuando Vent avisa que abre, se da de alta
+`cursos/eventos.yaml`, así que no se monitorea. `"solo_leads_nuevos": true` agrega al pie de la
+lista que no es para clientes Boxer. Cuando Vent avisa que abre, se da de alta
 (`procedimientos/eventos.md`) y se quita `planificado`.
 
 ## Cómo está organizado
