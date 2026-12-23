@@ -1,18 +1,18 @@
 {
-  "id": "2027-02-webinar-yamil",
+  "id": "2027-03-webinar-yamil",
   "titulo": "Webinar de Yamil (tema PENDIENTE)",
   "nombre_corto": "Webinar de Yamil",
   "color": "amarillo",
   "tag": "WEBINAR",
   "kind": "webinar",
   "fechas": [
-    "2027-02-25"
+    "2027-03-04"
   ],
   "hora": "13:00",
   "expositor": "Yamil Di Nocco",
   "planificado": {
     "cargado": "2026-12-23",
-    "apertura_prevista": "2027-02-11",
+    "apertura_prevista": "2027-02-18",
     "pendientes": [
       "Planilla",
       "origen en Bitrix",
