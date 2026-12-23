@@ -58,13 +58,15 @@ y push. Mi respuesta a Vent es el **último mensaje de la sesión**; si el pedid
 Vent puede pasar eventos que todavía no tienen planilla, origen ni campaña, solo para que se vean en
 el calendario. Se crea `cursos/eventos/<slug>/dashboard.json` con `planificado` y sin `stats` (ver
 `cursos/panel/README.md`) y **no se suman a `cursos/eventos.yaml`**: ahí empezaría el monitoreo.
-Los siete del Q1 2027 se cargaron así el 23/12/2026.
+Los del Q1 2027 se cargaron así el 23/12/2026: quedan seis. «IA Nivel 3» está con `"oculto": true`
+porque de momento no se da (Joana, vía Vent, el mismo día). En su lugar, IA avanzada con Claude se
+da dos veces en el trimestre: la del 14/01 y otra con fecha PENDIENTE, que se carga cuando avise Vent.
 
 Cuando Vent avisa que uno se abre, es un alta normal (pasos de arriba): el `dashboard.json` se rehace
 desde la plantilla, sin `planificado`. Si cambió el slug provisorio, se renombra la carpeta para que
 no quede duplicado. Hasta ese aviso no se mide, aunque haya pasado la apertura prevista.
 
-**Los siete del Q1 2027 son solo para leads nuevos** (Joana, 23/12/2026, vía Vent): el objetivo es
+**Los del Q1 2027 son solo para leads nuevos** (Joana, 23/12/2026, vía Vent): el objetivo es
 que no se anoten clientes Boxer. Llevan `"solo_leads_nuevos": true` en su `dashboard.json`, que se
 conserva al rehacerlo en el alta. Al medirlos, mostrar **aparte cuántos clientes se anotaron**.
 PENDIENTE (avisa Vent, no resolverlo): si un no cliente que ya estaba en el CRM cuenta para el
