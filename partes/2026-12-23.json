@@ -513,6 +513,17 @@
         ]
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "08:00",
+      "resumen": "",
+      "error": "No apareció ninguna herramienta que termine en __getAnalyticsDataByMetrics después de 3 búsquedas (10:50, ~10:57 y ~11:00 UTC). El servidor MCP-Metricool rechazó la reconexión con la sesión guardada: pide volver a autorizar el conector. Cargaron: MCP-Meta, Slack, Google-Sheets, claude-artifacts. Panel de redes sin republicar.",
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {},
+      "para": []
     }
   },
   "preparacion": {
