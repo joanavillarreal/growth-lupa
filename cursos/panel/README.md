@@ -27,11 +27,19 @@ Un evento que se suspendió lleva `"suspendido": {"cerrado": "AAAA-MM-DD", "moti
 el panel muestra un cartel arriba, la asistencia como «no se hizo» y en el calendario
 «Suspendido · no se hizo» (desde el 25/11/2026, «Decidí mejor con IA»).
 
+Un evento **planificado** (desde el 23/12/2026, los del Q1 2027) lleva `"planificado":
+{"cargado", "apertura_prevista", "pendientes": [...]}` y **no lleva `stats`**: va solo en el
+calendario y en la lista del trimestre, como «Planificado · Inscripción sin abrir», sin pestaña ni
+métricas (no se muestran ceros). `expositor: null` se ve como PENDIENTE. Tampoco está en
+`cursos/eventos.yaml`, así que no se monitorea. Cuando Vent avisa que abre, se da de alta
+(`procedimientos/eventos.md`) y se quita `planificado`.
+
 ## Cómo está organizado
 
 - **A la izquierda, los trimestres** (Q4 2026, Q3 2026…), del más nuevo al más viejo.
   Cada evento cae en el trimestre de su primera fecha. El trimestre en curso aparece
-  siempre, aunque todavía no tenga eventos, y el panel abre ahí.
+  siempre, aunque todavía no tenga eventos, y el panel abre ahí (según la fecha del día),
+  aunque ya haya eventos cargados en trimestres que siguen.
 - **Dentro de cada trimestre, pestañas:** primero **Calendario** y después una por evento,
   en orden de fecha. La pestaña de un evento muestra sus métricas según su `kind`.
 - **El Calendario** dibuja los tres meses del trimestre y, abajo, la lista de lo que hay

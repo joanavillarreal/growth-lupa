@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-curso-ia-nivel-1",
+  "titulo": "IA Nivel 1: Arrancar",
+  "tag": "CURSO",
+  "kind": "curso",
+  "fechas": [
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02"
+  ],
+  "hora": "19:00",
+  "expositor": "Joana Villarreal y Yamila Sampedro (a confirmar)",
+  "planificado": {
+    "cargado": "2026-12-23",
+    "apertura_prevista": "2027-01-07",
+    "pendientes": [
+      "Planilla",
+      "origen en Bitrix",
+      "campañas de Meta"
+    ]
+  },
+  "objetivos": {
+    "inscriptos_min": 40,
+    "derivacion_pct_min": 15
+  }
+}

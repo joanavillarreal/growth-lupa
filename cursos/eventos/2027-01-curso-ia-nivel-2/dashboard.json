@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-curso-ia-nivel-2",
+  "titulo": "IA Nivel 2: Usarla con tu negocio",
+  "tag": "CURSO",
+  "kind": "curso",
+  "fechas": [
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04"
+  ],
+  "hora": "19:00",
+  "expositor": "Joana Villarreal y Yamila Sampedro (a confirmar)",
+  "planificado": {
+    "cargado": "2026-12-23",
+    "apertura_prevista": "2027-01-07",
+    "pendientes": [
+      "Planilla",
+      "origen en Bitrix",
+      "campañas de Meta"
+    ]
+  },
+  "objetivos": {
+    "inscriptos_min": 40,
+    "derivacion_pct_min": 15
+  }
+}

@@ -350,6 +350,10 @@
   .susp h3 { color: #a8311f; }
   .cal-chip.susp { text-decoration: line-through; }
   .estado.susp { color: #a8311f; font-weight: 600; }
+  /* Planificado: todavía sin inscripción abierta. Va solo en el calendario y en la lista. */
+  .cal-chip.plan { cursor: default; background: none; box-shadow: inset 0 0 0 1px currentColor; }
+  .agenda tbody tr.plan { cursor: default; }
+  .estado small { display: block; font-size: 10.5px; color: var(--ink-3); margin-top: 2px; }
   .wtable td.n, .wtable th.n { text-align: right; font-variant-numeric: tabular-nums; }
   .wtable tr.tot td { font-weight: 600; border-top: 1.5px solid var(--rule); }
   .pend { color: var(--ink-3); font-style: italic; }
@@ -437,7 +441,8 @@ const ITEMS = courses.flatMap(c => [
   ...(c.agenda || []).map(a => ({ fecha: a.fecha, hora: a.hora || '', ev: c, hito: true, que: a.que || '' }))
 ]).sort((a, b) => (a.fecha + a.hora).localeCompare(b.fecha + b.hora));
 
-let activeQ = quarters[0];
+// Abre siempre en el trimestre en curso, aunque ya haya eventos cargados en los que siguen.
+let activeQ = qKey(HOY);
 let activeTab = 'cal';   // 'cal' o el id del evento
 
 function drawRail() {
@@ -449,7 +454,7 @@ function drawRail() {
     return `
     <button class="course-btn" aria-current="${k === activeQ}" data-q="${k}">
       <span class="cb-title">${qName(k)}${actual ? ' <span class="tag charla" style="margin-left:5px">En curso</span>' : ''}</span>
-      <span class="cb-meta">${rango} · ${evs.length ? evs.length + ' evento' + (evs.length === 1 ? '' : 's') : 'sin eventos'}</span>
+      <span class="cb-meta">${rango} · ${evs.length ? evs.length + ' evento' + (evs.length === 1 ? '' : 's') + (evs.every(c => c.planificado) ? ' planificado' + (evs.length === 1 ? '' : 's') : '') : 'sin eventos'}</span>
     </button>`;
   }).join('');
   document.querySelectorAll('#rail .course-btn').forEach(b =>
@@ -457,7 +462,7 @@ function drawRail() {
 }
 
 function drawTabs() {
-  const evs = eventsOf(activeQ);
+  const evs = eventsOf(activeQ).filter(c => !c.planificado);   // sin métricas: no llevan pestaña
   const tab = (id, html) => `<button class="tab-btn" role="tab" data-t="${esc(id)}"
     aria-selected="${id === activeTab}" tabindex="${id === activeTab ? 0 : -1}">${html}</button>`;
   const host = document.getElementById('tabs');
@@ -478,6 +483,11 @@ function drawTabs() {
 
 function estadoDe(fecha, ev) {
   if (ev && ev.suspendido) return '<span class="estado susp">Suspendido · no se hizo</span>';
+  if (ev && ev.planificado) {
+    const ap = ev.planificado.apertura_prevista;
+    return `<span class="estado"><span class="status wait">Planificado</span>
+      <small>Inscripción sin abrir${ap ? ' · prevista ' + shortDate(ap) : ''}</small></span>`;
+  }
   if (fecha < HOY) return '<span class="estado">Pasó</span>';
   if (fecha === HOY) return '<span class="estado soon">Hoy</span>';
   const dias = Math.round((new Date(fecha + 'T00:00:00') - new Date(HOY + 'T00:00:00')) / 86400000);
@@ -493,7 +503,9 @@ function drawCalendar(k) {
   // En la celda va un texto corto; el detalle queda en el tooltip y en la lista de abajo.
   const corto = it => it.hito ? it.que
     : it.que ? it.que.replace('Clase ', 'Cl. ').replace('Grupo ', 'G') : (it.hora ? it.hora.replace(':00', ' h') : ({ webinar: 'Web', curso: 'Curso', charla: 'Charla' })[it.ev.kind] || it.ev.tag);
-  const chip = it => `<button class="cal-chip ${it.hito ? 'hito' : it.ev.kind}${it.fecha < HOY ? ' past' : ''}${it.ev.suspendido ? ' susp' : ''}"
+  const chip = it => it.ev.planificado
+    ? `<span class="cal-chip plan ${it.ev.kind}" title="${esc((it.hora ? it.hora + ' · ' : '') + label(it) + ' (planificado)')}">${esc(corto(it))}</span>`
+    : `<button class="cal-chip ${it.hito ? 'hito' : it.ev.kind}${it.fecha < HOY ? ' past' : ''}${it.ev.suspendido ? ' susp' : ''}"
     data-ev="${esc(it.ev.id)}" title="${esc((it.hora ? it.hora + ' · ' : '') + label(it) + (it.hito ? ' (' + it.ev.titulo + ')' : ''))}">${esc(corto(it))}</button>`;
 
   const months = qMonths(k).map(({ y, m }) => {
@@ -513,14 +525,23 @@ function drawCalendar(k) {
   }).join('');
 
   const rows = items.map(it => `
-    <tr class="${it.fecha < HOY ? 'past' : ''}" data-ev="${esc(it.ev.id)}">
+    <tr class="${it.ev.planificado ? 'plan' : it.fecha < HOY ? 'past' : ''}"${it.ev.planificado ? '' : ` data-ev="${esc(it.ev.id)}"`}>
       <td class="when">${new Date(it.fecha + 'T00:00:00').toLocaleDateString('es-AR', { weekday: 'short', day: 'numeric', month: 'short' })}</td>
       <td>${esc(it.hora) || '—'}</td>
       <td><span class="tag ${it.ev.tag.toLowerCase()}">${esc(it.ev.tag)}</span></td>
       <td class="who">${esc(it.ev.titulo)}${it.que ? ` <span style="color:var(--ink-3);font-weight:400">· ${esc(it.que)}</span>` : ''}</td>
-      <td>${esc(it.ev.expositor) || '—'}</td>
+      <td>${it.ev.planificado && !it.ev.expositor ? PEND : esc(it.ev.expositor) || '—'}</td>
       <td>${estadoDe(it.fecha, it.ev)}</td>
     </tr>`).join('');
+
+  const planes = eventsOf(k).filter(c => c.planificado);
+  const metas = [...new Set(planes.filter(c => c.objetivos).map(c =>
+    `más de ${c.objetivos.inscriptos_min} inscriptos y más del ${c.objetivos.derivacion_pct_min}% de los inscriptos derivados a ventas`))];
+  const faltan = [...new Set(planes.flatMap(c => c.planificado.pendientes || []))];
+  const pie = planes.length ? `<div class="panel-foot"><b>Planificados:</b> los nombres son provisorios y las fechas pueden cambiar
+      cuando confirmen los oradores. Sus métricas aparecen cuando abra la inscripción de cada uno.
+      ${metas.length ? `<br><b>Objetivo de cada evento:</b> ${esc(metas.join(' / '))}.` : ''}
+      ${faltan.length ? `<br><b>${esc(faltan.join(', '))}:</b> ${PEND}` : ''}</div>` : '';
 
   document.getElementById('body').innerHTML = `
     <h2 class="band">Calendario del trimestre</h2>
@@ -529,7 +550,7 @@ function drawCalendar(k) {
     <section class="panel">
       ${items.length ? `<div class="twrap"><table class="agenda">
         <thead><tr><th>Fecha</th><th>Hora</th><th>Tipo</th><th>Evento</th><th>Responsable</th><th>Estado</th></tr></thead>
-        <tbody>${rows}</tbody></table></div>`
+        <tbody>${rows}</tbody></table></div>${pie}`
       : `<div class="empty">Todavía no hay nada con fecha en ${qName(k)}.<br>
           Un evento aparece acá en cuanto tiene su <code style="font-family:var(--font-mono)">dashboard.json</code> con fecha.</div>`}
     </section>`;
@@ -1326,7 +1347,7 @@ function drawEvent(c) {
 
 function go(k, tab) {
   activeQ = k;
-  const c = tab === 'cal' ? null : courses.find(x => x.id === tab);
+  const c = tab === 'cal' ? null : courses.find(x => x.id === tab && !x.planificado);
   activeTab = c ? c.id : 'cal';
   const tag = document.getElementById('title-tag');
   if (c) {

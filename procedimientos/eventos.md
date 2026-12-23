@@ -53,6 +53,17 @@ y push. Mi respuesta a Vent es el **último mensaje de la sesión**; si el pedid
    al monitoreo diario (`que_toca_hoy.py` lo ve en `eventos_abiertos`).
 7. Responder a Vent: qué quedó cargado, qué verifiqué, qué falta y el link del panel.
 
+### Eventos planificados (todavía sin inscripción abierta)
+
+Vent puede pasar eventos que todavía no tienen planilla, origen ni campaña, solo para que se vean en
+el calendario. Se crea `cursos/eventos/<slug>/dashboard.json` con `planificado` y sin `stats` (ver
+`cursos/panel/README.md`) y **no se suman a `cursos/eventos.yaml`**: ahí empezaría el monitoreo.
+Los siete del Q1 2027 se cargaron así el 23/12/2026.
+
+Cuando Vent avisa que uno se abre, es un alta normal (pasos de arriba): el `dashboard.json` se rehace
+desde la plantilla, sin `planificado`. Si cambió el slug provisorio, se renombra la carpeta para que
+no quede duplicado. Hasta ese aviso no se mide, aunque haya pasado la apertura prevista.
+
 ## Cierre de un evento
 
 Vent lo pide cuando terminó el ciclo de mensajes y llamados y va a escribir el post-mortem.

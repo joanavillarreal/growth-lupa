@@ -1,0 +1,24 @@
+{
+  "id": "2027-01-webinar-ia-avanzada",
+  "titulo": "IA avanzada con Claude (2ª edición)",
+  "tag": "WEBINAR",
+  "kind": "webinar",
+  "fechas": [
+    "2027-01-14"
+  ],
+  "hora": "13:00",
+  "expositor": null,
+  "planificado": {
+    "cargado": "2026-12-23",
+    "apertura_prevista": "2027-01-04",
+    "pendientes": [
+      "Planilla",
+      "origen en Bitrix",
+      "campañas de Meta"
+    ]
+  },
+  "objetivos": {
+    "inscriptos_min": 40,
+    "derivacion_pct_min": 15
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2027-02-webinar-santi",
+  "titulo": "Webinar de Santi (tema PENDIENTE)",
+  "tag": "WEBINAR",
+  "kind": "webinar",
+  "fechas": [
+    "2027-02-11"
+  ],
+  "hora": "13:00",
+  "expositor": "Santiago Iaquinta",
+  "planificado": {
+    "cargado": "2026-12-23",
+    "apertura_prevista": "2027-01-28",
+    "pendientes": [
+      "Planilla",
+      "origen en Bitrix",
+      "campañas de Meta"
+    ]
+  },
+  "objetivos": {
+    "inscriptos_min": 40,
+    "derivacion_pct_min": 15
+  }
+}

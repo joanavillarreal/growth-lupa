@@ -14,7 +14,8 @@ datos del panel viven en el repo de Lupa.
 
 El panel agrupa los eventos por trimestre (según su primera fecha) y abre en
 el calendario del trimestre en curso. Un evento con `"oculto": true` en su
-dashboard.json no entra.
+dashboard.json no entra. Uno con `"planificado": {...}` va solo en el calendario y en la
+lista, sin métricas (por eso no lleva `stats`).
 """
 
 import json
@@ -40,7 +41,7 @@ def cargar_eventos():
         if evento.pop("oculto", False):
             continue
         faltan = [c for c in ("id", "titulo", "tag", "kind", "fechas", "stats")
-                  if c not in evento]
+                  if c not in evento and not (c == "stats" and evento.get("planificado"))]
         if faltan:
             sys.exit(f"{archivo.relative_to(RAIZ)}: faltan campos {faltan}")
         eventos.append(evento)
@@ -62,6 +63,9 @@ def main():
 
     print(f"{SALIDA.relative_to(RAIZ)} · {SALIDA.stat().st_size / 1024:.1f} KB")
     for e in eventos:
+        if e.get("planificado"):
+            print(f"  {e['fechas'][0]}  {e['titulo'][:46]:46}  planificado")
+            continue
         inscriptos = e["stats"].get("total", 0)
         print(f"  {e['fechas'][0]}  {e['titulo'][:46]:46}  {inscriptos:>4} inscriptos")
 
