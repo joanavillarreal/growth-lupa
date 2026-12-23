@@ -45,6 +45,7 @@ y push. Mi respuesta a Vent es el **último mensaje de la sesión**; si el pedid
 3. Copiar `cursos/eventos/_plantilla/dashboard.json` a `cursos/eventos/<slug>/dashboard.json`
    y completarlo con los datos del pedido: `id` = slug, contadores en cero, `inversion_total`
    `null` (no 0) hasta que Meta tenga gasto, `objetivos` y `descripcion` como en la plantilla.
+   `nombre_corto` es el que se lee en el calendario: si Vent no lo pasa, sale del título.
    El `kind` decide la pantalla del panel y no se cambia después.
 4. Si la inscripción ya está abierta, medirlo como en `procedimientos/cursos.md` (pasos 1 a 4)
    para que el panel arranque con datos reales.

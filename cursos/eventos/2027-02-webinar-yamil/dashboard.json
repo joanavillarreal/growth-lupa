@@ -1,6 +1,8 @@
 {
   "id": "2027-02-webinar-yamil",
   "titulo": "Webinar de Yamil (tema PENDIENTE)",
+  "nombre_corto": "Webinar de Yamil",
+  "color": "amarillo",
   "tag": "WEBINAR",
   "kind": "webinar",
   "fechas": [

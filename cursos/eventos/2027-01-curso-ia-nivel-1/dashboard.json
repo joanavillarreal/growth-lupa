@@ -1,6 +1,8 @@
 {
   "id": "2027-01-curso-ia-nivel-1",
   "titulo": "IA Nivel 1: Arrancar",
+  "nombre_corto": "Nivel 1",
+  "color": "azul",
   "tag": "CURSO",
   "kind": "curso",
   "fechas": [

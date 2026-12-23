@@ -1,6 +1,7 @@
 {
   "id": "slug-del-evento",
   "titulo": "Webinar: [nombre]",
+  "nombre_corto": "[nombre corto]",
   "tag": "WEBINAR",
   "kind": "webinar",
   "fechas": [

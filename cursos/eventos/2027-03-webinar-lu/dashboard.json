@@ -1,6 +1,8 @@
 {
   "id": "2027-03-webinar-lu",
   "titulo": "Webinar de Lu (tema PENDIENTE)",
+  "nombre_corto": "Webinar de Lu",
+  "color": "amarillo",
   "tag": "WEBINAR",
   "kind": "webinar",
   "fechas": [

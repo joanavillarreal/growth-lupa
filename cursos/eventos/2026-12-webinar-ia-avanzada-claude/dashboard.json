@@ -1,6 +1,8 @@
 {
   "id": "2026-12-webinar-ia-avanzada-claude",
   "titulo": "Webinar: Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude",
+  "nombre_corto": "IA avanzada",
+  "color": "naranja",
   "tag": "WEBINAR",
   "kind": "webinar",
   "fechas": [

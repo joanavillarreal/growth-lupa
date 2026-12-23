@@ -1,6 +1,8 @@
 {
   "id": "2027-01-curso-ia-nivel-2",
   "titulo": "IA Nivel 2: Usarla con tu negocio",
+  "nombre_corto": "Nivel 2",
+  "color": "marino",
   "tag": "CURSO",
   "kind": "curso",
   "fechas": [

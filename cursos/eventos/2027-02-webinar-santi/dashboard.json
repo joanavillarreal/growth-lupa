@@ -1,6 +1,8 @@
 {
   "id": "2027-02-webinar-santi",
   "titulo": "Webinar de Santi (tema PENDIENTE)",
+  "nombre_corto": "Webinar de Santi",
+  "color": "amarillo",
   "tag": "WEBINAR",
   "kind": "webinar",
   "fechas": [

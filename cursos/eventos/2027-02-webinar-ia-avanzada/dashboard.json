@@ -1,6 +1,8 @@
 {
   "id": "2027-02-webinar-ia-avanzada",
   "titulo": "IA avanzada con Claude · Febrero",
+  "nombre_corto": "IA avanzada",
+  "color": "naranja",
   "tag": "WEBINAR",
   "kind": "webinar",
   "fechas": [

@@ -43,9 +43,14 @@ lista que no es para clientes Boxer. Cuando Vent avisa que abre, se da de alta
   aunque ya haya eventos cargados en trimestres que siguen.
 - **Dentro de cada trimestre, pestañas:** primero **Calendario** y después una por evento,
   en orden de fecha. La pestaña de un evento muestra sus métricas según su `kind`.
-- **El Calendario** dibuja los tres meses del trimestre y, abajo, la lista de lo que hay
-  con fecha, hora, tipo, evento, responsable (el `expositor`) y estado (pasó, hoy, faltan N días). Entra cada fecha de `fechas` (en un curso,
-  una por clase) y cada hito de `agenda`. Tocando cualquiera se abre la pestaña del evento.
+- **El Calendario** muestra **un mes por vez** (Joana, 23/12/2026), a todo el ancho. Las flechas
+  pasan de mes y también de trimestre; abre en el mes en curso o, en otro trimestre, en su primer mes.
+  El día con evento va entero del color del evento, con `nombre_corto`, la clase, el grupo o el tipo, y
+  la hora. Lo que ya pasó va en tono claro, lo planificado con borde punteado y lo suspendido tachado.
+  En el celular no se ven sábado y domingo si ese mes no tienen nada.
+- **Abajo, la lista** del trimestre entero: fecha, hora, tipo, evento, responsable (el `expositor`)
+  y estado (pasó, hoy, faltan N días). Entra cada fecha de `fechas` (en un curso, una por clase) y
+  cada hito de `agenda`. Tocando un evento se abre su pestaña; si es planificado, se marca su fila.
 
 > Republicar cambia lo que ve toda la organización al instante. Lupa lo republica en su
 > corrida diaria solo si hay algún evento abierto y los números salieron de la planilla, de
@@ -94,6 +99,8 @@ pantalla de siempre.
 |---|---|
 | `id` | Identificador del evento, igual al slug de la carpeta |
 | `titulo` | Cómo aparece en el panel |
+| `nombre_corto` | El nombre que entra en el día del calendario (hasta unas tres palabras). Si falta, usa `titulo` |
+| `color` | Opcional. Color del evento en el calendario: `azul`, `marino`, `naranja`, `amarillo`, `petroleo`. Si falta, el de su `kind` |
 | `tag`, `kind` | Los de la tabla de arriba |
 | `fechas` | Lista `["aaaa-mm-dd"]`. Un curso lleva una fecha por clase |
 | `hora` | Solo para eventos que todavía no pasaron (se muestra en el preaviso) |

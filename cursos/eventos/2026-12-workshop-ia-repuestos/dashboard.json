@@ -1,6 +1,7 @@
 {
   "id": "2026-12-workshop-ia-repuestos",
   "titulo": "Workshop de IA para Casas de Repuestos",
+  "nombre_corto": "Workshop IA",
   "tag": "WORKSHOP",
   "kind": "workshop",
   "fechas": [

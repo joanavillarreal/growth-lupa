@@ -1,6 +1,8 @@
 {
   "id": "2026-12-webinar-cuenta-corriente-ia",
   "titulo": "Webinar: ¿Quién te debe y a quién cobrarle primero? La cuenta corriente con IA",
+  "nombre_corto": "Cuenta corriente con IA",
+  "color": "petroleo",
   "tag": "WEBINAR",
   "kind": "webinar",
   "fechas": [
