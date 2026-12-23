@@ -1,0 +1,82 @@
+{
+  "corrida": "2026-12-23",
+  "datos_hasta": "2026-12-22",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 779219.97,
+      "gasto_total": 779219.97,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 779219.97,
+      "gasto_total": 779219.97,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 54536.25,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-16": 5,
+      "2026-12-17": 11,
+      "2026-12-18": 9,
+      "2026-12-19": 7,
+      "2026-12-20": 7,
+      "2026-12-21": 8,
+      "2026-12-22": 4
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-16": 4,
+        "2026-12-17": 12,
+        "2026-12-18": 5,
+        "2026-12-19": 6,
+        "2026-12-20": 6,
+        "2026-12-21": 13,
+        "2026-12-22": 2
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-16": 1,
+      "2026-12-17": 0,
+      "2026-12-18": 1,
+      "2026-12-19": 1,
+      "2026-12-20": 0,
+      "2026-12-21": 1,
+      "2026-12-22": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G3:cpl:120252699641360427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120252699641360427",
+      "entidad": "JY | Conversiones",
+      "titulo": "JY | Conversiones: el costo por resultado sube hace 1 dia",
+      "detalle": "De 3.996 a 9.971 ARS de un dia para el otro. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-23"
+    }
+  ],
+  "se_mandan": [
+    "G3:cpl:120252699641360427"
+  ],
+  "silenciadas": [],
+  "resueltas": [
+    "G2:120252699641370427",
+    "G2:120255961614500427",
+    "G3:cpl:120255330571790427",
+    "G3:cpl:120255364860950427",
+    "G3:ctr:120252699394250427"
+  ]
+}

@@ -63,6 +63,61 @@
         ]
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:57",
+      "resumen": "Datos de Meta al 22/12 validados (cuadran). Guardia: 1 alerta (CPR de JY | Conversiones sube de 3.996 a 9.971 ARS), no se envía; 5 resueltas. Gasto de ayer 54.536 ARS. Conciliación 22/12: Meta 4, CRM 2, Slack 1, falta 1. Workshop IA pausado el 22/12. Panel Meta Ads actualizado.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "1 alerta que aplica (no enviada)",
+        "alertas_no_enviadas": [
+          "G3:cpl:120252699641360427"
+        ],
+        "silenciadas": [],
+        "resueltas": [
+          "G2:120252699641370427",
+          "G2:120255961614500427",
+          "G3:cpl:120255330571790427",
+          "G3:cpl:120255364860950427",
+          "G3:ctr:120252699394250427"
+        ],
+        "gasto_ayer_ars": 54536,
+        "conciliacion": {
+          "fecha": "2026-12-22",
+          "meta": 4,
+          "crm": 2,
+          "slack": 1,
+          "faltan": 1
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)",
+          "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812"
+        ],
+        "campanas_nuevas": [],
+        "cambios_cuenta": "4 cambios nuevos del registro de actividad (22/12: Workshop IA pausado por Joana — campaña, conjunto 1 y 2 anuncios)",
+        "panel": {
+          "cpl_real_ars": 4526,
+          "meta_crm": "99%",
+          "derivacion": "13.2%",
+          "campanas_activas": 9,
+          "anuncios_activos": 41,
+          "presupuesto_diario_ars": 68300
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
