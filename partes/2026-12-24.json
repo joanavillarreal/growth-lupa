@@ -14,6 +14,62 @@
       "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
       "datos": {},
       "para": []
+    },
+    "meta": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "",
+      "error": "meta/scripts/traer_prospectos.py: crm.status.list → Bitrix devolvió 403 FEATURE_NOT_AVAILABLE_ON_CURRENT_PLAN ('Feature is not available on the current plan.'). Sin CRM no corren la guardia ni el panel; Panel Meta Ads no republicado (queda el de ayer). No se pidieron los datos de Meta del día.",
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {},
+      "para": []
+    },
+    "inversion": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "",
+      "error": "run.py inversion rango: crm.item.list (SPA 1052) → Bitrix devolvió 403 FEATURE_NOT_AVAILABLE_ON_CURRENT_PLAN ('Feature is not available on the current plan.'). No se cargó nada en el SPA.",
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": null,
+      "datos": {},
+      "para": []
+    },
+    "cursos": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "",
+      "error": "cursos/scripts/bitrix.py origen: crm.lead.list → Bitrix devolvió 403 FEATURE_NOT_AVAILABLE_ON_CURRENT_PLAN ('Feature is not available on the current plan.'). Los 4 eventos abiertos tienen source_id: ninguno se pudo medir; Cursos en Vivo no republicado.",
+      "herramientas": [
+        "mcp__Google-Sheets__get_values",
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": "https://claude.ai/artifact/7Vh4FWB6jmE8asFYec5w6A",
+      "datos": {},
+      "para": []
+    },
+    "lead_magnet": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "",
+      "error": "leadmagnet/tablero.py: HTTP 403 de Bitrix (Bitrix devolvió 403 FEATURE_NOT_AVAILABLE_ON_CURRENT_PLAN ('Feature is not available on the current plan.')). Tablero no republicado.",
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/779bS3z1LbyxgviD6Ug12K",
+      "datos": {},
+      "para": []
     }
   },
   "preparacion": {
