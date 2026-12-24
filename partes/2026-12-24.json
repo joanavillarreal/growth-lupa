@@ -1,7 +1,21 @@
 {
   "fecha": "2026-12-24",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "",
+      "error": "run.py ingest: Bitrix devolvió 403 FEATURE_NOT_AVAILABLE_ON_CURRENT_PLAN ('Feature is not available on the current plan.') en crm.deal.list (reintentado tras 1 min; crm.lead.list y crm.item.list del SPA 1052 devuelven lo mismo). Sin foto del CRM de hoy: Monitor de Growth no republicado (queda el de ayer) y alarma no calculada con datos nuevos.",
+      "herramientas": [
+        "(ninguna: Bitrix por BITRIX_WEBHOOK_URL)"
+      ],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {},
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
