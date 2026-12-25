@@ -1,7 +1,25 @@
 {
   "fecha": "2026-12-25",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "07:52",
+      "resumen": "",
+      "error": "run.py ingest: Bitrix devolvió FEATURE_NOT_AVAILABLE_ON_CURRENT_PLAN ('Feature is not available on the current plan.') en crm.deal.list (reintentado tras 1 min, mismo error). Sin foto del CRM de hoy: no se corre la alarma ni se republica el Monitor (queda el del 23/12).",
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "alarma": null,
+        "hallazgos": [],
+        "alertas": [],
+        "metricas": {},
+        "monitor": "no republicado: queda el del 23/12 (última foto del CRM)"
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
