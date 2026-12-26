@@ -1,0 +1,98 @@
+{
+  "slug": "2026-12-webinar-cuenta-corriente-ia",
+  "nombre": "Webinar: ¿Quién te debe y a quién cobrarle primero? La cuenta corriente con IA",
+  "estado": "inscripcion_abierta",
+  "fecha": "2026-12-26",
+  "evento": [
+    "2026-12-28"
+  ],
+  "stats": {
+    "total": 9,
+    "clientes_si": 2,
+    "clientes_no": 7,
+    "asistentes": 0,
+    "meta_leads": 7,
+    "derivaciones": 0,
+    "cierres": 0,
+    "leads_prospecto": 6,
+    "leads_negociacion": 2,
+    "prospectos_abiertos": 6
+  },
+  "inversion_total": 38902.59,
+  "inversion_detalle": [
+    {
+      "id": "120255731146230427",
+      "nombre": "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812",
+      "gasto": 38902.59
+    }
+  ],
+  "signups_por_dia": [
+    {
+      "fecha": "2026-12-21",
+      "nuevos": 2,
+      "acumulado": 2
+    },
+    {
+      "fecha": "2026-12-22",
+      "nuevos": 4,
+      "acumulado": 6
+    },
+    {
+      "fecha": "2026-12-23",
+      "nuevos": 3,
+      "acumulado": 9
+    }
+  ],
+  "etapas_crm": [
+    {
+      "nombre": "Webinars",
+      "n": 6
+    }
+  ],
+  "composicion": {
+    "estado_crm": {
+      "Nuevo — creado en CRM": 6,
+      "Existente — reactivación": 1,
+      "Cliente Boxer": 2
+    },
+    "tipo_bitrix": {
+      "Prospecto": 6,
+      "Negociación": 2,
+      "Negociación cerrada": 1
+    },
+    "fuente": {
+      "Meta": 7,
+      "ClickUp": 2
+    },
+    "asistentes_por_estado_crm": {}
+  },
+  "bitrix": {
+    "prospectos": 6,
+    "negociaciones": 0,
+    "derivaciones": 0,
+    "prospectos_abiertos": 6,
+    "cierres": 0
+  },
+  "ritmo": {
+    "objetivo": "más de 40",
+    "dias_corridos": 6,
+    "faltan_dias": 2,
+    "por_dia": 1.5,
+    "faltan_inscriptos": 32,
+    "necesario_por_dia": 16.0
+  },
+  "alertas": [
+    "ritmo de inscripción bajo: 9 inscriptos a 2 días (menos de la mitad del objetivo de más de 40)"
+  ],
+  "filas_prueba_excluidas": 1,
+  "cambios": [
+    "total: 7 → 9",
+    "clientes_si: 1 → 2",
+    "clientes_no: 6 → 7",
+    "leads_prospecto: 5 → 6",
+    "prospectos_abiertos: 5 → 6",
+    "inversion_total: 15726.75 → 38902.59",
+    "signups_por_dia: actualizado",
+    "etapas_crm: actualizado"
+  ]
+}
