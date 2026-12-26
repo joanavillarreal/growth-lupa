@@ -64,6 +64,62 @@
         "monitor": "republicado (versión 1798282441-2582)"
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:58",
+      "resumen": "Datos de Meta al 25/12 validados (cuadran). Guardia: 6 alertas que aplican (5 nuevas, 1 ya avisada), no se envían. Gasto de ayer 73.016 ARS. Conciliación 25/12: Meta 4, CRM 2, Slack 0, faltan 2. Panel Meta Ads actualizado.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "6 alertas que aplican (no enviadas)",
+        "alertas_no_enviadas": [
+          "G2:120255961614530427",
+          "G2:120255770084550427",
+          "G2:120252699641370427",
+          "G3:cpl:120255731146230427",
+          "G3:cpl:120255364860950427",
+          "G3:cpl:120252699641360427"
+        ],
+        "silenciadas": [
+          "G3:cpl:120252699641360427"
+        ],
+        "resueltas": [],
+        "gasto_ayer_ars": 73016,
+        "conciliacion": {
+          "fecha": "2026-12-25",
+          "meta": 4,
+          "crm": 2,
+          "slack": 0,
+          "faltan": 2
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)",
+          "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812"
+        ],
+        "cambios_cuenta": "2 cambios nuevos del registro de actividad (23/12: Joana activó 'Frio formularios - LAL envio y apertura + intereses' y subió el presupuesto de 'Frio repuesteras - LAL CRM + intereses' de 4.000 a 8.000 ARS/día)",
+        "panel": {
+          "cpl_real_ars": 4631,
+          "meta_crm": "98%",
+          "derivacion": "12.8%",
+          "campanas_activas": 9,
+          "anuncios_activos": 44,
+          "presupuesto_diario_ars": 76300
+        },
+        "nota": "Datos al 25/12; el 24 y 25/12 el análisis falló por Bitrix 403, hoy Bitrix respondió."
+      },
+      "para": []
     }
   },
   "preparacion": {
