@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T07:57-03:00",
- "hoy": "2026-12-22",
+ "generado": "2026-12-26T08:01-03:00",
+ "hoy": "2026-12-26",
  "general": {
   "fecha": "2026-12-22",
   "datos_hasta": "2026-12-21",
@@ -482,15 +482,15 @@
     ]
    }
   },
-  "al_dia": true
+  "al_dia": false
  },
  "leads": {
-  "corte_snapshot": "2026-12-22",
+  "corte_snapshot": "2026-12-26",
   "trimestres": [
    {
     "etiqueta": "Q4 2026",
     "desde": "2026-10-01",
-    "hasta": "2026-12-22",
+    "hasta": "2026-12-26",
     "en_curso": true,
     "total": 12,
     "por_semana": [
@@ -621,8 +621,8 @@
     "inactivos": 5,
     "en_gestion": 0,
     "mismo_tramo": {
-     "hasta": "2026-09-21",
-     "total": 25
+     "hasta": "2026-09-25",
+     "total": 26
     }
    }
   ],

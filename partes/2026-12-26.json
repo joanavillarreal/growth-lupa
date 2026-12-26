@@ -120,6 +120,17 @@
         "nota": "Datos al 25/12; el 24 y 25/12 el análisis falló por Bitrix 403, hoy Bitrix respondió."
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "08:02",
+      "resumen": "",
+      "error": "No apareció ninguna herramienta que termine en __getAnalyticsDataByMetrics después de 3 búsquedas (~3-4 min entre cada una): el servidor MCP-Metricool rechazó la reconexión con la sesión guardada y pide volver a iniciar sesión (igual que el 23 al 25/12). Panel de redes actualizado igual con los leads del Q4 (12) y el aviso de números de las cuentas sin actualizar desde el 21/12.",
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {},
+      "para": []
     }
   },
   "preparacion": {
