@@ -14,7 +14,8 @@ inicio: "2026-04"      # antes de abril de 2026 no hay datos comparables (period
 canales:
   meta:         {canales_funnel: [meta], inversion: medida}
   google:       {canales_funnel: [google], inversion: medida}
-  # Web Boxer | Blog - Newsletter  (supuesto de Lupa, 28/12/2026: a confirmar por Joana)
+  # Web Boxer | Blog - Newsletter. Joana, 28/12/2026: los leads de SEO entran con los orígenes "GA"
+  # (Google Ads, GA FORM, GA - Remarketing), que están en google. Falta saber si alguno es solo de SEO.
   seo:          {origenes: [UC_UNW1H0, UC_P1UR1M], inversion: sin_dato}
   embajadores:  {canales_funnel: [embajadores_referidos], inversion: sin_dato}
   # Automechanika 2024 | Automechanika 2026 | Expomecanico | Itca 2026
@@ -24,7 +25,8 @@ canales:
   leadmagnets:  {origenes: [UC_CT8131], inversion: medida}
   viajantes:    {canales_funnel: [vendedores_viajantes], inversion: sin_dato}
   redes:        {canales_funnel: [redes_sociales], inversion: medida}
-  viajes:       {canales_funnel: [viajes_comerciales], inversion: parcial}
+  # Más Visitas presenciales - Lu | Visitas presenciales - Santi (Joana, 28/12/2026)
+  viajes:       {canales_funnel: [viajes_comerciales], origenes: [UC_ERP4TY, UC_NCC84N], inversion: parcial}
   otros:        {resto: true, inversion: sin_dato}
 
 # A qué canal va el gasto de Meta. Se mira primero el nombre del conjunto (campañas viejas que

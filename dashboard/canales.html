@@ -135,6 +135,12 @@
 .cx-tar-datos dt { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 .cx-tar-datos dd { margin: 2px 0 0; font-weight: 600; font-variant-numeric: tabular-nums; }
 .cx-tar-datos small { display: block; font-size: var(--cds-font-size-caption); font-weight: 400; color: var(--color-fg-muted); }
+.cx-tar-nota { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cx-tar-camp { font-size: var(--cds-font-size-caption); }
+.cx-tar-camp ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.cx-tar-camp li { display: flex; justify-content: space-between; gap: 12px; color: var(--color-fg-muted); }
+.cx-tar-camp li span { min-width: 0; overflow-wrap: anywhere; }
+.cx-tar-camp li b { flex: none; color: var(--color-fg); font-weight: 600; font-variant-numeric: tabular-nums; }
 .cx-tar-graf svg { display: block; width: 100%; height: auto; overflow: visible; }
 .cx-tar-graf text { font-size: 11px; fill: var(--color-fg-muted); text-anchor: middle; font-variant-numeric: tabular-nums; }
 .cx-tar-graf p { margin: 0 0 6px; }
@@ -218,7 +224,7 @@
           <div class="cx-kpi-val dash-skeleton" data-draw="val" data-source="totales" data-field="pctDerivacion" data-where="periodo=Seleccionado">—</div>
           <span class="cx-delta" data-draw="delta" data-source="totales" data-field="pctDerivacion" data-where="periodo=Variacion">—</span>
         </div>
-        <div class="cx-kpi-foot"><span><b data-draw="val" data-source="totales" data-field="derivados" data-where="periodo=Seleccionado">—</b> derivados a comercial</span></div>
+        <div class="cx-kpi-foot"><span><b data-draw="val" data-source="totales" data-field="derivados" data-where="periodo=Seleccionado">—</b> derivados, <b data-draw="val" data-source="totales" data-field="derivadosPeriodo" data-where="periodo=Seleccionado">—</b> generados en el período</span></div>
       </div>
       <div class="cx-card cx-kpi" id="kpi-winrate">
         <div class="cx-kpi-top">
@@ -272,7 +278,7 @@
         <div class="cx-fun-con"><div data-draw="fun-conector" data-desde="generados" data-hasta="derivados" data-source="totales"></div><span class="cx-fun-pill"><b data-draw="val" data-source="totales" data-field="pctDerivacion" data-where="periodo=Seleccionado">—</b> se deriva</span></div>
       </div>
       <div class="cx-fun-row" id="fun-derivados">
-        <div class="cx-fun-lbl"><b>Derivados</b><span class="cx-muted">pasan a comercial</span></div>
+        <div class="cx-fun-lbl"><b>Derivados</b><span class="cx-muted"><span data-draw="val" data-source="totales" data-field="derivadosPeriodo" data-where="periodo=Seleccionado">—</span> son leads generados en el período</span></div>
         <div class="cx-fun-bar" data-draw="fun-barra" data-etapa="derivados" data-source="totales"></div>
         <div class="cx-fun-val"><b data-draw="val" data-source="totales" data-field="derivados" data-where="periodo=Seleccionado">—</b><span class="cx-muted"><span data-draw="val" data-source="totales" data-field="pctDerivacion" data-where="periodo=Seleccionado">—</span> de los generados</span></div>
       </div>
@@ -310,7 +316,7 @@
           <td data-draw="val" data-source="totales" data-field="generados" data-where="periodo=Seleccionado">—</td>
           <td data-draw="val" data-source="totales" data-field="pctNoCalif" data-where="periodo=Seleccionado">—</td>
           <td data-draw="val" data-source="totales" data-field="cpl" data-where="periodo=Seleccionado">—</td>
-          <td data-draw="val" data-source="totales" data-field="derivados" data-where="periodo=Seleccionado">—</td>
+          <td><span data-draw="val" data-source="totales" data-field="derivados" data-where="periodo=Seleccionado">—</span> <span class="cx-muted">(<span data-draw="val" data-source="totales" data-field="derivadosPeriodo" data-where="periodo=Seleccionado">—</span>)</span></td>
           <td data-draw="val" data-source="totales" data-field="pctDerivacion" data-where="periodo=Seleccionado">—</td>
           <td data-draw="val" data-source="totales" data-field="presupuestados" data-where="periodo=Seleccionado">—</td>
           <td data-draw="val" data-source="totales" data-field="cerrados" data-where="periodo=Seleccionado">—</td>
@@ -320,7 +326,7 @@
         </tr></tfoot>
       </table>
     </div>
-    <p class="cx-note">* Solo la pauta: faltan los gastos de los viajes. «Sin dato»: el canal tiene costos que nadie carga todavía. El CPL y el costo por venta del total reparten la pauta entre los leads y las ventas de todos los canales.</p>
+    <p class="cx-note">Derivados: el total y, entre paréntesis, cuántos son de leads generados en el período. * Solo la pauta: faltan los gastos de los viajes. «Sin dato»: el canal tiene costos que nadie carga todavía. El CPL y el costo por venta del total reparten la pauta entre los leads y las ventas de todos los canales.</p>
   </section>
 
   <section id="canal-por-canal" data-embeddable>
@@ -331,14 +337,15 @@
   <details class="cx-card" id="definiciones">
     <summary>Cómo se calcula cada número</summary>
     <dl>
-      <dt>Total inversión</dt><dd>Pauta de Meta y de Google Ads, en dólares, con la misma cotización que el Monitor de Growth. No incluye comisiones, viajes, stands ni sueldos.</dd>
-      <dt>Inversión por canal</dt><dd>La pauta de Meta se reparte por conjunto de anuncios: la de webinars, lead magnets, redes y viajes va a esos canales, y el resto a Meta Ads. Por eso Meta Ads da menos acá que en el Monitor de Growth; el total es el mismo.</dd>
+      <dt>Total inversión</dt><dd>Todas las campañas de Meta y de Google Ads, en dólares, con la misma cotización que el Monitor de Growth. No incluye comisiones, viajes, stands ni sueldos.</dd>
+      <dt>Inversión por canal</dt><dd>Cada campaña de Meta suma al canal al que le trae leads: las de webinars a Webinars y cursos, las de lead magnets a Lead Magnets, las de redes y viajes a los suyos, y el resto a Meta Ads. En cada tarjeta se ve qué campañas suman. Por eso Meta Ads da menos acá que en el Monitor de Growth; el total es el mismo.</dd>
       <dt>Sin dato</dt><dd>El canal tiene costos que nadie carga todavía. No quiere decir que haya costado cero.</dd>
       <dt>Generados</dt><dd>Prospectos del canal creados en el período. Sale de Bitrix24.</dd>
       <dt>No califican</dt><dd>De esos generados, los descartados por no útiles. Sale de Bitrix24.</dd>
       <dt>% no calificación</dt><dd>No califican dividido por generados.</dd>
       <dt>CPL</dt><dd>Inversión dividida por generados. Sin inversión no se calcula.</dd>
-      <dt>Derivados</dt><dd>De esos generados, los que hoy están convertidos, o sea que pasaron al sector comercial. Sale de Bitrix24. El Monitor de Growth cuenta las derivaciones por su fecha, sin importar cuándo entró el lead, y por eso da otro número.</dd>
+      <dt>Derivados</dt><dd>Negociaciones del canal con fecha de derivación dentro del período, igual que en el Monitor de Growth. Incluye leads que entraron antes. Sale de Bitrix24.</dd>
+      <dt>Generados en el período</dt><dd>De esos derivados, los leads creados y convertidos dentro del mismo período.</dd>
       <dt>% de derivación</dt><dd>Derivados divididos por generados.</dd>
       <dt>Presupuestados</dt><dd>Negociaciones del canal con fecha de presupuestado dentro del período. Sale de Bitrix24.</dd>
       <dt>Cerrados</dt><dd>Negociaciones del canal ganadas con fecha de cierre dentro del período. Sale de Bitrix24.</dd>
@@ -474,6 +481,7 @@ dash.calc('base', {
   description: 'Una fila por canal y mes, desde abril de 2026.',
   fn: (registros) => {
     const n = (v) => (Number.isFinite(Number(v)) ? Number(v) : 0);
+    const obj = (v) => (typeof v === 'string' ? JSON.parse(v) : v) || {};
     const filas = new Map();
     const poner = (r) => {
       if (!r || !r.canal || !/^\d{4}-\d{2}$/.test(String(r.mes))) return;
@@ -481,6 +489,7 @@ dash.calc('base', {
         canal: String(r.canal), mes: String(r.mes),
         inversion: n(r.inversion), generados: n(r.generados ?? r.leads), noCalifican: n(r.noCalifican),
         derivados: n(r.derivados), presupuestados: n(r.presupuestados), cerrados: n(r.cerrados ?? r.ventas), mrr: n(r.mrr),
+        derivadosAlta: obj(r.derivadosAlta), campanas: obj(r.campanas),
       });
     };
     // Cada canal guarda sus meses en una lista, que puede llegar como texto
@@ -504,10 +513,17 @@ dash.calc('porCanal', {
       const enRango = base.filter((r) => r.canal === c.canal && r.mes >= desde && r.mes <= hasta);
       const s = {};
       campos.forEach((k) => { s[k] = enRango.reduce((t, r) => t + r[k], 0); });
+      // Derivados cuyo lead se creó dentro del período. Se cuenta desde el prospecto, así que se topea:
+      // un convertido sin fecha de derivación en su negociación no es un derivado
+      s.derivadosPeriodo = Math.min(s.derivados, enRango.reduce((t, r) => t + Object.entries(r.derivadosAlta).reduce((a, [m, v]) => a + (m >= desde && m <= hasta ? v : 0), 0), 0));
+      // Campañas que suman a la inversión del canal en el período
+      const camp = {};
+      enRango.forEach((r) => Object.entries(r.campanas).forEach(([k, v]) => { camp[k] = (camp[k] || 0) + v; }));
+      s.campanas = Object.entries(camp).map(([nombre, usd]) => ({nombre, usd})).sort((a, b) => b.usd - a.usd);
       // Un canal con costos que nadie carga no tiene inversión 0: no tiene dato
       if (c.medicion === 'sin_dato' && !s.inversion) s.inversion = null;
       return {
-        canal: c.canal, nombre: c.nombre, link: c.link, panel: c.panel, medicion: c.medicion, ...s,
+        canal: c.canal, nombre: c.nombre, link: c.link, panel: c.panel, medicion: c.medicion, nota: c.nota, ...s,
         calificados: s.generados - s.noCalifican,
         cpl: s.inversion > 0 && s.generados > 0 ? s.inversion / s.generados : null,
         pctNoCalif: s.generados > 0 ? s.noCalifican / s.generados : null,
@@ -552,6 +568,7 @@ dash.calc('totales', {
       };
     };
     const sel = armar('Seleccionado', porCanal);
+    sel.derivadosPeriodo = porCanal.reduce((t, r) => t + r.derivadosPeriodo, 0);
     // Si el período anterior empieza antes del primer mes con datos, no hay con qué comparar
     const primero = base.length ? base[0].mes : '9999-99';
     const ant = armar('Anterior', antDesde < primero ? [] : base.filter((r) => visibles.has(r.canal) && r.mes >= antDesde && r.mes <= antHasta));
@@ -887,7 +904,7 @@ dash.draw('tarjetas', (el) => {
     dato('CPL', 'cpl');
     dato('Costo por venta', 'costoVenta');
     dato('Generados', 'generados', ['pctNoCalif', 'no califica']);
-    dato('Derivados', 'derivados', ['pctDerivacion', 'deriva']);
+    dato('Derivados', 'derivados', ['derivadosPeriodo', 'del período']);
     dato('Presupuestados', 'presupuestados');
     dato('Cerrados', 'cerrados', ['winRate', 'win rate']);
     dato('MRR', 'mrr');
@@ -901,7 +918,23 @@ dash.draw('tarjetas', (el) => {
       if (!filtrado) { const e = document.querySelector('#encabezado'); if (e) e.scrollIntoView({block: 'start'}); }
     };
     pie.append(btn);
-    t.append(top, datos, cxMensual(r, b.data), pie);
+    t.append(top);
+    if (typeof r.nota === 'string' && r.nota) t.append(cxNodo('p', 'cx-tar-nota', r.nota));
+    t.append(datos);
+    if (r.campanas.length) {
+      const det = cxNodo('details', 'cx-tar-camp');
+      det.open = filtrado;
+      det.append(cxNodo('summary', '', 'Campañas de Meta que suman (' + r.campanas.length + ')'));
+      const ul = cxNodo('ul');
+      r.campanas.forEach((c) => {
+        const li = cxNodo('li');
+        li.append(cxNodo('span', '', c.nombre), cxNodo('b', '', cx.fmt('inversion', c.usd)));
+        ul.append(li);
+      });
+      det.append(ul);
+      t.append(det);
+    }
+    t.append(cxMensual(r, b.data), pie);
     return t;
   }));
 });
@@ -926,6 +959,11 @@ dash.draw('tabla', (tbody) => {
         td.append(celda);
       } else {
         td.textContent = cx.fmt(k, r[k], r);
+        if (k === 'derivados') {
+          const m = cxNodo('span', 'cx-muted', ' (');
+          m.append(cxMarca(cxNodo('span', '', cx.fmt('derivadosPeriodo', r.derivadosPeriodo)), 'porCanal', 'derivadosPeriodo', 'canal', r.canal), ')');
+          td.append(m);
+        }
         if (k === 'inversion' && r.medicion === 'parcial') td.append(cxNodo('span', '', '*'));
       }
       tr.append(td);

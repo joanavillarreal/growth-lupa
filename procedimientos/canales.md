@@ -43,12 +43,19 @@ ni escribir en `dash/settings` ni `dash/certification`.
 
 ## Lo que hay que saber al leerlo
 
-- **Derivados y win rate no coinciden con el Monitor, a propósito**: el panel ya traía sus
-  definiciones y se conservaron. Derivados = prospectos creados en el período que hoy están
-  convertidos (el Monitor: por fecha de derivación). Win rate = cerrados / presupuestados (el
-  Monitor: cerrados / generados).
+- **Derivados: igual que el Monitor** (Joana, 28/12/2026): por fecha de derivación, y al lado cuántos
+  son de leads generados en el período. Eso último se cuenta desde el prospecto (creado y convertido
+  en el período), no por `LEAD_ID`: desde el 30/11/2026 las negociaciones nuevas llegan sin prospecto
+  vinculado (392 de 392 en diciembre).
+- **Win rate no coincide con el Monitor**: acá es cerrados / presupuestados (la definición que traía
+  el panel); en el Monitor, cerrados / generados.
+- **SEO**: sus leads entran con los orígenes "GA" (Joana, 28/12/2026), que están en Google Ads; la
+  tarjeta lo dice (campo `nota` del catálogo). Falta que Joana diga si alguno es solo de SEO.
+- "Visitas presenciales - Lu" y "- Santi" van a Viajes Comerciales (Joana, 28/12/2026).
 - **Meta Ads da menos que en el Monitor**: acá la pauta de webinars, lead magnets, redes y viajes va
-  a esos canales. El total es el mismo.
+  a esos canales (regla de Joana: cada campaña es costo del canal al que le trae leads). El total es
+  el mismo y cada tarjeta lista qué campañas suman. Una campaña nueva de un canal que no sea Meta Ads
+  se reconoce por el texto de su nombre en `gasto_meta` de `config/canales_panel.yaml`: revisarlo.
 - La inversión es **solo pauta**. Embajadores, ferias, viajantes y SEO dicen «Sin dato», nunca US$ 0.
 - Google Ads sale del SPA 1052: si la carga de inversión está atrasada, el panel también.
 

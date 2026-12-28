@@ -7,8 +7,12 @@
 Definiciones (las del propio panel, "Cómo se calcula cada número"):
   generados       prospectos creados en el mes
   noCalifican     de esos, los que están en Prospecto no útil
-  derivados       de esos, los que están Convertidos (camada). OJO: el Monitor cuenta derivados
-                  por Fecha de derivación de la negociación; son dos lecturas distintas.
+  derivados       negociaciones con Fecha de derivación en el mes, igual que el Monitor (Joana,
+                  28/12/2026)
+  derivadosAlta   prospectos convertidos en el mes, por el mes en que se crearon: dice cuántos
+                  derivados son de leads generados dentro del período elegido. Se cuenta desde el
+                  prospecto y no por LEAD_ID, porque muchas negociaciones no lo traen (diciembre
+                  de 2026: 51 creadas sin prospecto vinculado).
   presupuestados  negociaciones con Fecha de Presupuestado en el mes
   cerrados, mrr   negociaciones con Fecha de cierre en el mes
   inversion       Meta por conjunto (config/canales_panel.yaml) + Google Ads del SPA
@@ -112,7 +116,7 @@ def armar(cfg: Config | None = None) -> dict:
     hasta, f, g = snap["ventana"]["hasta"], cfg["funnel"], cfg["gasto"]
     canal_de = _mapa_origenes(cfg, conf)
     meses = [m for m, _, _ in metrics.meses(conf["inicio"] + "-01", hasta)]
-    filas = {(c, m): dict.fromkeys(CAMPOS, 0) for c in conf["canales"] for m in meses}
+    filas = {(c, m): {**dict.fromkeys(CAMPOS, 0), "derivadosAlta": {}, "campanas": {}} for c in conf["canales"] for m in meses}
     otros = defaultdict(int)
 
     def sumar(origen, fecha, campo, n=1):
@@ -126,11 +130,17 @@ def armar(cfg: Config | None = None) -> dict:
         if l.get("STATUS_ID") == "JUNK":
             sumar(s, d, "noCalifican")
         if l.get("STATUS_ID") == f["derivado"]["status_convertido"]:
-            sumar(s, d, "derivados")
+            alta = metrics._dia(d)[:7]
+            # la conversión puede figurar unas horas antes que el alta (husos distintos en Bitrix)
+            conv = max(metrics._dia(l.get(f["derivado"]["campo_fecha_lead"]))[:7], alta)
+            if (canal_de(s), conv) in filas:
+                por_alta = filas[canal_de(s), conv]["derivadosAlta"]
+                por_alta[alta] = por_alta.get(alta, 0) + 1
         if canal_de(s) == "otros":
             otros[snap["catalogo_origenes"].get(str(s), str(s))] += 1
     for x in snap["negociaciones"]:
         s = x.get("SOURCE_ID")
+        sumar(s, x.get(f["derivado"]["campo_fecha_deal"]), "derivados")
         sumar(s, x.get(f["presupuestado"]["campo_fecha"]), "presupuestados")
         sumar(s, x.get(f["cierre"]["campo_fecha"]), "cerrados")
         sumar(s, x.get(f["cierre"]["campo_fecha"]), "mrr", metrics._mrr_usd(x, cfg))
@@ -139,7 +149,12 @@ def armar(cfg: Config | None = None) -> dict:
     gasto = json.loads(GASTO.read_text(encoding="utf-8"))["meses"]
     for m in meses:
         for x in gasto.get(m, []):
-            filas[canal_de_gasto(x, conf["gasto_meta"]), m]["inversion"] += x["ars"] / tc
+            canal, por_conjunto = canal_de_gasto(x, conf["gasto_meta"]), False
+            if canal not in ("meta", "redes"):
+                por_conjunto = any(x["conjunto"].startswith(t) for t in conf["gasto_meta"]["conjuntos"])
+            fila, nombre = filas[canal, m], x["conjunto"] if por_conjunto else x["campana"]
+            fila["inversion"] += x["ars"] / tc
+            fila["campanas"][nombre] = fila["campanas"].get(nombre, 0) + x["ars"] / tc
     espejo = int(g["meta_api"]["tipo_gasto_espejo"])
     ult_google = ""
     for it in snap["gastos"]:
@@ -157,11 +172,12 @@ def armar(cfg: Config | None = None) -> dict:
     docs = {}
     for (c, m), v in filas.items():
         v["inversion"], v["mrr"] = round(v["inversion"], 2), round(v["mrr"], 2)
+        v["campanas"] = {k: round(n, 2) for k, n in v["campanas"].items()}
         docs[f"{c}_{m}"] = {"canal": c, "mes": m, **v}
 
     # El total del panel tiene que ser el del CRM y el de la cuenta de Meta, sin perder nada.
     base = metrics.calcular(snap, cfg, conf["inicio"] + "-01", hasta)["general"]
-    for campo, ref in (("generados", "prospectos"), ("derivados", "derivados_cohorte"),
+    for campo, ref in (("generados", "prospectos"), ("derivados", "derivados"),
                        ("noCalifican", "no_calificados"), ("presupuestados", "presupuestados"),
                        ("cerrados", "cierres"), ("mrr", "mrr_cerrado_usd"), ("inversion", "gasto_usd")):
         s = sum(d[campo] for d in docs.values())
