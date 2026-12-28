@@ -45,12 +45,17 @@ ni escribir en `dash/settings` ni `dash/certification`.
 
 - **Derivados: igual que el Monitor** (Joana, 28/12/2026): por fecha de derivación, y al lado cuántos
   son de leads generados en el período. Eso último se cuenta desde el prospecto (creado y convertido
-  en el período), no por `LEAD_ID`: desde el 30/11/2026 las negociaciones nuevas llegan sin prospecto
-  vinculado (392 de 392 en diciembre).
+  en el período), no por `LEAD_ID`: desde el 30/11/2026 las negociaciones de venta nuevas no
+  guardan el vínculo (54 de 54 al 28/12; la última que lo trajo es del 26/11). Las 54 sí tienen su
+  prospecto de 2026 convertido, con el mismo contacto: falta solo `LEAD_ID`. Aparte hay 342 en el
+  embudo «Aliados Boxer» (21/12), que no son ventas y no llevan prospecto.
 - **Win rate no coincide con el Monitor**: acá es cerrados / presupuestados (la definición que traía
   el panel); en el Monitor, cerrados / generados.
 - **SEO**: sus leads entran con los orígenes "GA" (Joana, 28/12/2026), que están en Google Ads; la
-  tarjeta lo dice (campo `nota` del catálogo). Falta que Joana diga si alguno es solo de SEO.
+  tarjeta lo dice (campo `nota` del catálogo). El origen no los
+  separa, pero GA FORM trae UTM y gclid. Este trimestre, al 28/12: 28 pauta de Google, 15 pauta de Meta,
+  4 chatgpt.com, 18 sin rastro. Origen web (referrer) y página de entrada: primeros datos el 26/12/2026.
+  El origen «Google Ads» (EMAIL) no trae nada. Regla propuesta a Joana el 28/12, sin aplicar.
 - "Visitas presenciales - Lu" y "- Santi" van a Viajes Comerciales (Joana, 28/12/2026).
 - **Meta Ads da menos que en el Monitor**: acá la pauta de webinars, lead magnets, redes y viajes va
   a esos canales (regla de Joana: cada campaña es costo del canal al que le trae leads). El total es
