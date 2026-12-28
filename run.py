@@ -8,12 +8,14 @@
   python3 run.py daily               # ingest + dashboard + alertas (rutina diaria)
   python3 run.py gasto-meta rango | cargar <carpeta>   # preparación gasto_meta, sin escribir montos a mano
   python3 run.py origenes [--aplicar] # orígenes sin canal (Visita Presencial entra sola)
+  python3 run.py canales gasto <resp.json> | armar | diff <publicado> <carpeta>   # panel Canales de adquisición
   python3 run.py inversion rango     # qué días faltan cargar en el SPA de inversión
   python3 run.py inversion cargar --meta meta.json [--dry-run]
 """
 from __future__ import annotations
 import argparse
 import json
+import sys
 from datetime import date
 
 from growth import anomalies, experiments, health, ingest, metrics
@@ -157,6 +159,22 @@ def cmd_daily(args, cfg):
     cmd_alerts(args, cfg)
 
 
+def cmd_canales(args, cfg):
+    """Panel "Canales de adquisición" (procedimientos/canales.md)."""
+    from growth import canales
+    try:
+        if args.accion == "gasto":
+            print(canales.cargar_gasto(args.archivo))
+        elif args.accion == "armar":
+            r = canales.armar(cfg)
+            print(json.dumps({"estado": r["estado"], "otros": r["otros"], "filas": len(r["filas"])},
+                             ensure_ascii=False, indent=1))
+        else:
+            print(json.dumps(canales.diff(args.archivo, args.carpeta), ensure_ascii=False))
+    except canales.NoCuadra as e:
+        sys.exit(f"NO CUADRA: {e}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -176,13 +194,15 @@ def main():
     i = sub.add_parser("inversion"); i.add_argument("accion", choices=["rango", "cargar"])
     i.add_argument("--meta", help="JSON con la respuesta de ads_get_ad_entities")
     i.add_argument("--desde"); i.add_argument("--hasta"); i.add_argument("--dry-run", action="store_true")
+    c = sub.add_parser("canales"); c.add_argument("accion", choices=["gasto", "armar", "diff"])
+    c.add_argument("archivo", nargs="?"); c.add_argument("carpeta", nargs="?")
     args = ap.parse_args()
     cfg = Config()
     {"ingest": cmd_ingest, "report": cmd_report, "alerts": cmd_alerts,
      "dashboard": cmd_dashboard, "daily": cmd_daily,
      "alarma": cmd_alarma, "semanal": cmd_semanal,
      "contexto-experimento": cmd_contexto_experimento,
-     "inversion": cmd_inversion, "origenes": cmd_origenes, "gasto-meta": cmd_gasto_meta}[args.cmd](args, cfg)
+     "inversion": cmd_inversion, "origenes": cmd_origenes, "canales": cmd_canales, "gasto-meta": cmd_gasto_meta}[args.cmd](args, cfg)
 
 
 if __name__ == "__main__":

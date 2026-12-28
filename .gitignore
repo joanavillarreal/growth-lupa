@@ -18,3 +18,4 @@ cursos/datos/crudos/
 # Lead magnet: crudos de Bitrix y el panel armado traen nombres y empresas. El panel vive en su artefacto.
 leadmagnet/crudos/
 leadmagnet/panel/index.html
+.tmp_canales/

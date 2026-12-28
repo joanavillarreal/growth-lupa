@@ -164,6 +164,21 @@ analisis:
     slack: null               # sin aviso: los números quedan en el panel y en el parte
     disparar_despues: []
 
+  canales:
+    descripcion: Panel Canales de adquisición, en general y canal por canal (CRM + Meta por conjunto + Google del SPA)
+    # Pedido de Joana (28/12/2026). Corre DESPUÉS de `funnel` (usa su foto del CRM).
+    dias: todos
+    artefacto: canales_adquisicion
+    procedimiento: procedimientos/canales.md
+    necesita: [gasto_meta]
+    entorno: [BITRIX_WEBHOOK_URL]
+    herramientas:
+      - ads_get_ad_entities         # gasto por conjunto y mes
+      # La base del panel: db_list y db_write_files de los artefactos o, si no están,
+      # ArtifactData (propia de Claude Code). Con una de las dos alcanza.
+    slack: null               # sin aviso: queda en el panel y en el parte
+    disparar_despues: []
+
   limpieza:
     descripcion: Limpieza del histórico (crudos 8 semanas; fotos diarias del CRM 90 días y después una por semana)
     dias: [lunes]

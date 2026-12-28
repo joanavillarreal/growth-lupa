@@ -23,6 +23,7 @@ terminar, así que **todo lo que tenga que perdurar va al repo y se pushea a `ma
 | redes_semana  | solo lunes     | Panel de redes (conclusiones de la semana cerrada) | — | Conti (se dispara su rutina si sale ok) |
 | cursos   | todos los días, solo si hay eventos abiertos | Cursos en Vivo | — | — |
 | lead_magnet | todos los días, después de meta | Lead magnet · Calculadora de fiado | — | — |
+| canales | todos los días, después de funnel y meta | Canales de adquisición | — | — |
 | limpieza | solo lunes, al final | — | — | — |
 
 **Slack, desde el 07/12/2026 (Joana, 06/12/2026):** solo dos cosas. La tabla de la carga de
@@ -46,7 +47,7 @@ fecha en hora de Argentina y el parte del día). Hago exactamente lo que devuelv
 - `parte.py` — registra el resultado de un análisis o una preparación en `partes/AAAA-MM-DD.json`.
 - `partes/` — un parte por día. Es lo que leen los agentes que vienen después.
 - `procedimientos/` — los pasos de cada análisis y preparación (`gasto_meta.md`, `meta.md`,
-  `inversion.md`, `redes_semana.md`, `redes_general.md`, `cursos.md`, `lead_magnet.md`; el funnel está más abajo
+  `inversion.md`, `redes_semana.md`, `redes_general.md`, `cursos.md`, `lead_magnet.md`, `canales.md`; el funnel está más abajo
   en este archivo). `eventos.md`: cómo doy de alta y cierro los eventos que me pasa Vent.
 - `comparar.py` — en ensayo, compara mis paneles y mi guardia contra los de las rutinas viejas.
 - `memoria/` — lo que ya revisamos con Joana y no hay que volver a marcar. **Leer el archivo
@@ -60,6 +61,9 @@ fecha en hora de Argentina y el parte del día). Hago exactamente lo que devuelv
   `data/`, `dashboard/`, `experiments/` y las skills `growth` y `nuevo-experimento`.
   Detalle en `growth/README.md` y en la skill `growth`. La carga de inversión está en
   `growth/inversion.py` y `growth/google_ads.py` (`run.py inversion`).
+- Canales de adquisición (desde el 28/12/2026): `growth/canales.py` (`run.py canales`),
+  `config/canales_panel.yaml` (qué va a cada canal), `data/canales.json`,
+  `data/meta_conjuntos_mes.json` y `dashboard/canales.html`. Ver `procedimientos/canales.md`.
 - Redes (copiado de `agente-redes`): todo en `redes/` (scripts de medición y del panel, datos
   por semana desde la W34, memoria de aprendizajes en `redes/memoria/conclusiones.md`). Ver
   `procedimientos/redes_semana.md` y `procedimientos/redes_general.md`.
@@ -179,7 +183,7 @@ no lo asigno yo.
 
 - **Mis paneles son solo míos**: el Monitor de Growth, el Panel Meta Ads, el Panel de redes y,
   desde el 05/11/2026, Cursos en Vivo, y desde el 03/12/2026 el tablero del lead magnet
-  Calculadora de fiado.
+  Calculadora de fiado, y desde el 28/12/2026 Canales de adquisición.
   Nadie más los publica. Lo que otro agente quiera mostrar ahí me llega por su parte y lo sumo
   en mi corrida siguiente.
 - **Los experimentos son míos, para siempre**: los cargo, los sigo y los cierro en el Monitor

@@ -1,0 +1,810 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.cx { container-type: inline-size; display: flex; flex-direction: column; gap: 22px; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.cx [hidden] { display: none !important; }
+.cx h1 { font-family: var(--font-anthropic-sans); font-weight: 600; font-size: calc(var(--cds-font-size-title) * 1.15); letter-spacing: -0.02em; margin: 0; }
+.cx-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--cds-gap-md) var(--cds-gap-xl); }
+.cx-titulo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; min-width: 0; }
+.cx-aviso { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: var(--cds-font-size-caption); font-weight: 500; color: var(--color-warn); background: color-mix(in srgb, var(--color-warn) 12%, transparent); }
+.cx-filtros { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.cx .dash-select.cx-pill { box-sizing: border-box; height: 38px; border-radius: 999px; background-color: var(--color-panel); border: 1px solid var(--color-border-line); font-weight: 500; color: var(--color-fg); }
+
+/* Filtro de período: un solo botón con atajos y calendario */
+.cx-fechas { position: relative; }
+.cx-fbtn { box-sizing: border-box; height: 38px; display: inline-flex; align-items: center; gap: 8px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); font: inherit; font-weight: 500; cursor: pointer; white-space: nowrap; }
+.cx-fbtn:hover { background: color-mix(in srgb, var(--color-fg) 4%, var(--color-panel)); }
+.cx-fbtn svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.cx-fbtn svg:last-child { width: 12px; height: 12px; color: var(--color-fg-muted); }
+.cx-pop { position: absolute; z-index: 20; top: calc(100% + 8px); right: 0; width: 316px; max-width: calc(100cqw - 8px); box-sizing: border-box; padding: 14px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 18px; box-shadow: 0 2px 6px rgb(15 20 30 / 0.06), 0 18px 40px rgb(15 20 30 / 0.16); }
+@container (max-width: 520px) { .cx-fechas { position: static; } .cx-filtros { position: relative; } .cx-pop { left: 0; right: auto; width: 100%; max-width: none; } }
+.cx-presets { display: flex; flex-wrap: wrap; gap: 6px; }
+.cx-preset { font: inherit; font-size: var(--cds-font-size-caption); font-weight: 500; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); cursor: pointer; }
+.cx-preset:hover { background: color-mix(in srgb, var(--color-fg) 5%, var(--color-panel)); }
+.cx-preset[aria-pressed="true"] { background: var(--color-fg); border-color: var(--color-fg); color: var(--color-panel); }
+.cx-cal { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--color-border-line); }
+.cx-cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.cx-cal-head b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.cx-cal-nav { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); font: inherit; cursor: pointer; }
+.cx-cal-nav:disabled { opacity: 0.35; cursor: default; }
+.cx-cal-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+.cx-mes { font: inherit; font-size: var(--cds-font-size-caption); font-weight: 500; height: 34px; border: 0; border-radius: 10px; background: transparent; color: var(--color-fg); cursor: pointer; }
+.cx-mes:hover:not(:disabled) { background: color-mix(in srgb, var(--color-fg) 7%, var(--color-panel)); }
+.cx-mes:disabled { color: var(--color-fg-muted); opacity: 0.45; cursor: default; }
+.cx-mes.cx-en-rango { background: color-mix(in srgb, var(--color-fg) 9%, var(--color-panel)); }
+.cx-mes.cx-extremo { background: var(--color-fg); color: var(--color-panel); }
+.cx-cal-ayuda { margin: 10px 0 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cx-fbtn:focus-visible, .cx-preset:focus-visible, .cx-mes:focus-visible, .cx-cal-nav:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+
+.cx-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 22px; min-width: 0; box-shadow: 0 1px 2px rgb(15 20 30 / 0.04), 0 10px 28px rgb(15 20 30 / 0.05); }
+.cx-card-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.cx-h2 { font-size: calc(var(--cds-font-size-heading) * 1.15); font-weight: 600; letter-spacing: -0.01em; margin: 0 0 12px; }
+.cx-card-head .cx-h2 { margin: 0; }
+.cx-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 10px 0 0; }
+.cx-err { color: var(--color-bad); }
+.cx-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+
+/* Íconos en círculo de color */
+.cx-ico { --a: var(--color-fg); flex: none; display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: #fff; background: var(--a); box-shadow: 0 0 0 4px color-mix(in srgb, var(--a) 16%, transparent), inset 0 -6px 10px rgb(0 0 0 / 0.12); }
+.cx-ico svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.cx-dot { --a: var(--color-fg); display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--a); }
+.cx-dot-gris { --a: var(--color-fg-muted); }
+
+/* Rayados */
+.cx-hatch { --a: var(--color-fg); background-color: color-mix(in srgb, var(--a) 14%, var(--color-panel)); background-image: repeating-linear-gradient(135deg, color-mix(in srgb, var(--a) 50%, transparent) 0 1.5px, transparent 1.5px 7px); }
+.cx-fill { --a: var(--color-fg); background-color: color-mix(in srgb, var(--a) 72%, var(--color-panel)); background-image: repeating-linear-gradient(135deg, var(--a) 0 2px, transparent 2px 6px); }
+
+/* Costos y KPIs */
+.cx-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.cx-kpi-hero { grid-column: span 2; }
+@container (max-width: 920px) { .cx-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container (max-width: 440px) { .cx-kpis { grid-template-columns: minmax(0, 1fr); } .cx-kpi-hero { grid-column: auto; } }
+.cx-kpi { display: flex; flex-direction: column; gap: 16px; }
+.cx-kpi-top { display: flex; align-items: center; gap: 12px; }
+.cx-kpi-label { font-weight: 500; line-height: 1.3; }
+.cx-kpi-row { display: flex; align-items: flex-start; gap: 8px; flex-wrap: wrap; }
+.cx-kpi-val { font-size: calc(var(--cds-font-size-title) * 1.4); font-weight: 500; letter-spacing: -0.03em; line-height: 1.05; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cx-delta { font-size: var(--cds-font-size-caption); font-weight: 600; font-variant-numeric: tabular-nums; margin-top: 3px; color: var(--color-fg-muted); white-space: nowrap; }
+.cx-up { color: var(--color-ok); }
+.cx-down { color: var(--color-bad); }
+.cx-kpi-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: auto; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cx-kpi-foot b { color: var(--color-fg); font-weight: 600; font-variant-numeric: tabular-nums; }
+.cx-chip { display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px; background: color-mix(in srgb, var(--color-fg) 6%, var(--color-panel)); color: var(--color-fg); font-size: var(--cds-font-size-caption); font-weight: 500; white-space: nowrap; }
+.cx-inv-barra { display: flex; gap: 3px; height: 14px; }
+.cx-inv-barra > i { display: block; height: 100%; min-width: 6px; border-radius: 999px; }
+.cx-inv-leyenda { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cx-inv-leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+.cx-inv-leyenda b { color: var(--color-fg); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* Funnel */
+.cx-fun-leyenda { display: flex; gap: 14px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cx-fun-leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+.cx-fun-row, .cx-fun-paso { display: grid; grid-template-columns: minmax(130px, 200px) minmax(0, 1fr) minmax(110px, 170px); gap: 0 20px; align-items: center; }
+.cx-fun-lbl b { display: block; font-size: var(--cds-font-size-heading); font-weight: 600; }
+.cx-fun-val { text-align: right; }
+.cx-fun-val b { display: block; font-size: calc(var(--cds-font-size-title) * 1.05); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.cx-fun-bar { height: 54px; display: flex; justify-content: center; }
+.cx-fun-bar > div { height: 100%; display: flex; gap: 3px; }
+.cx-fun-seg { --a: var(--color-fg); height: 100%; box-sizing: border-box; border: 2px solid var(--a); border-radius: 14px; }
+.cx-fun-con { grid-column: 2; position: relative; height: 42px; }
+.cx-fun-con svg { position: absolute; inset: 0; display: block; }
+.cx-fun-pill { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 1; padding: 3px 10px; border-radius: 999px; background: var(--color-panel); border: 1px solid var(--color-border-line); box-shadow: 0 2px 8px rgb(0 0 0 / 0.06); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); white-space: nowrap; }
+.cx-fun-pill b { color: var(--color-fg); font-weight: 600; font-variant-numeric: tabular-nums; }
+@container (max-width: 640px) {
+  .cx-fun-row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "lbl val" "bar bar"; row-gap: 8px; }
+  .cx-fun-lbl { grid-area: lbl; }
+  .cx-fun-val { grid-area: val; }
+  .cx-fun-bar { grid-area: bar; height: 44px; }
+  .cx-fun-paso { grid-template-columns: minmax(0, 1fr); }
+  .cx-fun-con { grid-column: 1; }
+}
+
+/* Botón "Ver panel" junto al nombre de cada canal */
+.cx-canal-celda { display: flex; align-items: center; gap: 8px; }
+.cx-canal-celda .cx-tdot { margin-right: 0; }
+.cx-ver { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg); text-decoration: none; font-size: var(--cds-font-size-caption); font-weight: 500; white-space: nowrap; }
+.cx-ver:hover { background: color-mix(in srgb, var(--color-fg) 6%, var(--color-panel)); }
+.cx-ver:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.cx-ver svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cx-sin-panel { margin-left: auto; flex: none; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); white-space: nowrap; }
+.cx-rango { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px 10px; align-items: center; font-size: var(--cds-font-size-caption); }
+.cx-rango > span:nth-child(3n+1) { color: var(--color-fg-muted); }
+.cx-rango > span:nth-child(3n+2) { display: inline-flex; align-items: center; gap: 6px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cx-rango b { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+
+/* Comparativo */
+.cx-tablewrap { overflow-x: auto; }
+.cx-table { width: 100%; border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums; }
+.cx-table th, .cx-table td { padding: 10px 12px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.cx-table th:first-child, .cx-table td:first-child { text-align: left; }
+.cx-table thead th { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: 500; background: color-mix(in srgb, var(--color-fg) 4%, var(--color-panel)); border-bottom: 0; }
+.cx-table thead th:first-child { border-radius: 12px 0 0 12px; }
+.cx-table thead th:last-child { border-radius: 0 12px 12px 0; }
+.cx-table tbody tr:hover td { background: color-mix(in srgb, var(--color-fg) 3%, var(--color-panel)); }
+.cx-table tfoot td { font-weight: 600; border-bottom: none; }
+.cx-tdot { --a: var(--color-fg); display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--a); margin-right: 8px; vertical-align: middle; }
+
+/* Definiciones */
+.cx details summary { cursor: pointer; font-weight: 600; }
+.cx details dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px var(--cds-gap-md); font-size: var(--cds-font-size-caption); margin: 14px 0 0; }
+.cx details dt { font-weight: 600; }
+.cx details dd { margin: 0; color: var(--color-fg-muted); }
+</style>
+
+<div class="cx">
+  <header id="encabezado" class="cx-top">
+    <div class="cx-titulo">
+      <h1>Canales de adquisición</h1>
+      <span class="cx-aviso" id="aviso-ejemplo" hidden><span data-aviso="todo">Datos de ejemplo</span><span data-aviso="parte">Parte de los datos son de ejemplo</span></span>
+    </div>
+    <div class="cx-filtros" id="filtros">
+      <div class="cx-fechas" id="filtro-fechas">
+        <button type="button" class="cx-fbtn" id="btn-fechas" aria-haspopup="dialog" aria-expanded="false" aria-controls="pop-fechas" aria-label="Período">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+          <span data-draw="periodo-filtro">—</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="cx-pop" id="pop-fechas" role="dialog" aria-label="Elegir período" hidden>
+          <div data-draw="fechas" data-source="base"></div>
+        </div>
+      </div>
+      <select class="dash-select cx-pill" data-draw="sel-canal" aria-label="Canal" data-source="canales"></select>
+    </div>
+  </header>
+
+  <section id="totales-periodo" data-embeddable>
+    <h2 class="cx-h2">Costos y KPIs</h2>
+    <div class="cx-kpis">
+      <div class="cx-card cx-kpi cx-kpi-hero" id="kpi-inversion">
+        <div class="cx-kpi-top">
+          <span class="cx-ico" data-c="3" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10.5h18"/><circle cx="16.5" cy="15" r="1.2"/></svg></span>
+          <div class="cx-kpi-label">Total inversión</div>
+        </div>
+        <div class="cx-kpi-row">
+          <div class="cx-kpi-val dash-skeleton" data-draw="val" data-source="totales" data-field="inversion" data-where="periodo=Seleccionado">—</div>
+          <span class="cx-delta" data-draw="delta" data-source="totales" data-field="inversion" data-where="periodo=Variacion">—</span>
+        </div>
+        <div class="cx-inv-barra" data-draw="inv-barra" data-source="porCanal" role="img" aria-label="Inversión por canal"></div>
+        <div class="cx-inv-leyenda" data-draw="inv-leyenda" data-source="porCanal"></div>
+        <div class="cx-kpi-foot"><span>Cada canal mide su inversión a su manera</span><span class="cx-chip" data-draw="periodo">—</span></div>
+      </div>
+      <div class="cx-card cx-kpi" id="kpi-cpl">
+        <div class="cx-kpi-top">
+          <span class="cx-ico" data-c="5" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12V4.5A1.5 1.5 0 0 1 4.5 3H12l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/></svg></span>
+          <div class="cx-kpi-label">CPL</div>
+        </div>
+        <div class="cx-kpi-row">
+          <div class="cx-kpi-val dash-skeleton" data-draw="val" data-source="totales" data-field="cpl" data-where="periodo=Seleccionado">—</div>
+          <span class="cx-delta" data-draw="delta" data-source="totales" data-field="cpl" data-where="periodo=Variacion">—</span>
+        </div>
+        <div class="cx-rango" data-draw="rango" data-field="cpl" data-source="porCanal"></div>
+        <div class="cx-kpi-foot"><span>sobre <b data-draw="val" data-source="totales" data-field="generados" data-where="periodo=Seleccionado">—</b> generados</span><span class="cx-chip" data-draw="periodo">—</span></div>
+      </div>
+      <div class="cx-card cx-kpi" id="kpi-costo-venta">
+        <div class="cx-kpi-top">
+          <span class="cx-ico" data-c="6" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span>
+          <div class="cx-kpi-label">Costo por venta</div>
+        </div>
+        <div class="cx-kpi-row">
+          <div class="cx-kpi-val dash-skeleton" data-draw="val" data-source="totales" data-field="costoVenta" data-where="periodo=Seleccionado">—</div>
+          <span class="cx-delta" data-draw="delta" data-source="totales" data-field="costoVenta" data-where="periodo=Variacion">—</span>
+        </div>
+        <div class="cx-rango" data-draw="rango" data-field="costoVenta" data-source="porCanal"></div>
+        <div class="cx-kpi-foot"><span>sobre <b data-draw="val" data-source="totales" data-field="cerrados" data-where="periodo=Seleccionado">—</b> cerrados</span><span class="cx-chip" data-draw="periodo">—</span></div>
+      </div>
+      <div class="cx-card cx-kpi" id="kpi-derivacion">
+        <div class="cx-kpi-top">
+          <span class="cx-ico" data-c="1" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+          <div class="cx-kpi-label">% de derivación</div>
+        </div>
+        <div class="cx-kpi-row">
+          <div class="cx-kpi-val dash-skeleton" data-draw="val" data-source="totales" data-field="pctDerivacion" data-where="periodo=Seleccionado">—</div>
+          <span class="cx-delta" data-draw="delta" data-source="totales" data-field="pctDerivacion" data-where="periodo=Variacion">—</span>
+        </div>
+        <div class="cx-kpi-foot"><span><b data-draw="val" data-source="totales" data-field="derivados" data-where="periodo=Seleccionado">—</b> derivados a comercial</span></div>
+      </div>
+      <div class="cx-card cx-kpi" id="kpi-winrate">
+        <div class="cx-kpi-top">
+          <span class="cx-ico" data-c="2" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.4 4.6-5"/></svg></span>
+          <div class="cx-kpi-label">% de win rate</div>
+        </div>
+        <div class="cx-kpi-row">
+          <div class="cx-kpi-val dash-skeleton" data-draw="val" data-source="totales" data-field="winRate" data-where="periodo=Seleccionado">—</div>
+          <span class="cx-delta" data-draw="delta" data-source="totales" data-field="winRate" data-where="periodo=Variacion">—</span>
+        </div>
+        <div class="cx-kpi-foot"><span><b data-draw="val" data-source="totales" data-field="cerrados" data-where="periodo=Seleccionado">—</b> de <b data-draw="val" data-source="totales" data-field="presupuestados" data-where="periodo=Seleccionado">—</b> presupuestados</span></div>
+      </div>
+      <div class="cx-card cx-kpi" id="kpi-mrr">
+        <div class="cx-kpi-top">
+          <span class="cx-ico" data-c="4" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 11a7.5 7.5 0 0 1 13-4.2L19.5 9"/><path d="M19.5 4.5V9H15"/><path d="M19.5 13a7.5 7.5 0 0 1-13 4.2L4.5 15"/><path d="M4.5 19.5V15H9"/></svg></span>
+          <div class="cx-kpi-label">MRR</div>
+        </div>
+        <div class="cx-kpi-row">
+          <div class="cx-kpi-val dash-skeleton" data-draw="val" data-source="totales" data-field="mrr" data-where="periodo=Seleccionado">—</div>
+          <span class="cx-delta" data-draw="delta" data-source="totales" data-field="mrr" data-where="periodo=Variacion">—</span>
+        </div>
+        <div class="cx-kpi-foot"><span>de las ventas cerradas en el período</span></div>
+      </div>
+      <div class="cx-card cx-kpi" id="kpi-no-calif">
+        <div class="cx-kpi-top">
+          <span class="cx-ico" data-c="7" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19.5c.8-3.3 3.4-5 6.5-5s5.7 1.7 6.5 5"/><path d="M16.5 9.5l4 4M20.5 9.5l-4 4"/></svg></span>
+          <div class="cx-kpi-label">% no calificación</div>
+        </div>
+        <div class="cx-kpi-row">
+          <div class="cx-kpi-val dash-skeleton" data-draw="val" data-source="totales" data-field="pctNoCalif" data-where="periodo=Seleccionado">—</div>
+          <span class="cx-delta" data-draw="delta" data-source="totales" data-field="pctNoCalif" data-where="periodo=Variacion">—</span>
+        </div>
+        <div class="cx-kpi-foot"><span><b data-draw="val" data-source="totales" data-field="noCalifican" data-where="periodo=Seleccionado">—</b> leads no califican</span></div>
+      </div>
+    </div>
+    <p class="cx-note">Las variaciones comparan con la misma cantidad de meses inmediatamente anterior. En los porcentajes, la diferencia está en puntos (pp).</p>
+  </section>
+
+  <section class="cx-card" id="embudo" data-embeddable>
+    <div class="cx-card-head">
+      <h2 class="cx-h2">Funnel</h2>
+      <div class="cx-fun-leyenda"><span><i class="cx-dot" data-c="0"></i>Califican</span><span><i class="cx-dot cx-dot-gris"></i>No califican</span><span class="cx-chip" data-draw="periodo">—</span></div>
+    </div>
+    <div class="cx-fun">
+      <div class="cx-fun-row" id="fun-generados">
+        <div class="cx-fun-lbl"><b>Generados</b><span class="cx-muted"><span data-draw="val" data-source="totales" data-field="noCalifican" data-where="periodo=Seleccionado">—</span> no califican (<span data-draw="val" data-source="totales" data-field="pctNoCalif" data-where="periodo=Seleccionado">—</span>)</span></div>
+        <div class="cx-fun-bar" data-draw="fun-barra" data-etapa="generados" data-source="totales"></div>
+        <div class="cx-fun-val"><b data-draw="val" data-source="totales" data-field="generados" data-where="periodo=Seleccionado">—</b><span class="cx-muted">leads nuevos</span></div>
+      </div>
+      <div class="cx-fun-paso">
+        <div class="cx-fun-con"><div data-draw="fun-conector" data-desde="generados" data-hasta="derivados" data-source="totales"></div><span class="cx-fun-pill"><b data-draw="val" data-source="totales" data-field="pctDerivacion" data-where="periodo=Seleccionado">—</b> se deriva</span></div>
+      </div>
+      <div class="cx-fun-row" id="fun-derivados">
+        <div class="cx-fun-lbl"><b>Derivados</b><span class="cx-muted">pasan a comercial</span></div>
+        <div class="cx-fun-bar" data-draw="fun-barra" data-etapa="derivados" data-source="totales"></div>
+        <div class="cx-fun-val"><b data-draw="val" data-source="totales" data-field="derivados" data-where="periodo=Seleccionado">—</b><span class="cx-muted"><span data-draw="val" data-source="totales" data-field="pctDerivacion" data-where="periodo=Seleccionado">—</span> de los generados</span></div>
+      </div>
+      <div class="cx-fun-paso">
+        <div class="cx-fun-con"><div data-draw="fun-conector" data-desde="derivados" data-hasta="presupuestados" data-source="totales"></div><span class="cx-fun-pill"><b data-draw="val" data-source="totales" data-field="pctPresup" data-where="periodo=Seleccionado">—</b> se presupuesta</span></div>
+      </div>
+      <div class="cx-fun-row" id="fun-presupuestados">
+        <div class="cx-fun-lbl"><b>Presupuestados</b><span class="cx-muted">recibieron presupuesto</span></div>
+        <div class="cx-fun-bar" data-draw="fun-barra" data-etapa="presupuestados" data-source="totales"></div>
+        <div class="cx-fun-val"><b data-draw="val" data-source="totales" data-field="presupuestados" data-where="periodo=Seleccionado">—</b><span class="cx-muted"><span data-draw="val" data-source="totales" data-field="pctPresupGen" data-where="periodo=Seleccionado">—</span> de los generados</span></div>
+      </div>
+      <div class="cx-fun-paso">
+        <div class="cx-fun-con"><div data-draw="fun-conector" data-desde="presupuestados" data-hasta="cerrados" data-source="totales"></div><span class="cx-fun-pill"><b data-draw="val" data-source="totales" data-field="winRate" data-where="periodo=Seleccionado">—</b> se cierra</span></div>
+      </div>
+      <div class="cx-fun-row" id="fun-cerrados">
+        <div class="cx-fun-lbl"><b>Cerrados</b><span class="cx-muted">ventas ganadas</span></div>
+        <div class="cx-fun-bar" data-draw="fun-barra" data-etapa="cerrados" data-source="totales"></div>
+        <div class="cx-fun-val"><b data-draw="val" data-source="totales" data-field="cerrados" data-where="periodo=Seleccionado">—</b><span class="cx-muted"><span data-draw="val" data-source="totales" data-field="pctCerradoGen" data-where="periodo=Seleccionado">—</span> de los generados</span></div>
+      </div>
+    </div>
+    <p class="cx-note">Cada etapa cuenta lo que pasó dentro del período: una venta cerrada este mes puede venir de un lead generado antes.</p>
+  </section>
+
+  <section class="cx-card" id="comparativo" data-embeddable>
+    <h2 class="cx-h2">Comparativo de canales</h2>
+    <div class="cx-tablewrap">
+      <table class="cx-table" data-source="porCanal" data-row-key="canal">
+        <thead><tr>
+          <th data-field="nombre">Canal</th><th data-field="inversion">Inversión</th><th data-field="generados">Generados</th><th data-field="pctNoCalif">% no calif.</th><th data-field="cpl">CPL</th><th data-field="derivados">Derivados</th><th data-field="pctDerivacion">% deriv.</th><th data-field="presupuestados">Presup.</th><th data-field="cerrados">Cerrados</th><th data-field="winRate">Win rate</th><th data-field="mrr">MRR</th><th data-field="costoVenta">Costo/venta</th>
+        </tr></thead>
+        <tbody data-draw="tabla"></tbody>
+        <tfoot><tr>
+          <td>Total</td>
+          <td data-draw="val" data-source="totales" data-field="inversion" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="generados" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="pctNoCalif" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="cpl" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="derivados" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="pctDerivacion" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="presupuestados" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="cerrados" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="winRate" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="mrr" data-where="periodo=Seleccionado">—</td>
+          <td data-draw="val" data-source="totales" data-field="costoVenta" data-where="periodo=Seleccionado">—</td>
+        </tr></tfoot>
+      </table>
+    </div>
+  </section>
+
+  <details class="cx-card" id="definiciones">
+    <summary>Cómo se calcula cada número</summary>
+    <dl>
+      <dt>Total inversión</dt><dd>Lo invertido en el canal en el mes, en dólares (lo que se paga en pesos se pasa a dólares). Cada canal la mide a su manera (pauta, comisiones, costo del evento o del equipo). Sin inversión va en 0.</dd>
+      <dt>Generados</dt><dd>Prospectos del canal creados en el período. Sale de Bitrix24.</dd>
+      <dt>No califican</dt><dd>De esos generados, los descartados por no útiles. Sale de Bitrix24.</dd>
+      <dt>% no calificación</dt><dd>No califican dividido por generados.</dd>
+      <dt>CPL</dt><dd>Inversión dividida por generados. Sin inversión no se calcula.</dd>
+      <dt>Derivados</dt><dd>De esos generados, los convertidos, que pasaron al sector comercial. Sale de Bitrix24.</dd>
+      <dt>% de derivación</dt><dd>Derivados divididos por generados.</dd>
+      <dt>Presupuestados</dt><dd>Negociaciones del canal con fecha de presupuestado dentro del período. Sale de Bitrix24.</dd>
+      <dt>Cerrados</dt><dd>Negociaciones del canal ganadas con fecha de cierre dentro del período. Sale de Bitrix24.</dd>
+      <dt>% de win rate</dt><dd>Cerrados divididos por presupuestados.</dd>
+      <dt>MRR</dt><dd>Suma del monto de las negociaciones con fecha de cierre dentro del período, en dólares, como está cargado en Bitrix24.</dd>
+      <dt>Costo por venta</dt><dd>Inversión dividida por cerrados.</dd>
+    </dl>
+  </details>
+</div>
+
+<script>
+// Fechas, formatos, colores e íconos compartidos
+(function () {
+  const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  const ym = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+  const hoy = new Date();
+  const loc = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['US$ ', '']});
+  const entero = loc.format(',.0f');
+  const pct = loc.format('.0%');
+  const uno = loc.format(',.1f');
+  const dos = loc.format(',.2f');
+  // Todos los montos en dólares
+  function dinero(v) {
+    const a = Math.abs(v);
+    if (a >= 1e6) return 'US$ ' + uno(v / 1e6) + ' M';
+    if (a >= 1e5) return 'US$ ' + entero(v / 1e3) + ' mil';
+    if (a >= 100 || a === 0) return 'US$ ' + entero(v);
+    return 'US$ ' + dos(v);
+  }
+  const DINERO = new Set(['inversion', 'cpl', 'costoVenta', 'mrr']);
+  const PCT = new Set(['pctNoCalif', 'pctDerivacion', 'pctPresup', 'winRate', 'pctPresupGen', 'pctCerradoGen']);
+  const NS = 'http://www.w3.org/2000/svg';
+  const C = (cx, cy, r) => ['circle', {cx, cy, r}];
+  const P = (d) => ['path', {d}];
+  window.cx = {
+    MESES, ym, hoy, PCT,
+    mesActual: ym(hoy),
+    mesLabel: (m) => { if (!m) return '—'; const [y, mm] = m.split('-'); return MESES[Number(mm) - 1] + ' ' + y; },
+    mesesAtras: (n) => ym(new Date(hoy.getFullYear(), hoy.getMonth() - n, 1)),
+    fmt(field, v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return field === 'cpl' || field === 'costoVenta' ? 'Sin inversión' : '—';
+      if (DINERO.has(field)) return dinero(v);
+      if (PCT.has(field)) return pct(v);
+      return entero(v);
+    },
+    pct,
+    pp: (v) => uno(v * 100) + ' pp',
+    // true cuando subir es bueno, false cuando es malo, null si es neutro
+    bueno: {inversion: null, generados: true, noCalifican: false, derivados: true, presupuestados: true, cerrados: true, mrr: true,
+      cpl: false, costoVenta: false, pctNoCalif: false, pctDerivacion: true, pctPresup: true, winRate: true},
+    // Atajos de período: los trimestres del año en curso que ya empezaron, el año en curso y los últimos 6 meses
+    atajos() {
+      const y = hoy.getFullYear(), q = Math.floor(hoy.getMonth() / 3);
+      const lista = [];
+      for (let i = 0; i <= q; i++) lista.push({label: 'Q' + (i + 1) + ' ' + y, desde: ym(new Date(y, i * 3, 1)), hasta: ym(new Date(y, i * 3 + 2, 1))});
+      lista.push({label: 'Año en curso', desde: y + '-01', hasta: ym(hoy)});
+      lista.push({label: 'Último semestre', desde: ym(new Date(y, hoy.getMonth() - 5, 1)), hasta: ym(hoy)});
+      return lista;
+    },
+    atajoDe(desde, hasta) {
+      return window.cx.atajos().find((a) => a.desde === desde && a.hasta === hasta) || null;
+    },
+    // Por defecto, el trimestre en curso
+    defaults: {desde: ym(new Date(hoy.getFullYear(), Math.floor(hoy.getMonth() / 3) * 3, 1)), hasta: ym(new Date(hoy.getFullYear(), Math.floor(hoy.getMonth() / 3) * 3 + 2, 1))},
+    color: (i) => dash.colors[i % dash.colors.length],
+    // Cada canal toma un color fijo, en el orden del catálogo. Pasados los colores de la paleta,
+    // el canal toma un tono claro del color que repetiría
+    colorCanal(canal) {
+      const c = dash.data('canales');
+      const ids = c.status === 'ok' ? c.data.map((x) => x.canal) : [];
+      const i = Math.max(0, ids.indexOf(canal)), n = dash.colors.length;
+      return i < n ? dash.colors[i] : 'color-mix(in oklab, ' + dash.colors[i % n] + ' 45%, white)';
+    },
+    // Color de cada etapa del funnel
+    ETAPA: {generados: 0, derivados: 1, presupuestados: 3, cerrados: 2},
+    icono(spec) {
+      const svg = document.createElementNS(NS, 'svg');
+      svg.setAttribute('viewBox', '0 0 24 24');
+      svg.setAttribute('aria-hidden', 'true');
+      spec.forEach(([tag, attrs]) => {
+        const n = document.createElementNS(NS, tag);
+        Object.entries(attrs).forEach(([k, v]) => n.setAttribute(k, String(v)));
+        svg.append(n);
+      });
+      return svg;
+    },
+    ICONO_IR: [P('M7 17L17 7'), P('M8 7h9v9')],
+    ICONO_CANAL: {
+      meta: [P('M4 10v4a1 1 0 0 0 1 1h2l6 4V5L7 9H5a1 1 0 0 0-1 1z'), P('M17 9a4 4 0 0 1 0 6')],
+      google: [C(11, 11, 6.5), P('M20 20l-4.4-4.4')],
+      seo: [C(12, 12, 8.5), P('M3.5 12h17'), P('M12 3.5c2.4 2.6 3.6 5.4 3.6 8.5s-1.2 5.9-3.6 8.5c-2.4-2.6-3.6-5.4-3.6-8.5s1.2-5.9 3.6-8.5z')],
+      embajadores: [C(9, 8, 3.2), P('M3 19c.7-3 3-4.6 6-4.6s5.3 1.6 6 4.6'), P('M16 5.2a3 3 0 0 1 0 5.6M18 14.6c1.6.6 2.8 2 3.2 4.4')],
+      ferias: [['rect', {x: 3.5, y: 5, width: 17, height: 15, rx: 3}], P('M3.5 10h17M8 3v4M16 3v4')],
+      webinars: [['rect', {x: 3, y: 6, width: 13, height: 12, rx: 3}], P('M16 10.5l5-3v9l-5-3z')],
+      leadmagnets: [P('M6 3h4v9a2 2 0 0 0 4 0V3h4v9a6 6 0 0 1-12 0z'), P('M6 7h4M14 7h4')],
+      viajantes: [['rect', {x: 3, y: 7, width: 18, height: 13, rx: 3}], P('M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7'), P('M3 12.5h18')],
+      _: [C(12, 12, 4)],
+    },
+    periodoLabel(desde, hasta) {
+      if (!desde || !hasta) return '—';
+      if (desde === hasta) return window.cx.mesLabel(desde);
+      const [yd, md] = desde.split('-'), [yh, mh] = hasta.split('-');
+      if (yd === yh) return MESES[Number(md) - 1] + ' – ' + MESES[Number(mh) - 1] + ' ' + yh;
+      return window.cx.mesLabel(desde) + ' – ' + window.cx.mesLabel(hasta);
+    },
+  };
+  dash.setParams({desde: window.cx.defaults.desde, hasta: window.cx.defaults.hasta});
+})();
+</script>
+
+<script>
+dash.calc('base', {
+  inputs: ['muestra', 'registros'],
+  title: 'Datos mensuales por canal',
+  description: 'Una fila por canal y mes. Lo cargado en el panel reemplaza al ejemplo del mismo canal y mes.',
+  fn: (muestra, registros) => {
+    const n = (v) => (Number.isFinite(Number(v)) ? Number(v) : 0);
+    const filas = new Map();
+    const poner = (r, origen) => {
+      if (!r || !r.canal || !/^\d{4}-\d{2}$/.test(String(r.mes))) return;
+      filas.set(r.canal + '|' + r.mes, {
+        canal: String(r.canal), mes: String(r.mes), origen,
+        inversion: n(r.inversion), generados: n(r.generados ?? r.leads), noCalifican: n(r.noCalifican),
+        derivados: n(r.derivados), presupuestados: n(r.presupuestados), cerrados: n(r.cerrados ?? r.ventas), mrr: n(r.mrr),
+      });
+    };
+    (muestra || []).forEach((r) => poner(r, 'Ejemplo'));
+    (registros || []).forEach((r) => poner(r, 'Cargado'));
+    return [...filas.values()].sort((a, b) => a.mes.localeCompare(b.mes) || a.canal.localeCompare(b.canal));
+  },
+});
+
+dash.calc('porCanal', {
+  inputs: ['base', 'canales'],
+  title: 'Resultados por canal',
+  description: 'Sumas del rango de meses elegido y sus cocientes, para cada canal.',
+  fn: (base, canales) => {
+    const p = dash.params();
+    const desde = p.desde || '0000-00', hasta = p.hasta || '9999-99', canal = p.canal || '';
+    const campos = ['inversion', 'generados', 'noCalifican', 'derivados', 'presupuestados', 'cerrados', 'mrr'];
+    return canales.filter((c) => !canal || c.canal === canal).map((c) => {
+      const enRango = base.filter((r) => r.canal === c.canal && r.mes >= desde && r.mes <= hasta);
+      const s = {};
+      campos.forEach((k) => { s[k] = enRango.reduce((t, r) => t + r[k], 0); });
+      return {
+        canal: c.canal, nombre: c.nombre, link: c.link, panel: c.panel, ...s,
+        calificados: s.generados - s.noCalifican,
+        cpl: s.inversion > 0 && s.generados > 0 ? s.inversion / s.generados : null,
+        pctNoCalif: s.generados > 0 ? s.noCalifican / s.generados : null,
+        pctDerivacion: s.generados > 0 ? s.derivados / s.generados : null,
+        pctPresup: s.derivados > 0 ? s.presupuestados / s.derivados : null,
+        winRate: s.presupuestados > 0 ? s.cerrados / s.presupuestados : null,
+        costoVenta: s.inversion > 0 && s.cerrados > 0 ? s.inversion / s.cerrados : null,
+        mesesConDatos: enRango.length,
+        mesesEjemplo: enRango.filter((r) => r.origen === 'Ejemplo').length,
+      };
+    });
+  },
+});
+
+dash.calc('totales', {
+  inputs: ['porCanal', 'base', 'canales'],
+  title: 'Totales del período y del período anterior',
+  description: 'Suma de los canales mostrados; el período anterior tiene la misma cantidad de meses, justo antes del rango. En los porcentajes la variación es en puntos.',
+  fn: (porCanal, base, canales) => {
+    const p = dash.params();
+    const desde = p.desde || '0000-00', hasta = p.hasta || '9999-99', canal = p.canal || '';
+    const visibles = new Set(canales.filter((c) => !canal || c.canal === canal).map((c) => c.canal));
+    const aIdx = (m) => { const [y, mm] = m.split('-').map(Number); return y * 12 + mm - 1; };
+    const aMes = (i) => Math.floor(i / 12) + '-' + String((i % 12) + 1).padStart(2, '0');
+    const largo = aIdx(hasta) - aIdx(desde) + 1;
+    const antHasta = aMes(aIdx(desde) - 1), antDesde = aMes(aIdx(desde) - largo);
+    const campos = ['inversion', 'generados', 'noCalifican', 'derivados', 'presupuestados', 'cerrados', 'mrr'];
+    const armar = (periodo, rows) => {
+      const s = {periodo};
+      campos.forEach((k) => { s[k] = rows.reduce((t, r) => t + (r[k] || 0), 0); });
+      return {
+        ...s,
+        calificados: s.generados - s.noCalifican,
+        cpl: s.inversion > 0 && s.generados > 0 ? s.inversion / s.generados : null,
+        pctNoCalif: s.generados > 0 ? s.noCalifican / s.generados : null,
+        pctDerivacion: s.generados > 0 ? s.derivados / s.generados : null,
+        pctPresup: s.derivados > 0 ? s.presupuestados / s.derivados : null,
+        winRate: s.presupuestados > 0 ? s.cerrados / s.presupuestados : null,
+        costoVenta: s.inversion > 0 && s.cerrados > 0 ? s.inversion / s.cerrados : null,
+        pctPresupGen: s.generados > 0 ? s.presupuestados / s.generados : null,
+        pctCerradoGen: s.generados > 0 ? s.cerrados / s.generados : null,
+      };
+    };
+    const sel = armar('Seleccionado', porCanal);
+    const ant = armar('Anterior', base.filter((r) => visibles.has(r.canal) && r.mes >= antDesde && r.mes <= antHasta));
+    const variacion = {periodo: 'Variacion'};
+    [...campos, 'cpl', 'costoVenta'].forEach((k) => { variacion[k] = sel[k] != null && ant[k] ? sel[k] / ant[k] - 1 : null; });
+    ['pctNoCalif', 'pctDerivacion', 'pctPresup', 'winRate'].forEach((k) => { variacion[k] = sel[k] != null && ant[k] != null ? sel[k] - ant[k] : null; });
+    return [sel, ant, variacion];
+  },
+});
+</script>
+
+<script>
+// Valores sueltos: leen su propia marca
+function cxBuscar(el) {
+  const d = dash.data(el.dataset.source);
+  if (d.status !== 'ok' || !Array.isArray(d.data)) return {status: d.status};
+  const [k, v] = (el.dataset.where || '').split('=');
+  const row = d.data.find((r) => String(r[k]) === decodeURIComponent(v || ''));
+  return {status: 'ok', row};
+}
+
+dash.draw('val', (el) => {
+  const {status, row} = cxBuscar(el);
+  if (status === 'loading') { el.textContent = '—'; return; }
+  el.classList.remove('dash-skeleton');
+  if (status !== 'ok') { el.textContent = status === 'error' ? 'Error' : '—'; return; }
+  el.textContent = row ? cx.fmt(el.dataset.field, row[el.dataset.field]) : '—';
+});
+
+dash.draw('delta', (el) => {
+  const {status, row} = cxBuscar(el);
+  el.classList.remove('cx-up', 'cx-down');
+  if (status !== 'ok' || !row) { el.textContent = '—'; return; }
+  const f = el.dataset.field, v = row[f];
+  if (v === null || v === undefined) { el.textContent = 'sin comparación'; return; }
+  el.textContent = (v > 0 ? '↑ ' : v < 0 ? '↓ ' : '') + (cx.PCT.has(f) ? cx.pp(Math.abs(v)) : cx.pct(Math.abs(v)));
+  const b = cx.bueno[f];
+  if (b !== null && b !== undefined && v !== 0) el.classList.add((v > 0) === b ? 'cx-up' : 'cx-down');
+});
+
+dash.draw('periodo', (el) => { const p = dash.params(); el.textContent = cx.periodoLabel(p.desde, p.hasta); });
+// Aviso de datos de ejemplo: todos o parte
+dash.onData(() => {
+  const d = dash.data('porCanal');
+  const filas = d.status === 'ok' ? d.data : [];
+  const hay = filas.some((r) => r.mesesEjemplo > 0);
+  const todo = hay && filas.every((r) => r.mesesEjemplo === r.mesesConDatos);
+  document.querySelectorAll('#aviso-ejemplo').forEach((p) => { p.hidden = !hay; });
+  document.querySelectorAll('#aviso-ejemplo [data-aviso]').forEach((s) => { s.hidden = (s.dataset.aviso === 'todo') !== todo; });
+});
+
+// Colores fijos de íconos y leyendas
+document.querySelectorAll('.cx [data-c]').forEach((n) => { n.style.setProperty('--a', cx.color(Number(n.dataset.c))); });
+</script>
+
+<script>
+// Filtros
+function cxCerrarFechas() {
+  document.querySelectorAll('#pop-fechas').forEach((pop) => { pop.hidden = true; });
+  document.querySelectorAll('#btn-fechas').forEach((b) => { b.setAttribute('aria-expanded', 'false'); });
+}
+dash.draw('periodo-filtro', (el) => {
+  const p = dash.params();
+  const a = cx.atajoDe(p.desde, p.hasta);
+  el.textContent = a ? a.label : cx.periodoLabel(p.desde, p.hasta);
+});
+
+// Atajos y calendario de meses, en un solo panel
+dash.draw('fechas', {
+  mount(el) {
+    const st = {anio: null, inicio: null, custom: false};
+    const nodo = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+    const atajos = nodo('div', 'cx-presets');
+    const cal = nodo('div', 'cx-cal');
+    el.append(atajos, cal);
+    st.render = () => {
+      const p = dash.params();
+      const actual = cx.atajoDe(p.desde, p.hasta);
+      const custom = st.custom || !actual;
+      atajos.replaceChildren(...cx.atajos().map((a) => {
+        const b = nodo('button', 'cx-preset', a.label);
+        b.type = 'button';
+        b.setAttribute('aria-pressed', String(!custom && !!actual && actual.desde === a.desde && actual.hasta === a.hasta));
+        b.onclick = () => { st.custom = false; st.inicio = null; dash.setParams({desde: a.desde, hasta: a.hasta}); cxCerrarFechas(); };
+        return b;
+      }), (() => {
+        const b = nodo('button', 'cx-preset', 'Personalizado');
+        b.type = 'button';
+        b.setAttribute('aria-pressed', String(custom));
+        b.onclick = () => { st.custom = true; st.inicio = null; st.anio = Number((p.hasta || cx.mesActual).slice(0, 4)); st.render(); };
+        return b;
+      })());
+
+      cal.hidden = !custom;
+      if (!custom) { cal.replaceChildren(); return; }
+      const b = dash.data('base');
+      const anioHoy = cx.hoy.getFullYear();
+      const anios = (b.status === 'ok' ? b.data : []).map((r) => Number(r.mes.slice(0, 4)));
+      const anioMin = Math.min(anioHoy - 1, ...anios);
+      if (!st.anio) st.anio = Number((p.hasta || cx.mesActual).slice(0, 4));
+      st.anio = Math.max(anioMin, Math.min(anioHoy, st.anio));
+
+      const head = nodo('div', 'cx-cal-head');
+      const prev = nodo('button', 'cx-cal-nav', '‹');
+      prev.type = 'button'; prev.setAttribute('aria-label', 'Año anterior'); prev.disabled = st.anio <= anioMin;
+      prev.onclick = () => { st.anio -= 1; st.render(); };
+      const next = nodo('button', 'cx-cal-nav', '›');
+      next.type = 'button'; next.setAttribute('aria-label', 'Año siguiente'); next.disabled = st.anio >= anioHoy;
+      next.onclick = () => { st.anio += 1; st.render(); };
+      head.append(prev, nodo('b', '', String(st.anio)), next);
+
+      const grid = nodo('div', 'cx-cal-grid');
+      cx.MESES.forEach((nombre, i) => {
+        const m = st.anio + '-' + String(i + 1).padStart(2, '0');
+        const btn = nodo('button', 'cx-mes', nombre);
+        btn.type = 'button';
+        btn.setAttribute('aria-label', cx.mesLabel(m));
+        btn.disabled = m > cx.mesActual;
+        if (st.inicio) {
+          if (m === st.inicio) btn.classList.add('cx-extremo');
+        } else if (m >= p.desde && m <= p.hasta) {
+          btn.classList.add(m === p.desde || m === p.hasta ? 'cx-extremo' : 'cx-en-rango');
+        }
+        btn.onclick = () => {
+          if (!st.inicio) { st.inicio = m; st.render(); return; }
+          const [desde, hasta] = st.inicio <= m ? [st.inicio, m] : [m, st.inicio];
+          st.inicio = null;
+          dash.setParams({desde, hasta});
+          cxCerrarFechas();
+        };
+        grid.append(btn);
+      });
+      const ayuda = nodo('p', 'cx-cal-ayuda', st.inicio ? 'Ahora elegí el mes de fin.' : 'Elegí el mes de inicio y después el de fin.');
+      cal.replaceChildren(head, grid, ayuda);
+    };
+    return st;
+  },
+  update(el, st) { st.render(); },
+});
+
+document.querySelectorAll('#btn-fechas').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const pop = document.querySelector('#pop-fechas');
+    if (!pop) return;
+    const abrir = pop.hidden;
+    pop.hidden = !abrir;
+    btn.setAttribute('aria-expanded', String(abrir));
+  });
+});
+// Se cierra con un clic afuera o con Escape
+document.addEventListener('click', (e) => {
+  if (!e.composedPath().some((n) => n && n.id === 'filtro-fechas')) cxCerrarFechas();
+});
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') cxCerrarFechas(); });
+
+dash.draw('sel-canal', (sel) => {
+  const d = dash.data('canales');
+  sel.replaceChildren(new Option('Todos los canales', ''), ...(d.status === 'ok' ? d.data : []).map((c) => new Option(c.nombre, c.canal)));
+  sel.value = dash.params().canal || '';
+  sel.onchange = () => dash.setParams({canal: sel.value});
+});
+</script>
+
+<script>
+// Inversión por canal, funnel y tabla
+function cxNodo(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+function cxMarca(n, source, field, clave, valor) {
+  n.dataset.source = source; n.dataset.field = field; n.dataset.where = clave + '=' + encodeURIComponent(valor);
+  return n;
+}
+function cxSeleccionado() {
+  const d = dash.data('totales');
+  return {status: d.status, r: d.status === 'ok' ? d.data.find((x) => x.periodo === 'Seleccionado') : null};
+}
+// Ancho de cada etapa del funnel, como parte de los generados (con un mínimo para que se vea)
+function cxAncho(r, etapa) {
+  if (!r || !r.generados) return 0;
+  return etapa === 'generados' ? 1 : Math.max(0.04, r[etapa] / r.generados);
+}
+
+dash.draw('inv-barra', (el) => {
+  const d = dash.data('porCanal');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const filas = d.data.filter((r) => r.inversion > 0);
+  el.replaceChildren(...filas.map((r) => {
+    const seg = cxNodo('i', 'cx-fill');
+    seg.style.setProperty('--a', cx.colorCanal(r.canal));
+    seg.style.flex = r.inversion + ' 1 0';
+    seg.title = r.nombre + ': ' + cx.fmt('inversion', r.inversion);
+    return seg;
+  }));
+});
+
+dash.draw('inv-leyenda', (el) => {
+  const d = dash.data('porCanal');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  el.replaceChildren(...[...d.data].sort((a, b) => b.inversion - a.inversion).map((r) => {
+    const item = cxNodo('span');
+    const punto = cxNodo('i', 'cx-dot');
+    punto.style.setProperty('--a', cx.colorCanal(r.canal));
+    item.append(punto, document.createTextNode(r.nombre + ' '), cxMarca(cxNodo('b', '', cx.fmt('inversion', r.inversion)), 'porCanal', 'inversion', 'canal', r.canal));
+    return item;
+  }));
+});
+
+// Canal más barato y más caro para un costo (CPL o costo por venta)
+dash.draw('rango', (el) => {
+  const d = dash.data('porCanal');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const f = el.dataset.field;
+  const con = d.data.filter((r) => r[f] != null).sort((a, b) => a[f] - b[f]);
+  if (con.length < 2) { el.replaceChildren(); return; }
+  const fila = (label, r) => {
+    const nombre = cxNodo('span');
+    const punto = cxNodo('i', 'cx-dot');
+    punto.style.setProperty('--a', cx.colorCanal(r.canal));
+    nombre.append(punto, document.createTextNode(r.nombre));
+    return [cxNodo('span', '', label), nombre, cxMarca(cxNodo('b', '', cx.fmt(f, r[f])), 'porCanal', f, 'canal', r.canal)];
+  };
+  el.replaceChildren(...fila('Más bajo', con[0]), ...fila('Más alto', con[con.length - 1]));
+});
+
+dash.draw('fun-barra', (el) => {
+  const {status, r} = cxSeleccionado();
+  if (status === 'loading') { el.replaceChildren(); return; }
+  if (status !== 'ok') { el.replaceChildren(cxNodo('p', 'cx-note cx-err', 'No se pudo cargar el funnel.')); return; }
+  const etapa = el.dataset.etapa;
+  if (!r || !r.generados) { el.replaceChildren(etapa === 'generados' ? cxNodo('p', 'cx-note', 'No hay leads generados en el rango elegido.') : ''); return; }
+  const caja = cxNodo('div');
+  caja.style.width = (cxAncho(r, etapa) * 100) + '%';
+  const seg = (color, peso) => {
+    const s = cxNodo('div', 'cx-fun-seg cx-hatch');
+    s.style.setProperty('--a', color);
+    s.style.flex = peso + ' 1 0';
+    return s;
+  };
+  if (etapa === 'generados') {
+    if (r.calificados > 0) caja.append(seg(cx.color(cx.ETAPA.generados), r.calificados));
+    if (r.noCalifican > 0) caja.append(seg('var(--color-fg-muted)', r.noCalifican));
+  } else {
+    caja.append(seg(cx.color(cx.ETAPA[etapa]), 1));
+  }
+  el.replaceChildren(caja);
+});
+
+dash.draw('fun-conector', (el) => {
+  const {status, r} = cxSeleccionado();
+  el.replaceChildren();
+  if (status !== 'ok' || !r || !r.generados) return;
+  const w = el.parentElement ? el.parentElement.clientWidth : 0, h = 42;
+  if (!w) return;
+  const de = el.dataset.desde, a = el.dataset.hasta;
+  // Arriba: lo que sigue en el funnel de la etapa anterior (en generados, solo los que califican)
+  const wDe = cxAncho(r, de) * w;
+  const x0 = (w - wDe) / 2;
+  const x1 = de === 'generados' ? x0 + wDe * (r.calificados / r.generados) : x0 + wDe;
+  const wA = cxAncho(r, a) * w;
+  const puntos = [[x0 + 2, 0], [x1 - 2, 0], [(w + wA) / 2 - 2, h], [(w - wA) / 2 + 2, h]];
+  const svg = d3.select(el).append('svg').attr('width', w).attr('height', h).attr('aria-hidden', 'true');
+  svg.append('polygon').attr('points', puntos.map((p) => p.join(',')).join(' '))
+    .style('fill', 'color-mix(in srgb, ' + cx.color(cx.ETAPA[a]) + ' 16%, transparent)');
+});
+
+// Tabla comparativa
+dash.draw('tabla', (tbody) => {
+  const d = dash.data('porCanal');
+  if (d.status !== 'ok') { tbody.replaceChildren(); return; }
+  const cols = ['nombre', 'inversion', 'generados', 'pctNoCalif', 'cpl', 'derivados', 'pctDerivacion', 'presupuestados', 'cerrados', 'winRate', 'mrr', 'costoVenta'];
+  const filas = [...d.data].sort((a, b) => b.cerrados - a.cerrados || b.generados - a.generados);
+  tbody.replaceChildren(...filas.map((r) => {
+    const tr = document.createElement('tr');
+    tr.dataset.key = r.canal;
+    cols.forEach((k) => {
+      const td = cxNodo('td');
+      if (k === 'nombre') {
+        const celda = cxNodo('span', 'cx-canal-celda');
+        const punto = cxNodo('span', 'cx-tdot');
+        punto.style.setProperty('--a', cx.colorCanal(r.canal));
+        celda.append(punto, cxNodo('span', '', r.nombre));
+        // Botón al panel propio del canal; solo enlaces web
+        if (typeof r.link === 'string' && /^https?:\/\//.test(r.link)) {
+          const a = cxNodo('a', 'cx-ver', 'Ver panel');
+          a.href = r.link; a.target = '_blank'; a.rel = 'noopener';
+          if (r.panel) a.title = r.panel;
+          a.setAttribute('aria-label', 'Ver panel de ' + r.nombre);
+          a.append(cx.icono(cx.ICONO_IR));
+          celda.append(a);
+        } else {
+          celda.append(cxNodo('span', 'cx-sin-panel', 'Sin panel'));
+        }
+        td.append(celda);
+      } else {
+        td.textContent = cx.fmt(k, r[k]);
+      }
+      tr.append(td);
+    });
+    return tr;
+  }));
+});
+</script>
+

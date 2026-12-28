@@ -40,3 +40,8 @@ paneles:
     link: https://claude.ai/artifact/779bS3z1LbyxgviD6Ug12K   # creado el 01/12/2026; diseño aprobado por Joana el 03/12
     archivo: leadmagnet/panel/index.html   # no se commitea (trae nombres); se rearma en cada corrida
     en_ensayo: publicar
+  canales_adquisicion:
+    nombre: Canales de adquisición
+    link: https://claude.ai/artifact/P6vF98zsbo4g6XD8QRHkJG   # de otra cuenta, con permiso de edición; lo mantengo desde el 28/12/2026
+    archivo: dashboard/canales.html   # la página; los datos se escriben en la base del panel (procedimientos/canales.md)
+    en_ensayo: publicar

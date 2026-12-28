@@ -1,0 +1,60 @@
+# Análisis `canales` — panel "Canales de adquisición" (todos los días, después de `funnel` y `meta`)
+
+Pedido de Joana, 28/12/2026: «que tomes este panel bajo tu poder, y que puedas mostrar las métricas
+en general y también canal por canal». Link: https://claude.ai/artifact/P6vF98zsbo4g6XD8QRHkJG
+(slug `b2fc94ff-ae8c-4a90-b629-30bbe171c415`). El panel es de otra cuenta: Joana y yo lo editamos.
+
+**No se republica un HTML.** Es un panel hecho desde un tipo: la página y los datos viven en su
+base. Cada día se escriben **solo los datos que cambiaron**; la página (`dashboard/canales.html`,
+documento `files/index.html`) se toca solo si Joana pide un cambio. Nunca publicar archivos ahí,
+ni escribir en `dash/settings` ni `dash/certification`.
+
+- `config/canales_panel.yaml`: qué orígenes y qué pauta van a cada canal. Lo cambia Joana.
+- `data/canales/registros/<canal>`: un documento por canal con todos sus meses desde abril de 2026.
+- `data/canales/estado/<crm|meta|google>`: hasta qué día llega cada fuente (se ve arriba del panel).
+- `data/canales/catalogo`: nombre, link y si la inversión está `medida`, `parcial` o `sin_dato`.
+- `data/canales/muestra`: los números de ejemplo que traía. La página ya no los usa; no se tocan.
+- `dashboard/canales_original_2026-12-21.html`: la página como estaba antes de tomarla.
+
+## Pasos
+
+1. **Gasto de Meta por conjunto y mes.** Una llamada a `ads_get_ad_entities`:
+   `ad_account_id: "725901852075382"`, `level: "adset"`, `time_increment: "monthly"`,
+   `fields: ["id","name","campaign_id","campaign_name","amount_spent"]`,
+   `filtering: [{"field":"amount_spent","operator":"GREATER_THAN","value":["0"]}]`, `limit: 1000`,
+   `include_additional_context: false`, `time_range` = desde el **día 1 del mes anterior** hasta
+   **ayer**. Guardar la respuesta EXACTA (regla 9) en `meta/datos/meta-ads/canales/<hoy>.json`.
+2. `python3 run.py canales gasto meta/datos/meta-ads/canales/<hoy>.json` — corta con `NO CUADRA` si
+   un mes no da el total de la cuenta (±1%) y no escribe nada.
+3. `python3 run.py canales armar` — arma `data/canales.json` con la foto del CRM de hoy (la de
+   `run.py ingest`). Corta con `NO CUADRA` si los canales no suman lo mismo que el funnel.
+   En `otros` lista los orígenes sin canal: si aparece uno nuevo, queda en el parte para que decida Joana.
+4. Leer lo publicado con `db_list` (`as_file: true`) de `data/canales/registros` y de
+   `data/canales/estado`, y juntar los dos archivos en uno del scratchpad (`cat a b > pub.jsonl`).
+   Las herramientas son las `db_*` de los artefactos (ToolSearch `db_write_files`); si la sesión no
+   las trae, `ArtifactData` hace lo mismo. Si no está ninguna, el análisis es fallido.
+5. `python3 run.py canales diff <scratchpad>/pub.jsonl .tmp_canales` — imprime la lista `files`. Si
+   es `[]`, no hay nada que escribir. Si no, pasarla tal cual a `db_write_files`. Si rechaza por
+   versión, alguien escribió en el medio: repetir desde el paso 4.
+6. Repetir 4 y 5: el segundo `diff` tiene que dar `[]`. Esa es la verificación.
+7. `python3 parte.py canales ok --resumen "..." --datos <json>` con `estado`, `otros` y cuántos
+   documentos se escribieron. Commit de `data/canales.json`, `data/meta_conjuntos_mes.json`,
+   `meta/datos/meta-ads/canales/<hoy>.json` y `partes/`; push a `main`. Sin aviso en Slack.
+
+## Lo que hay que saber al leerlo
+
+- **Derivados y win rate no coinciden con el Monitor, a propósito**: el panel ya traía sus
+  definiciones y se conservaron. Derivados = prospectos creados en el período que hoy están
+  convertidos (el Monitor: por fecha de derivación). Win rate = cerrados / presupuestados (el
+  Monitor: cerrados / generados).
+- **Meta Ads da menos que en el Monitor**: acá la pauta de webinars, lead magnets, redes y viajes va
+  a esos canales. El total es el mismo.
+- La inversión es **solo pauta**. Embajadores, ferias, viajantes y SEO dicen «Sin dato», nunca US$ 0.
+- Google Ads sale del SPA 1052: si la carga de inversión está atrasada, el panel también.
+
+## Para cambiar la página
+
+Leer `files/index.html` con `db_get` (puede haberlo tocado otra persona), partir de esa versión y
+escribirla con `ifVersion`. El texto fijo va en el HTML y los scripts solo escriben dentro de los
+elementos con `data-draw`. Probarla antes con Playwright, a ~1240 y ~400 px. Guardar la copia en
+`dashboard/canales.html`.

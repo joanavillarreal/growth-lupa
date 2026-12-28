@@ -1,0 +1,897 @@
+{
+ "meses": {
+  "2026-04": [
+   {
+    "id": "120243082960720427",
+    "conjunto": "Clientes Potenciales GEM",
+    "campana_id": "120243082960730427",
+    "campana": "Clientes Potenciales - Alta Intencion GEM",
+    "ars": 71222.01
+   },
+   {
+    "id": "120241278743150427",
+    "conjunto": "Conjunto - Similares IG y FB",
+    "campana_id": "120241278743120427",
+    "campana": "Yamil | Campaña de Formularios - CENTRO Argentina",
+    "ars": 443345.34
+   },
+   {
+    "id": "120241277654730427",
+    "conjunto": "Conjunto - Similares IG y FB",
+    "campana_id": "120241274779960427",
+    "campana": "Yamil | Campaña de Formularios - NO Argentina",
+    "ars": 101805.46
+   },
+   {
+    "id": "120230191224420427",
+    "conjunto": "Segmentación / interés",
+    "campana_id": "120227895076130427",
+    "campana": "5. Campaña de Seguidores",
+    "ars": 44745.7
+   },
+   {
+    "id": "120213467835220427",
+    "conjunto": "Sitio Web",
+    "campana_id": "120213467834900427",
+    "campana": "Trafico Boxer web",
+    "ars": 16009.77
+   },
+   {
+    "id": "120213345092810427",
+    "conjunto": "Nuevo conjunto de anuncios de Interacción",
+    "campana_id": "120213345092770427",
+    "campana": "Interacción Contenido - Feed",
+    "ars": 6025.76
+   },
+   {
+    "id": "120236440701170427",
+    "conjunto": "Reprod. a video",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 351713.55
+   },
+   {
+    "id": "120246624977370427",
+    "conjunto": "After Automechanika",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 90755.5
+   },
+   {
+    "id": "120242176759510427",
+    "conjunto": "Lead Magnet",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 13727.6
+   }
+  ],
+  "2026-05": [
+   {
+    "id": "120241278743150427",
+    "conjunto": "Conjunto - Similares IG y FB",
+    "campana_id": "120241278743120427",
+    "campana": "Yamil | Campaña de Formularios - CENTRO Argentina",
+    "ars": 464166.55
+   },
+   {
+    "id": "120236853329790427",
+    "conjunto": "3. Publico Mix",
+    "campana_id": "120236853329700427",
+    "campana": "2. Campaña de Conversiones - Copia",
+    "ars": 53631.24
+   },
+   {
+    "id": "120230191224420427",
+    "conjunto": "Segmentación / interés",
+    "campana_id": "120227895076130427",
+    "campana": "5. Campaña de Seguidores",
+    "ars": 50681.46
+   },
+   {
+    "id": "120236440701170427",
+    "conjunto": "Reprod. a video",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 618763.65
+   },
+   {
+    "id": "120244530275810427",
+    "conjunto": "Campaña Webinar Marketing",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 35336.15
+   },
+   {
+    "id": "120242176759510427",
+    "conjunto": "Lead Magnet",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 128828.54
+   }
+  ],
+  "2026-06": [
+   {
+    "id": "120241278743150427",
+    "conjunto": "Conjunto - Similares IG y FB",
+    "campana_id": "120241278743120427",
+    "campana": "Yamil | Campaña de Formularios - CENTRO Argentina",
+    "ars": 454336.13
+   },
+   {
+    "id": "120236853329790427",
+    "conjunto": "3. Publico Mix",
+    "campana_id": "120236853329700427",
+    "campana": "2. Campaña de Conversiones - Copia",
+    "ars": 1598.34
+   },
+   {
+    "id": "120230191224420427",
+    "conjunto": "Segmentación / interés",
+    "campana_id": "120227895076130427",
+    "campana": "5. Campaña de Seguidores",
+    "ars": 84580.1
+   },
+   {
+    "id": "120236440701170427",
+    "conjunto": "Reprod. a video",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 601782.57
+   },
+   {
+    "id": "120242176759510427",
+    "conjunto": "Lead Magnet",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 29278.47
+   }
+  ],
+  "2026-07": [
+   {
+    "id": "120253037138730427",
+    "conjunto": "Nuevo conjunto de anuncios de Tráfico",
+    "campana_id": "120253037138720427",
+    "campana": "JY | Awareness Boxer Taller",
+    "ars": 20636.75
+   },
+   {
+    "id": "120252520886260427",
+    "conjunto": "Campaña Demo Masiva - Santiago",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 47454.79
+   },
+   {
+    "id": "120241278743150427",
+    "conjunto": "Conjunto - Similares IG y FB",
+    "campana_id": "120241278743120427",
+    "campana": "Yamil | Campaña de Formularios - CENTRO Argentina",
+    "ars": 192540.62
+   },
+   {
+    "id": "120236440701170427",
+    "conjunto": "Reprod. a video",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 192577.49
+   },
+   {
+    "id": "120252699641350427",
+    "conjunto": "Conversión segmentación similar",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 183252.93
+   },
+   {
+    "id": "120253242365110427",
+    "conjunto": "Campaña Demo Masiva - Santiago - 13 AGO",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 9487.23
+   },
+   {
+    "id": "120253191497490427",
+    "conjunto": "Clases de IA en vivo - Joa y Pri",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 12541.85
+   },
+   {
+    "id": "120253156317990427",
+    "conjunto": "Conversión segmentación similar - Copia",
+    "campana_id": "120252850500290427",
+    "campana": "JY | Conversiones - Copia - Boton a WhatsApp",
+    "ars": 25939.99
+   },
+   {
+    "id": "120253075036510427",
+    "conjunto": "Serie Datos e IA",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 22191.66
+   },
+   {
+    "id": "120252913385100427",
+    "conjunto": "Campaña Presencialidad Rosario",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 31673.66
+   },
+   {
+    "id": "120252912986530427",
+    "conjunto": "Campaña Demo Masiva - Luciana - 30JUL",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 82898.28
+   },
+   {
+    "id": "120252850500300427",
+    "conjunto": "Error - Conversión segmentación similar",
+    "campana_id": "120252850500290427",
+    "campana": "JY | Conversiones - Copia - Boton a WhatsApp",
+    "ars": 67850.84
+   },
+   {
+    "id": "120252700778940427",
+    "conjunto": "Remarketing",
+    "campana_id": "120252700778930427",
+    "campana": "JY | Remarketing",
+    "ars": 141959.34
+   },
+   {
+    "id": "120252699394260427",
+    "conjunto": "Redirección al perfil de Instagram - Segmentación manual",
+    "campana_id": "120252699394270427",
+    "campana": "JY | Awareness",
+    "ars": 59060.5
+   },
+   {
+    "id": "120252515542650427",
+    "conjunto": "Campaña Presencialidad Cordoba",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 61610.46
+   }
+  ],
+  "2026-08": [
+   {
+    "id": "120253668961540427",
+    "conjunto": "Guia | Boxer Taller",
+    "campana_id": "120253668961530427",
+    "campana": "JY | Interaccion Boxer Taller",
+    "ars": 8976.59
+   },
+   {
+    "id": "120253037138730427",
+    "conjunto": "Nuevo conjunto de anuncios de Tráfico",
+    "campana_id": "120253037138720427",
+    "campana": "JY | Awareness Boxer Taller",
+    "ars": 51777.74
+   },
+   {
+    "id": "120252699641350427",
+    "conjunto": "Conversión segmentación similar",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 218079.46
+   },
+   {
+    "id": "120253810672200427",
+    "conjunto": "Entrevista en vivo - Campana Repuestos",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 22102.59
+   },
+   {
+    "id": "120253777104470427",
+    "conjunto": "Campaña Presencialidad Neuquen",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 32284.07
+   },
+   {
+    "id": "120253497794600427",
+    "conjunto": "Demo en VIVO Presencial",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 23052.87
+   },
+   {
+    "id": "120253242365110427",
+    "conjunto": "Campaña Demo Masiva - Santiago - 13 AGO",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 56062.22
+   },
+   {
+    "id": "120253191497490427",
+    "conjunto": "Clases de IA en vivo - Joa y Pri",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 59314.72
+   },
+   {
+    "id": "120253156317990427",
+    "conjunto": "Conversión segmentación similar - Copia",
+    "campana_id": "120252850500290427",
+    "campana": "JY | Conversiones - Copia - Boton a WhatsApp",
+    "ars": 153746.3
+   },
+   {
+    "id": "120253075036510427",
+    "conjunto": "Serie Datos e IA",
+    "campana_id": "120236440701180427",
+    "campana": "7. Clientes potenciales - formulario - Copia",
+    "ars": 57511.88
+   },
+   {
+    "id": "120252700778940427",
+    "conjunto": "Remarketing",
+    "campana_id": "120252700778930427",
+    "campana": "JY | Remarketing",
+    "ars": 186586.75
+   },
+   {
+    "id": "120252699394260427",
+    "conjunto": "Redirección al perfil de Instagram - Segmentación manual",
+    "campana_id": "120252699394270427",
+    "campana": "JY | Awareness",
+    "ars": 77859.76
+   }
+  ],
+  "2026-09": [
+   {
+    "id": "120254402437330427",
+    "conjunto": "Mecanicos-Intereses + LAL Seguidores IG",
+    "campana_id": "120254402425170427",
+    "campana": "JY | Awareness Boxer Taller (AGENTE META)",
+    "ars": 27765.76
+   },
+   {
+    "id": "120254620299850427",
+    "conjunto": "Bariloche - Frio - LAL CRM - Placa",
+    "campana_id": "120254620299840427",
+    "campana": "JY | Viajes Presenciales Santiago",
+    "ars": 1390.57
+   },
+   {
+    "id": "120253037138730427",
+    "conjunto": "Nuevo conjunto de anuncios de Tráfico",
+    "campana_id": "120253037138720427",
+    "campana": "JY | Awareness Boxer Taller",
+    "ars": 32631.56
+   },
+   {
+    "id": "120252699641350427",
+    "conjunto": "Conversión segmentación similar",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 295855.76
+   },
+   {
+    "id": "120254602445160427",
+    "conjunto": "rabacion Clases de IA | LAL video + apertura form",
+    "campana_id": "120254602445140427",
+    "campana": "JY | Cursos y Webinars (AGENTE META)",
+    "ars": 3859.84
+   },
+   {
+    "id": "120254486200060427",
+    "conjunto": "Conversión - LAL Envio formulario 1-2% (AGENTE META)",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 24471.69
+   },
+   {
+    "id": "120254275276570427",
+    "conjunto": "Conjunto 2 - Publico Probado",
+    "campana_id": "120254108819070427",
+    "campana": "JY | Webinar Mostrador - 17 SEPT 2026",
+    "ars": 25059.35
+   },
+   {
+    "id": "120254108819080427",
+    "conjunto": "Conjunto 1 - Frio nacional",
+    "campana_id": "120254108819070427",
+    "campana": "JY | Webinar Mostrador - 17 SEPT 2026",
+    "ars": 27837.25
+   },
+   {
+    "id": "120254102057320427",
+    "conjunto": "San Juan- Frio - LAL CRM - Video",
+    "campana_id": "120254099466780427",
+    "campana": "JY | Viajes Presenciales Luciana",
+    "ars": 67056.63
+   },
+   {
+    "id": "120254101460370427",
+    "conjunto": "San Juan- RMK - Placas",
+    "campana_id": "120254099466780427",
+    "campana": "JY | Viajes Presenciales Luciana",
+    "ars": 12785.37
+   },
+   {
+    "id": "120254099466790427",
+    "conjunto": "Mendoza - Frio - LAL CRM - Video",
+    "campana_id": "120254099466780427",
+    "campana": "JY | Viajes Presenciales Luciana",
+    "ars": 45316.67
+   },
+   {
+    "id": "120253156317990427",
+    "conjunto": "Conversión segmentación similar - Copia",
+    "campana_id": "120252850500290427",
+    "campana": "JY | Conversiones - Copia - Boton a WhatsApp",
+    "ars": 9042.02
+   },
+   {
+    "id": "120252700778940427",
+    "conjunto": "Remarketing",
+    "campana_id": "120252700778930427",
+    "campana": "JY | Remarketing",
+    "ars": 156110.07
+   },
+   {
+    "id": "120252699394260427",
+    "conjunto": "Redirección al perfil de Instagram - Segmentación manual",
+    "campana_id": "120252699394270427",
+    "campana": "JY | Awareness",
+    "ars": 75242.28
+   }
+  ],
+  "2026-10": [
+   {
+    "id": "120254402437330427",
+    "conjunto": "Mecanicos-Intereses + LAL Seguidores IG",
+    "campana_id": "120254402425170427",
+    "campana": "JY | Awareness Boxer Taller (AGENTE META)",
+    "ars": 92008.33
+   },
+   {
+    "id": "120254957791190427",
+    "conjunto": "Córdoba | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 20664.45
+   },
+   {
+    "id": "120254620299850427",
+    "conjunto": "Bariloche - Frio - LAL CRM - Placa",
+    "campana_id": "120254620299840427",
+    "campana": "JY | Viajes Presenciales Santiago",
+    "ars": 10312.02
+   },
+   {
+    "id": "120252699641350427",
+    "conjunto": "Conversión segmentación similar",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 470067.26
+   },
+   {
+    "id": "120254917812760427",
+    "conjunto": "Conversión - LAL Inscriptos webinars 2% (AGENTE META)",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 54244.06
+   },
+   {
+    "id": "120254877253440427",
+    "conjunto": "Lu - Baradero 100km - LAL IG + video",
+    "campana_id": "120254877248420427",
+    "campana": "JY | Visitas a tu Local (AGENTE META)",
+    "ars": 27276.5
+   },
+   {
+    "id": "120254876351610427",
+    "conjunto": "Rosario | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 25084.27
+   },
+   {
+    "id": "120254876349870427",
+    "conjunto": "Salta | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 24942.31
+   },
+   {
+    "id": "120254876346930427",
+    "conjunto": "Neuquen | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 25012.23
+   },
+   {
+    "id": "120254876342440427",
+    "conjunto": "San Juan | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 24872.16
+   },
+   {
+    "id": "120254876330970427",
+    "conjunto": "Mendoza | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 25077.55
+   },
+   {
+    "id": "120254717011640427",
+    "conjunto": "Conjunto 2 - Similares",
+    "campana_id": "120254717004450427",
+    "campana": "JY | Webinar Orden Stock (AGENTE META)",
+    "ars": 21726.35
+   },
+   {
+    "id": "120254717010430427",
+    "conjunto": "Conjunto 1 - Publico Probado",
+    "campana_id": "120254717004450427",
+    "campana": "JY | Webinar Orden Stock (AGENTE META)",
+    "ars": 50288.17
+   },
+   {
+    "id": "120254694684840427",
+    "conjunto": "Conversión - LAL Vieron video 1-3% (AGENTE META)",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 59696.44
+   },
+   {
+    "id": "120254602445160427",
+    "conjunto": "rabacion Clases de IA | LAL video + apertura form",
+    "campana_id": "120254602445140427",
+    "campana": "JY | Cursos y Webinars (AGENTE META)",
+    "ars": 42492.42
+   },
+   {
+    "id": "120254486200060427",
+    "conjunto": "Conversión - LAL Envio formulario 1-2% (AGENTE META)",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 16520.76
+   },
+   {
+    "id": "120252700778940427",
+    "conjunto": "Remarketing",
+    "campana_id": "120252700778930427",
+    "campana": "JY | Remarketing",
+    "ars": 153498.24
+   },
+   {
+    "id": "120252699394260427",
+    "conjunto": "Redirección al perfil de Instagram - Segmentación manual",
+    "campana_id": "120252699394270427",
+    "campana": "JY | Awareness",
+    "ars": 76530.17
+   }
+  ],
+  "2026-11": [
+   {
+    "id": "120255409590810427",
+    "conjunto": "LAL Vieron reels Sorteo + Expo - Taller",
+    "campana_id": "120255330571790427",
+    "campana": "JY | Clientes potenciales Boxer Taller (AGENTE META)",
+    "ars": 29656.04
+   },
+   {
+    "id": "120255364867800427",
+    "conjunto": "Frio repuesteras - LAL CRM + intereses",
+    "campana_id": "120255364860950427",
+    "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
+    "ars": 39483.41
+   },
+   {
+    "id": "120254402437330427",
+    "conjunto": "Mecanicos-Intereses + LAL Seguidores IG",
+    "campana_id": "120254402425170427",
+    "campana": "JY | Awareness Boxer Taller (AGENTE META)",
+    "ars": 90667.12
+   },
+   {
+    "id": "120255552534680427",
+    "conjunto": "Entre Rios | Interaccion IG 120d | Provincias",
+    "campana_id": "120255551393030427",
+    "campana": "JY | Conversiones Entre Rios (AGENTE META)",
+    "ars": 11960.97
+   },
+   {
+    "id": "120255551404880427",
+    "conjunto": "Entre Rios | LAL CRM + perfil | Provincias",
+    "campana_id": "120255551393030427",
+    "campana": "JY | Conversiones Entre Rios (AGENTE META)",
+    "ars": 12472.55
+   },
+   {
+    "id": "120254957791190427",
+    "conjunto": "Córdoba | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 54806.37
+   },
+   {
+    "id": "120255185335230427",
+    "conjunto": "Conversión - LAL Vieron videos producto 2% (AGENTE META)",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 192658.28
+   },
+   {
+    "id": "120252699641350427",
+    "conjunto": "Conversión segmentación similar",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 409995.62
+   },
+   {
+    "id": "120255656523380427",
+    "conjunto": "Conjunto 2 - WhatsApp - Publico probado",
+    "campana_id": "120255656510910427",
+    "campana": "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+    "ars": 2677.22
+   },
+   {
+    "id": "120255656522700427",
+    "conjunto": "Conjunto 1 - Formulario - Publico probado",
+    "campana_id": "120255656510910427",
+    "campana": "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+    "ars": 3894.05
+   },
+   {
+    "id": "120255325135500427",
+    "conjunto": "Córdoba - Frio - LAL video + perfil - Video",
+    "campana_id": "120254099466780427",
+    "campana": "JY | Viajes Presenciales Luciana",
+    "ars": 30924.31
+   },
+   {
+    "id": "120255324962840427",
+    "conjunto": "Conjunto 2 - Similares",
+    "campana_id": "120255141033740427",
+    "campana": "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+    "ars": 21112.11
+   },
+   {
+    "id": "120255223047860427",
+    "conjunto": "Córdoba - Frio - LAL IG + Negociaciones - Video",
+    "campana_id": "120254099466780427",
+    "campana": "JY | Viajes Presenciales Luciana",
+    "ars": 12930.11
+   },
+   {
+    "id": "120255223045930427",
+    "conjunto": "Córdoba - Frio - LAL CRM - Video",
+    "campana_id": "120254099466780427",
+    "campana": "JY | Viajes Presenciales Luciana",
+    "ars": 67799.72
+   },
+   {
+    "id": "120255155004620427",
+    "conjunto": "Santi - La Plata y Sur - LAL IG + video",
+    "campana_id": "120254877248420427",
+    "campana": "JY | Visitas a tu Local (AGENTE META)",
+    "ars": 44296.53
+   },
+   {
+    "id": "120255141033940427",
+    "conjunto": "Conjunto 1 - Publico Probado",
+    "campana_id": "120255141033740427",
+    "campana": "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+    "ars": 61406.9
+   },
+   {
+    "id": "120254917812760427",
+    "conjunto": "Conversión - LAL Inscriptos webinars 2% (AGENTE META)",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 12371.57
+   },
+   {
+    "id": "120254877253440427",
+    "conjunto": "Lu - Baradero 100km - LAL IG + video",
+    "campana_id": "120254877248420427",
+    "campana": "JY | Visitas a tu Local (AGENTE META)",
+    "ars": 59567.39
+   },
+   {
+    "id": "120254876351610427",
+    "conjunto": "Rosario | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 30309.25
+   },
+   {
+    "id": "120254876349870427",
+    "conjunto": "Salta | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 9267.3
+   },
+   {
+    "id": "120254876346930427",
+    "conjunto": "Neuquen | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 59563.54
+   },
+   {
+    "id": "120254876342440427",
+    "conjunto": "San Juan | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 20898.58
+   },
+   {
+    "id": "120254876330970427",
+    "conjunto": "Mendoza | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 9632.03
+   },
+   {
+    "id": "120252700778940427",
+    "conjunto": "Remarketing",
+    "campana_id": "120252700778930427",
+    "campana": "JY | Remarketing",
+    "ars": 148737.14
+   },
+   {
+    "id": "120252699394260427",
+    "conjunto": "Redirección al perfil de Instagram - Segmentación manual",
+    "campana_id": "120252699394270427",
+    "campana": "JY | Awareness",
+    "ars": 75871.08
+   }
+  ],
+  "2026-12": [
+   {
+    "id": "120255961614490427",
+    "conjunto": "Frio calculadora - LAL 1% interaccion Instagram",
+    "campana_id": "120255364860950427",
+    "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
+    "ars": 41120.38
+   },
+   {
+    "id": "120255892992810427",
+    "conjunto": "Frio rubro - Intereses gestion + autopartes",
+    "campana_id": "120252699394270427",
+    "campana": "JY | Awareness",
+    "ars": 20117.26
+   },
+   {
+    "id": "120255892991980427",
+    "conjunto": "Frio rubro - Similar clientes + autopartes",
+    "campana_id": "120252699394270427",
+    "campana": "JY | Awareness",
+    "ars": 17739.27
+   },
+   {
+    "id": "120255770084520427",
+    "conjunto": "Frio formularios - LAL envio y apertura + intereses",
+    "campana_id": "120255364860950427",
+    "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
+    "ars": 43231.39
+   },
+   {
+    "id": "120255409590810427",
+    "conjunto": "LAL Vieron reels Sorteo + Expo - Taller",
+    "campana_id": "120255330571790427",
+    "campana": "JY | Clientes potenciales Boxer Taller (AGENTE META)",
+    "ars": 51790.08
+   },
+   {
+    "id": "120255364867800427",
+    "conjunto": "Frio repuesteras - LAL CRM + intereses",
+    "campana_id": "120255364860950427",
+    "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
+    "ars": 138739.33
+   },
+   {
+    "id": "120254402437330427",
+    "conjunto": "Mecanicos-Intereses + LAL Seguidores IG",
+    "campana_id": "120254402425170427",
+    "campana": "JY | Awareness Boxer Taller (AGENTE META)",
+    "ars": 77533.37
+   },
+   {
+    "id": "120254957791190427",
+    "conjunto": "Córdoba | LAL video + perfil | Provincias",
+    "campana_id": "120254876324870427",
+    "campana": "JY | Provincias Visitadas (AGENTE META)",
+    "ars": 6947.44
+   },
+   {
+    "id": "120255185335230427",
+    "conjunto": "Conversión - LAL Vieron videos producto 2% (AGENTE META)",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 245757.85
+   },
+   {
+    "id": "120252699641350427",
+    "conjunto": "Conversión segmentación similar",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 290037.43
+   },
+   {
+    "id": "120255734280310427",
+    "conjunto": "WEB-1712 | Conjunto 2 - Intereses",
+    "campana_id": "120255734278580427",
+    "campana": "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META)",
+    "ars": 40116.77
+   },
+   {
+    "id": "120255734279990427",
+    "conjunto": "WEB-1712 | Conjunto 1 - Probado + similares",
+    "campana_id": "120255734278580427",
+    "campana": "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META)",
+    "ars": 39874.16
+   },
+   {
+    "id": "120255731148780427",
+    "conjunto": "WEB-2812 | Similares",
+    "campana_id": "120255731146230427",
+    "campana": "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812",
+    "ars": 27291.16
+   },
+   {
+    "id": "120255731148610427",
+    "conjunto": "WEB-2812 | Público probado",
+    "campana_id": "120255731146230427",
+    "campana": "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812",
+    "ars": 25656.32
+   },
+   {
+    "id": "120255714135690427",
+    "conjunto": "Conjunto 2 - WhatsApp - Publico probado - Copia",
+    "campana_id": "120255656510910427",
+    "campana": "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+    "ars": 65655.42
+   },
+   {
+    "id": "120255710427270427",
+    "conjunto": "WEB-1012 | Conjunto 2 - Similares",
+    "campana_id": "120255710425210427",
+    "campana": "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)",
+    "ars": 26087.31
+   },
+   {
+    "id": "120255710426020427",
+    "conjunto": "WEB-1012 | Conjunto 1 - Publico Probado",
+    "campana_id": "120255710425210427",
+    "campana": "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)",
+    "ars": 25046.04
+   },
+   {
+    "id": "120255656523380427",
+    "conjunto": "Conjunto 2 - WhatsApp - Publico probado",
+    "campana_id": "120255656510910427",
+    "campana": "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+    "ars": 11539.32
+   },
+   {
+    "id": "120255656522700427",
+    "conjunto": "Conjunto 1 - Formulario - Publico probado",
+    "campana_id": "120255656510910427",
+    "campana": "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+    "ars": 81246.28
+   },
+   {
+    "id": "120252700778940427",
+    "conjunto": "Remarketing",
+    "campana_id": "120252700778930427",
+    "campana": "JY | Remarketing",
+    "ars": 132173.29
+   },
+   {
+    "id": "120252699394260427",
+    "conjunto": "Redirección al perfil de Instagram - Segmentación manual",
+    "campana_id": "120252699394270427",
+    "campana": "JY | Awareness",
+    "ars": 69951.55
+   }
+  ]
+ }
+}

@@ -634,6 +634,56 @@
         "total": "15 elementos, 4.4 MB"
       },
       "para": []
+    },
+    "canales": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "17:33",
+      "resumen": "Tomé el panel Canales de adquisición: datos reales desde abril de 2026 (CRM al 28/12, Meta al 27/12, Google al 20/12) y vista canal por canal.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP_Meta__ads_get_ad_entities",
+        "mcp__claude-artifacts__db_list",
+        "mcp__claude-artifacts__db_write_files"
+      ],
+      "artefacto": "https://claude.ai/artifact/P6vF98zsbo4g6XD8QRHkJG",
+      "datos": {
+        "estado": {
+          "crm": "2026-12-28",
+          "meta": "2026-12-27",
+          "google": "2026-12-20",
+          "desde": "2026-04",
+          "inversion": {
+            "meta": "medida",
+            "google": "medida",
+            "seo": "sin_dato",
+            "embajadores": "sin_dato",
+            "ferias": "sin_dato",
+            "webinars": "medida",
+            "leadmagnets": "medida",
+            "viajantes": "sin_dato",
+            "redes": "medida",
+            "viajes": "parcial",
+            "otros": "sin_dato"
+          }
+        },
+        "otros": {
+          "Indefinido": 68,
+          "Agente Apper": 14,
+          "Visitas presenciales - Lu": 6,
+          "Visitas presenciales - Santi": 3,
+          "Base Fria": 2,
+          "Revistas Digitales": 1,
+          "Comunidad WhatsApp": 1,
+          "None": 1
+        },
+        "documentos_escritos": 29,
+        "a_confirmar": [
+          "SEO = Web Boxer + Blog - Newsletter: sin prospectos desde junio",
+          "Visitas presenciales - Lu / - Santi: hoy en Otros"
+        ]
+      },
+      "para": []
     }
   },
   "preparacion": {
