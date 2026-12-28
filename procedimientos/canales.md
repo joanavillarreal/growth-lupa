@@ -51,17 +51,15 @@ ni escribir en `dash/settings` ni `dash/certification`.
   embudo «Aliados Boxer» (21/12), que no son ventas y no llevan prospecto.
 - **Win rate no coincide con el Monitor**: acá es cerrados / presupuestados (la definición que traía
   el panel); en el Monitor, cerrados / generados.
-- **SEO**: sus leads entran con los orígenes "GA" (Joana, 28/12/2026), que están en Google Ads; la
-  tarjeta lo dice (campo `nota` del catálogo). El origen no los
-  separa, pero GA FORM trae UTM y gclid. Este trimestre, al 28/12: 28 pauta de Google, 15 pauta de Meta,
-  4 chatgpt.com, 18 sin rastro. Origen web (referrer) y página de entrada: primeros datos el 26/12/2026.
-  El origen «Google Ads» (EMAIL) no trae nada. Regla propuesta a Joana el 28/12, sin aplicar.
+- **Google Ads + SEO + GEO es un solo canal** (Joana, 28/12/2026): entran todos los orígenes GA más
+  Web Boxer y Blog - Newsletter. No separar por UTM ni volver a proponerlo. Su CPL reparte la pauta
+  de Google entre todos esos leads.
 - "Visitas presenciales - Lu" y "- Santi" van a Viajes Comerciales (Joana, 28/12/2026).
 - **Meta Ads da menos que en el Monitor**: acá la pauta de webinars, lead magnets, redes y viajes va
   a esos canales (regla de Joana: cada campaña es costo del canal al que le trae leads). El total es
   el mismo y cada tarjeta lista qué campañas suman. Una campaña nueva de un canal que no sea Meta Ads
   se reconoce por el texto de su nombre en `gasto_meta` de `config/canales_panel.yaml`: revisarlo.
-- La inversión es **solo pauta**. Embajadores, ferias, viajantes y SEO dicen «Sin dato», nunca US$ 0.
+- La inversión es **solo pauta**. Embajadores, ferias y viajantes dicen «Sin dato», nunca US$ 0.
 - Google Ads sale del SPA 1052: si la carga de inversión está atrasada, el panel también.
 
 ## Para cambiar la página

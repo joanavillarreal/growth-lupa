@@ -1,6 +1,6 @@
 # Panel "Canales de adquisición" (growth/canales.py): cómo se arma cada canal del panel.
 # No reemplaza a config/definitions.yaml: parte los mismos orígenes de Bitrix con más detalle
-# (separa ferias, lead magnets y SEO) y manda todo lo demás a "otros", para que el total del
+# (separa ferias y lead magnets, y suma SEO a Google) y manda todo lo demás a "otros", para que el total del
 # panel sea siempre el total del CRM. Lo cambia Joana.
 #
 #   canales_funnel: canales enteros de definitions.yaml
@@ -13,10 +13,9 @@ inicio: "2026-04"      # antes de abril de 2026 no hay datos comparables (period
 
 canales:
   meta:         {canales_funnel: [meta], inversion: medida}
-  google:       {canales_funnel: [google], inversion: medida}
-  # Web Boxer | Blog - Newsletter. Joana, 28/12/2026: los leads de SEO entran con los orígenes "GA"
-  # (Google Ads, GA FORM, GA - Remarketing), que están en google. Falta saber si alguno es solo de SEO.
-  seo:          {origenes: [UC_UNW1H0, UC_P1UR1M], inversion: sin_dato}
+  # Google Ads, SEO y GEO son UN solo canal (Joana, 28/12/2026): todos los orígenes GA (Google Ads,
+  # GA FORM, GA - Remarketing) más Web Boxer y Blog - Newsletter. No se separan por UTM.
+  google:       {canales_funnel: [google], origenes: [UC_UNW1H0, UC_P1UR1M], inversion: medida}
   embajadores:  {canales_funnel: [embajadores_referidos], inversion: sin_dato}
   # Automechanika 2024 | Automechanika 2026 | Expomecanico | Itca 2026
   ferias:       {origenes: [UC_QEVAWL, UC_BNRV5I, UC_CCDPGU, UC_AQMO17], inversion: sin_dato}

@@ -114,7 +114,7 @@
 /* Comparativo */
 .cx-tablewrap { overflow-x: auto; }
 .cx-table { width: 100%; border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums; }
-.cx-table th, .cx-table td { padding: 10px 12px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.cx-table th, .cx-table td { padding: 10px 8px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
 .cx-table th:first-child, .cx-table td:first-child { text-align: left; }
 .cx-table thead th { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: 500; background: color-mix(in srgb, var(--color-fg) 4%, var(--color-panel)); border-bottom: 0; }
 .cx-table thead th:first-child { border-radius: 12px 0 0 12px; }
@@ -135,6 +135,8 @@
 .cx-tar-datos dt { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 .cx-tar-datos dd { margin: 2px 0 0; font-weight: 600; font-variant-numeric: tabular-nums; }
 .cx-tar-datos small { display: block; font-size: var(--cds-font-size-caption); font-weight: 400; color: var(--color-fg-muted); }
+.cx-tar-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.cx-tar-links .cx-ver { margin-left: 0; }
 .cx-tar-nota { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 .cx-tar-camp { font-size: var(--cds-font-size-caption); }
 .cx-tar-camp ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
@@ -523,7 +525,7 @@ dash.calc('porCanal', {
       // Un canal con costos que nadie carga no tiene inversión 0: no tiene dato
       if (c.medicion === 'sin_dato' && !s.inversion) s.inversion = null;
       return {
-        canal: c.canal, nombre: c.nombre, link: c.link, panel: c.panel, medicion: c.medicion, nota: c.nota, ...s,
+        canal: c.canal, nombre: c.nombre, link: c.link, panel: c.panel, medicion: c.medicion, nota: c.nota, link2: c.link2, panel2: c.panel2, ...s,
         calificados: s.generados - s.noCalifican,
         cpl: s.inversion > 0 && s.generados > 0 ? s.inversion / s.generados : null,
         pctNoCalif: s.generados > 0 ? s.noCalifican / s.generados : null,
@@ -835,12 +837,12 @@ dash.draw('fun-conector', (el) => {
 });
 
 // Botón al panel propio del canal; solo enlaces web
-function cxVerPanel(r) {
+function cxVerPanel(r, texto) {
   if (typeof r.link !== 'string' || !/^https?:\/\//.test(r.link)) return cxNodo('span', 'cx-sin-panel', 'Sin panel');
-  const a = cxNodo('a', 'cx-ver', 'Ver panel');
+  const a = cxNodo('a', 'cx-ver', texto || 'Ver panel');
   a.href = r.link; a.target = '_blank'; a.rel = 'noopener';
   if (r.panel) a.title = r.panel;
-  a.setAttribute('aria-label', 'Ver panel de ' + r.nombre);
+  a.setAttribute('aria-label', texto ? 'Ver panel ' + r.panel : 'Ver panel de ' + r.nombre);
   a.append(cx.icono(cx.ICONO_IR));
   return a;
 }
@@ -884,7 +886,7 @@ dash.draw('tarjetas', (el) => {
     const ico = cxNodo('span', 'cx-ico');
     ico.style.setProperty('--a', cx.colorCanal(r.canal));
     ico.append(cx.icono(cx.ICONO_CANAL[r.canal] || cx.ICONO_CANAL._));
-    top.append(ico, cxNodo('h3', '', r.nombre), cxVerPanel(r));
+    top.append(ico, cxNodo('h3', '', r.nombre), ...(r.link2 ? [] : [cxVerPanel(r)]));
 
     const datos = cxNodo('dl', 'cx-tar-datos');
     const dato = (titulo, campo, chico) => {
@@ -919,6 +921,12 @@ dash.draw('tarjetas', (el) => {
     };
     pie.append(btn);
     t.append(top);
+    // Un canal con dos paneles propios muestra los dos, con su nombre
+    if (r.link2) {
+      const links = cxNodo('div', 'cx-tar-links');
+      links.append(cxVerPanel(r, r.panel), cxVerPanel({link: r.link2, panel: r.panel2, nombre: r.nombre}, r.panel2));
+      t.append(links);
+    }
     if (typeof r.nota === 'string' && r.nota) t.append(cxNodo('p', 'cx-tar-nota', r.nota));
     t.append(datos);
     if (r.campanas.length) {

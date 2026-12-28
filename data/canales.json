@@ -7,7 +7,6 @@
   "inversion": {
    "meta": "medida",
    "google": "medida",
-   "seo": "sin_dato",
    "embajadores": "sin_dato",
    "ferias": "sin_dato",
    "webinars": "medida",
@@ -236,14 +235,14 @@
    "canal": "google",
    "mes": "2026-04",
    "inversion": 241.84,
-   "generados": 63,
+   "generados": 79,
    "noCalifican": 12,
-   "derivados": 15,
+   "derivados": 16,
    "presupuestados": 5,
    "cerrados": 5,
    "mrr": 832.0,
    "derivadosAlta": {
-    "2026-04": 15
+    "2026-04": 16
    },
    "campanas": {}
   },
@@ -251,7 +250,7 @@
    "canal": "google",
    "mes": "2026-05",
    "inversion": 247.64,
-   "generados": 36,
+   "generados": 57,
    "noCalifican": 7,
    "derivados": 10,
    "presupuestados": 13,
@@ -345,11 +344,12 @@
    "inversion": 144.38,
    "generados": 28,
    "noCalifican": 3,
-   "derivados": 16,
+   "derivados": 17,
    "presupuestados": 9,
    "cerrados": 2,
    "mrr": 558.0,
    "derivadosAlta": {
+    "2026-05": 1,
     "2026-10": 2,
     "2026-11": 12
    },
@@ -370,127 +370,6 @@
     "2026-11": 1,
     "2026-12": 11
    },
-   "campanas": {}
-  },
-  "seo_2026-04": {
-   "canal": "seo",
-   "mes": "2026-04",
-   "inversion": 0,
-   "generados": 16,
-   "noCalifican": 0,
-   "derivados": 1,
-   "presupuestados": 0,
-   "cerrados": 0,
-   "mrr": 0,
-   "derivadosAlta": {
-    "2026-04": 1
-   },
-   "campanas": {}
-  },
-  "seo_2026-05": {
-   "canal": "seo",
-   "mes": "2026-05",
-   "inversion": 0,
-   "generados": 21,
-   "noCalifican": 0,
-   "derivados": 0,
-   "presupuestados": 0,
-   "cerrados": 0,
-   "mrr": 0,
-   "derivadosAlta": {},
-   "campanas": {}
-  },
-  "seo_2026-06": {
-   "canal": "seo",
-   "mes": "2026-06",
-   "inversion": 0,
-   "generados": 0,
-   "noCalifican": 0,
-   "derivados": 0,
-   "presupuestados": 0,
-   "cerrados": 0,
-   "mrr": 0,
-   "derivadosAlta": {},
-   "campanas": {}
-  },
-  "seo_2026-07": {
-   "canal": "seo",
-   "mes": "2026-07",
-   "inversion": 0,
-   "generados": 0,
-   "noCalifican": 0,
-   "derivados": 0,
-   "presupuestados": 0,
-   "cerrados": 0,
-   "mrr": 0,
-   "derivadosAlta": {},
-   "campanas": {}
-  },
-  "seo_2026-08": {
-   "canal": "seo",
-   "mes": "2026-08",
-   "inversion": 0,
-   "generados": 0,
-   "noCalifican": 0,
-   "derivados": 0,
-   "presupuestados": 0,
-   "cerrados": 0,
-   "mrr": 0,
-   "derivadosAlta": {},
-   "campanas": {}
-  },
-  "seo_2026-09": {
-   "canal": "seo",
-   "mes": "2026-09",
-   "inversion": 0,
-   "generados": 0,
-   "noCalifican": 0,
-   "derivados": 0,
-   "presupuestados": 0,
-   "cerrados": 0,
-   "mrr": 0,
-   "derivadosAlta": {},
-   "campanas": {}
-  },
-  "seo_2026-10": {
-   "canal": "seo",
-   "mes": "2026-10",
-   "inversion": 0,
-   "generados": 0,
-   "noCalifican": 0,
-   "derivados": 0,
-   "presupuestados": 0,
-   "cerrados": 0,
-   "mrr": 0,
-   "derivadosAlta": {},
-   "campanas": {}
-  },
-  "seo_2026-11": {
-   "canal": "seo",
-   "mes": "2026-11",
-   "inversion": 0,
-   "generados": 0,
-   "noCalifican": 0,
-   "derivados": 1,
-   "presupuestados": 0,
-   "cerrados": 0,
-   "mrr": 0,
-   "derivadosAlta": {
-    "2026-05": 1
-   },
-   "campanas": {}
-  },
-  "seo_2026-12": {
-   "canal": "seo",
-   "mes": "2026-12",
-   "inversion": 0,
-   "generados": 0,
-   "noCalifican": 0,
-   "derivados": 0,
-   "presupuestados": 0,
-   "cerrados": 0,
-   "mrr": 0,
-   "derivadosAlta": {},
    "campanas": {}
   },
   "embajadores_2026-04": {
