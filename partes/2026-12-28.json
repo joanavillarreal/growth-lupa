@@ -603,6 +603,37 @@
         ]
       },
       "para": []
+    },
+    "limpieza": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:10",
+      "resumen": "15 elementos, 4.4 MB",
+      "error": null,
+      "herramientas": [],
+      "artefacto": null,
+      "datos": {
+        "borrado": [
+          "Limpieza al 2026-12-28: crudos antes del 2026-11-02 · Meta antes del 2026-07-01 · fotos diarias del CRM antes del 2026-09-29",
+          "BORRO redes/data/raw/2026-W44/boxer-gestion.json — crudo de 2026-W44 (terminó el 2026-11-01), más de 8 semanas",
+          "BORRO redes/data/raw/2026-W44/boxer-taller.json — crudo de 2026-W44 (terminó el 2026-11-01), más de 8 semanas",
+          "BORRO redes/data/raw/2026-W44/meta-awareness-mcp.json — crudo de 2026-W44 (terminó el 2026-11-01), más de 8 semanas",
+          "BORRO redes/data/raw/2026-W44/meta-awareness.json — crudo de 2026-W44 (terminó el 2026-11-01), más de 8 semanas",
+          "BORRO redes/general/raw/2026-10-26 — crudo diario de Metricool, más de 8 semanas",
+          "BORRO redes/general/raw/2026-10-27 — crudo diario de Metricool, más de 8 semanas",
+          "BORRO redes/general/raw/2026-10-28 — crudo diario de Metricool, más de 8 semanas",
+          "BORRO redes/general/raw/2026-10-29 — crudo diario de Metricool, más de 8 semanas",
+          "BORRO redes/general/raw/2026-10-30 — crudo diario de Metricool, más de 8 semanas",
+          "BORRO redes/general/raw/2026-10-31 — crudo diario de Metricool, más de 8 semanas",
+          "BORRO redes/general/raw/2026-11-01 — crudo diario de Metricool, más de 8 semanas",
+          "BORRO data/snapshots/2026-09-22.json — foto diaria del CRM de más de 90 días; queda 2026-09-27.json para la semana 2026-W39",
+          "BORRO data/snapshots/2026-09-23.json — foto diaria del CRM de más de 90 días; queda 2026-09-27.json para la semana 2026-W39",
+          "BORRO data/snapshots/2026-09-25.json — foto diaria del CRM de más de 90 días; queda 2026-09-27.json para la semana 2026-W39",
+          "BORRO data/snapshots/2026-09-26.json — foto diaria del CRM de más de 90 días; queda 2026-09-27.json para la semana 2026-W39"
+        ],
+        "total": "15 elementos, 4.4 MB"
+      },
+      "para": []
     }
   },
   "preparacion": {
