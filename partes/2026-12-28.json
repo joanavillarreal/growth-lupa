@@ -150,6 +150,21 @@
         }
       },
       "para": []
+    },
+    "redes_semana": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "08:06",
+      "resumen": "",
+      "error": "No apareció ninguna herramienta que termine en __getBrandSettings ni en __getAnalyticsDataByMetrics después de 3 búsquedas (~3 min entre cada una): el servidor MCP-Metricool rechazó la reconexión con la sesión guardada y pide volver a iniciar sesión (igual que del 23 al 27/12). Cargaron las de Meta (mcp__MCP-Meta__ads_get_ad_entities). W52 sin medir; Conti no se disparó.",
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {},
+      "para": [
+        "conti"
+      ]
     }
   },
   "preparacion": {
