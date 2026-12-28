@@ -216,7 +216,11 @@ def normalizar(snap: dict) -> dict:
 
 
 def cargar(ruta) -> dict:
-    return normalizar(json.loads(ruta.read_text(encoding="utf-8")))
+    """La foto guarda todo; los embudos que no son de ventas se sacan recién al leerla."""
+    snap = normalizar(json.loads(ruta.read_text(encoding="utf-8")))
+    fuera = {str(e) for e in Config()["funnel"].get("embudos_excluidos") or []}
+    snap["negociaciones"] = [d for d in snap.get("negociaciones", []) if str(d.get("CATEGORY_ID")) not in fuera]
+    return snap
 
 
 def cargar_ultimo() -> dict:

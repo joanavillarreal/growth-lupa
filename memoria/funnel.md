@@ -37,3 +37,9 @@ revisar.
   de la negociación; si está vacío, el del prospecto), no sobre los generados.
 - Al cambiar: el 04/11 pasó de 269 generados (en ritmo) a 96 derivados (debajo del ritmo,
   proyección 252), y casas de repuestos de 52,6% (fuera) a 93,3% (84 de 90 con tipo definido).
+
+## 28/12/2026 — El embudo «Aliados Boxer» no cuenta (decisión de Joana)
+
+Las negociaciones del embudo 18 (342 cargadas el 21/12/2026) no son ventas y no cuentan en ningún
+número (`embudos_excluidos` en `config/definitions.yaml`). Tampoco se marcan como negociaciones sin
+prospecto. Al excluirlas no cambió ningún número: ninguna tenía fecha de derivación, presupuesto ni cierre.
