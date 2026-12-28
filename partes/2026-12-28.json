@@ -125,6 +125,31 @@
         }
       },
       "para": []
+    },
+    "inversion": {
+      "estado": "fallido",
+      "intentos": 1,
+      "hora": "07:59",
+      "resumen": "",
+      "error": "run.py inversion cargar (2 corridas, 07:59 y 08:01): crm.item.add en el SPA 1052 → Bitrix devolvió CREATE_DYNAMIC_ITEM_RESTRICTED ('No puede crear un nuevo artículo debido a las restricciones de su plan actual'). No se cargó ningún registro: quedan pendientes Meta Ads y Google Ads del 21/12 al 27/12 (último cargado: 20/12). La lectura del SPA sí funcionó.",
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": null,
+      "datos": {
+        "rango": {
+          "desde": "2026-12-21",
+          "hasta": "2026-12-27"
+        },
+        "creados": [],
+        "reporte": "## Carga de inversión — 21/12 a 27/12\n\nCotización: 1500 ARS = 1 USD\n\n- **Meta Ads**: 0 registros creados, USD 0.00\n- **Google Ads**: 0 registros creados, USD 0.00\n- **Total**: USD 0.00\n\n**FALLÓ** Meta Ads 21/12: crm.item.add: CREATE_DYNAMIC_ITEM_RESTRICTED - No puede crear un nuevo artículo debido a las restricciones de su plan actual. Corté ahí. Quedaron sin intentar: Meta Ads 22/12, Meta Ads 23/12, Meta Ads 24/12, Meta Ads 25/12, Meta Ads 26/12, Meta Ads 27/12, Google Ads 21/12, Google Ads 22/12, Google Ads 23/12, Google Ads 24/12, Google Ads 25/12, Google Ads 26/12, Google Ads 27/12. Se puede volver a correr: lo ya creado se saltea.\n\n**Huecos anteriores al rango** (días sin registro en los últimos 60; pueden ser días en $0, revisar):\n- Google Ads: 29/11\n\n\n",
+        "huecos_previos": {
+          "google": [
+            "2026-11-29"
+          ]
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
