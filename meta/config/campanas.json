@@ -411,6 +411,38 @@
       "activa": true,
       "a_confirmar": true,
       "nota": "Agregada por Lupa el 2026-12-29: estaba en Meta y no en el mapa. Bloque sugerido por el nombre. Falta que Joana confirme producto y origen del CRM (y fecha_evento, si es un evento)."
+    },
+    {
+      "nombre": "JY | Interacción Catálogo Boxer (AGENTE META)",
+      "id_meta": "120256134905790427",
+      "grupo": "eventual",
+      "bloque": "awareness",
+      "destino": "perfil",
+      "origenes_crm": [],
+      "activa": true,
+      "producto": "boxer_gestion",
+      "conjuntos": [
+        "Tibio - Vieron o interactuaron con Boxer Gestión (id 120256134916870427), 2.000 ARS/dia"
+      ],
+      "motivo": "No genera leads: busca interaccion con el reel del catalogo.",
+      "nota": "Agregada por Lupa el 2026-12-29 por aviso de Turbo (a pedido de Joana), activa desde ese dia. Verificada en Meta: OUTCOME_ENGAGEMENT, optimiza POST_ENGAGEMENT en la publicacion (ON_POST); 'perfil' es el valor del mapa para lo que no va a formulario ni WhatsApp. Bloque awareness como 'JY | Interaccion Boxer Taller', para que su gasto no entre en el CPL. SIN fecha_evento: no es un evento."
+    },
+    {
+      "nombre": "JY | Captación Catálogo + Gestión (AGENTE META)",
+      "id_meta": "120256134922460427",
+      "grupo": "nucleo",
+      "bloque": "conversion",
+      "destino": "formulario",
+      "origenes_crm": [
+        "Meta Ads Formulario"
+      ],
+      "activa": true,
+      "producto": "boxer_gestion",
+      "formulario": "Formulario anuncios 1",
+      "conjuntos": [
+        "Frio - LAL CRM + Negociaciones + intereses (id 120256134924490427), 4.000 ARS/dia"
+      ],
+      "nota": "Agregada por Lupa el 2026-12-29 por aviso de Turbo (a pedido de Joana), activa desde ese dia. Verificada en Meta: OUTCOME_LEADS, optimiza LEAD_GENERATION en el anuncio (ON_AD). Origen y formulario segun Turbo. El bloque va explicito porque el nombre no dice 'conversion'. SIN fecha_evento: no es un evento."
     }
   ],
   "conjuntos_excepcion": [
