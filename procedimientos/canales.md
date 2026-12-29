@@ -64,6 +64,10 @@ ni escribir en `dash/settings` ni `dash/certification`.
 
 ## Para cambiar la página
 
+**Siempre claro** (Joana, 29/12/2026): en `dash/look`, los colores de `dark` son los mismos que los
+de `light`, para que no se vea negro si la computadora está en modo oscuro. Si se cambia un color,
+cambiarlo en los dos.
+
 Leer `files/index.html` con `db_get` (puede haberlo tocado otra persona), partir de esa versión y
 escribirla con `ifVersion`. El texto fijo va en el HTML y los scripts solo escriben dentro de los
 elementos con `data-draw`. Probarla antes con Playwright, a ~1240 y ~400 px. Guardar la copia en
