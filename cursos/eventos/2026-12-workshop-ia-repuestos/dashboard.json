@@ -73,8 +73,8 @@
     "meta_leads": 26,
     "derivaciones": 4,
     "cierres": 0,
-    "prospectos_abiertos": 9,
-    "leads_prospecto": 14,
+    "prospectos_abiertos": 11,
+    "leads_prospecto": 16,
     "leads_negociacion": 4,
     "reactivaciones": 17,
     "nuevos": 10,
@@ -235,7 +235,7 @@
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 8
+      "n": 10
     },
     {
       "nombre": "Convertido",
