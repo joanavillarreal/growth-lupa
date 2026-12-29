@@ -3,6 +3,7 @@
   "crm": "2026-12-29",
   "meta": "2026-12-28",
   "google": "2026-12-20",
+  "apper": "2026-12-29",
   "desde": "2026-04",
   "inversion": {
    "meta": "medida",
@@ -14,7 +15,7 @@
    "viajantes": "sin_dato",
    "redes": "medida",
    "viajes": "parcial",
-   "apper": "sin_dato",
+   "apper": "medida",
    "otros": "sin_dato"
   }
  },
@@ -1675,7 +1676,7 @@
   "apper_2026-11": {
    "canal": "apper",
    "mes": "2026-11",
-   "inversion": 0,
+   "inversion": 29.37,
    "generados": 12,
    "noCalifican": 0,
    "derivados": 3,
@@ -1685,7 +1686,12 @@
    "derivadosAlta": {
     "2026-11": 3
    },
-   "campanas": {},
+   "campanas": {
+    "Semana 45 · Morón": 5.32,
+    "Semana 46 · San Juan": 7.36,
+    "Semana 47 · Paraná": 5.0,
+    "Semana 48 · Gran Mendoza + Interior de San Juan": 11.69
+   },
    "origenes": {
     "Agente Apper": 12
    }
@@ -1693,7 +1699,7 @@
   "apper_2026-12": {
    "canal": "apper",
    "mes": "2026-12",
-   "inversion": 0,
+   "inversion": 17.73,
    "generados": 2,
    "noCalifican": 0,
    "derivados": 1,
@@ -1703,7 +1709,11 @@
    "derivadosAlta": {
     "2026-12": 1
    },
-   "campanas": {},
+   "campanas": {
+    "Semana 49 · San Rafael": 5.64,
+    "Semana 52 · Neuquén + Cipolletti + Plottier": 7.41,
+    "Semana 48 · Gran Mendoza + Interior de San Juan": 4.68
+   },
    "origenes": {
     "Agente Apper": 2
    }

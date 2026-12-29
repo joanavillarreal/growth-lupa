@@ -26,8 +26,8 @@ canales:
   redes:        {canales_funnel: [redes_sociales], inversion: medida}
   # Más Visitas presenciales - Lu | Visitas presenciales - Santi (Joana, 28/12/2026)
   viajes:       {canales_funnel: [viajes_comerciales], origenes: [UC_ERP4TY, UC_NCC84N], inversion: parcial}
-  # Agente Apper es un canal aparte (Joana, 29/12/2026)
-  apper:        {origenes: [AGENTE_APPER], inversion: sin_dato}
+  # Agente Apper es un canal aparte y su gasto sale de su panel, Apper Maps (Joana, 29/12/2026)
+  apper:        {origenes: [AGENTE_APPER], inversion: medida}
   otros:        {resto: true, inversion: sin_dato}
 
 # A qué canal va el gasto de Meta. Se mira primero el nombre del conjunto (campañas viejas que

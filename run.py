@@ -165,6 +165,8 @@ def cmd_canales(args, cfg):
     try:
         if args.accion == "gasto":
             print(canales.cargar_gasto(args.archivo))
+        elif args.accion == "apper":
+            print(canales.cargar_apper(args.archivo, args.carpeta, *args.mas))
         elif args.accion == "armar":
             r = canales.armar(cfg)
             print(json.dumps({"estado": r["estado"], "otros": r["otros"], "filas": len(r["filas"])},
@@ -194,8 +196,9 @@ def main():
     i = sub.add_parser("inversion"); i.add_argument("accion", choices=["rango", "cargar"])
     i.add_argument("--meta", help="JSON con la respuesta de ads_get_ad_entities")
     i.add_argument("--desde"); i.add_argument("--hasta"); i.add_argument("--dry-run", action="store_true")
-    c = sub.add_parser("canales"); c.add_argument("accion", choices=["gasto", "armar", "diff"])
+    c = sub.add_parser("canales"); c.add_argument("accion", choices=["gasto", "apper", "armar", "diff"])
     c.add_argument("archivo", nargs="?"); c.add_argument("carpeta", nargs="?")
+    c.add_argument("mas", nargs="*", help="apper: sdr y ventas")
     args = ap.parse_args()
     cfg = Config()
     {"ingest": cmd_ingest, "report": cmd_report, "alerts": cmd_alerts,

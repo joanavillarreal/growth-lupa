@@ -188,7 +188,7 @@
         </div>
         <div class="cx-inv-barra" data-draw="inv-barra" data-source="porCanal" role="img" aria-label="Inversión por canal"></div>
         <div class="cx-inv-leyenda" data-draw="inv-leyenda" data-source="porCanal"></div>
-        <div class="cx-kpi-foot"><span>Solo pauta de Meta y Google Ads</span><span class="cx-chip" data-draw="periodo">—</span></div>
+        <div class="cx-kpi-foot"><span>Pauta de Meta y Google Ads, y Apper</span><span class="cx-chip" data-draw="periodo">—</span></div>
       </div>
       <div class="cx-card cx-kpi" id="kpi-cpl">
         <div class="cx-kpi-top">
@@ -336,8 +336,8 @@
   <details class="cx-card" id="definiciones">
     <summary>Cómo se calcula cada número</summary>
     <dl>
-      <dt>Total inversión</dt><dd>Todas las campañas de Meta y de Google Ads, en dólares, con la misma cotización que el Monitor de Growth. No incluye comisiones, viajes, stands ni sueldos.</dd>
-      <dt>Inversión por canal</dt><dd>Cada campaña de Meta suma al canal al que le trae leads: las de webinars a Webinars y cursos, las de lead magnets a Lead Magnets, las de redes y viajes a los suyos, y el resto a Meta Ads. En cada tarjeta se ve qué campañas suman. Por eso Meta Ads da menos acá que en el Monitor de Growth; el total es el mismo.</dd>
+      <dt>Total inversión</dt><dd>Todas las campañas de Meta y de Google Ads, en dólares, con la misma cotización que el Monitor de Growth. Más el gasto de Agente Apper, que sale de su panel: la búsqueda de negocios y los WhatsApp enviados, estimados a US$ 0,06 cada uno. No incluye comisiones, viajes, stands ni sueldos.</dd>
+      <dt>Inversión por canal</dt><dd>Cada campaña de Meta suma al canal al que le trae leads: las de webinars a Webinars y cursos, las de lead magnets a Lead Magnets, las de redes y viajes a los suyos, y el resto a Meta Ads. En cada tarjeta se ve qué campañas suman. Por eso Meta Ads da menos acá que en el Monitor de Growth. El total es el mismo más el gasto de Apper, que el Monitor no tiene.</dd>
       <dt>Sin dato</dt><dd>El canal tiene costos que nadie carga todavía. No quiere decir que haya costado cero.</dd>
       <dt>Generados</dt><dd>Prospectos del canal creados en el período. Sale de Bitrix24.</dd>
       <dt>No califican</dt><dd>De esos generados, los descartados por no útiles. Sale de Bitrix24.</dd>
@@ -919,7 +919,7 @@ dash.draw('tarjetas', (el) => {
       det.append(ul);
       t.append(det);
     };
-    lista('De qué campañas sale la inversión', r.campanas.map((c) => [c.nombre, cx.fmt('inversion', c.usd)]));
+    lista(r.canal === 'apper' ? 'De qué zonas sale la inversión' : 'De qué campañas sale la inversión', r.campanas.map((c) => [c.nombre, cx.fmt('inversion', c.usd)]));
     lista('De qué orígenes vienen los generados', r.origenes.map((o) => [o.nombre, cx.fmt('generados', o.n)]));
     t.append(pie);
     return t;

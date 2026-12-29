@@ -11,7 +11,7 @@ ni escribir en `dash/settings` ni `dash/certification`.
 
 - `config/canales_panel.yaml`: qué orígenes y qué pauta van a cada canal. Lo cambia Joana.
 - `data/canales/registros/<canal>`: un documento por canal con todos sus meses desde abril de 2026.
-- `data/canales/estado/<crm|meta|google>`: hasta qué día llega cada fuente (se ve arriba del panel).
+- `data/canales/estado/<crm|meta|google|apper>`: hasta qué día llega cada fuente (se ve arriba del panel).
 - `data/canales/catalogo`: nombre, link y si la inversión está `medida`, `parcial` o `sin_dato`.
 - `data/canales/muestra`: los números de ejemplo que traía. La página ya no los usa; no se tocan.
 - `dashboard/canales_original_2026-12-21.html`: la página como estaba antes de tomarla.
@@ -26,6 +26,13 @@ ni escribir en `dash/settings` ni `dash/certification`.
    **ayer**. Guardar la respuesta EXACTA (regla 9) en `meta/datos/meta-ads/canales/<hoy>.json`.
 2. `python3 run.py canales gasto meta/datos/meta-ads/canales/<hoy>.json` — corta con `NO CUADRA` si
    un mes no da el total de la cuenta (±1%) y no escribe nada.
+   **Gasto de Agente Apper**, de su panel Apper Maps (slug `1e15bc9e-7234-4a17-a7e9-15020eb1dd28`,
+   solo lectura): `db_list` con `as_file: true` y `limit: 1000` de `corridas`, `negocios`, `sdr` y
+   `ventas` (si viene `nextCursor`, pedir lo que falta y juntar; una colección vacía no deja archivo
+   y se omite), y `python3 run.py canales apper <corridas> <negocios> <sdr> [ventas]`. Guarda en
+   `data/apper_gasto.json` solo totales por mes y zona: **esos archivos tienen teléfonos de negocios
+   y nunca entran al repo**. Si no se puede leer, queda el último gasto con su fecha (se ve arriba
+   del panel como "Apper dd/mm"), se anota en el parte y se avisa al DM de fallas.
 3. `python3 run.py canales armar` — arma `data/canales.json` con la foto del CRM de hoy (la de
    `run.py ingest`). Corta con `NO CUADRA` si los canales no suman lo mismo que el funnel.
    En `otros` lista los orígenes sin canal: si aparece uno nuevo, queda en el parte para que decida Joana.
@@ -38,7 +45,7 @@ ni escribir en `dash/settings` ni `dash/certification`.
    versión, alguien escribió en el medio: repetir desde el paso 4.
 6. Repetir 4 y 5: el segundo `diff` tiene que dar `[]`. Esa es la verificación.
 7. `python3 parte.py canales ok --resumen "..." --datos <json>` con `estado`, `otros` y cuántos
-   documentos se escribieron. Commit de `data/canales.json`, `data/meta_conjuntos_mes.json`,
+   documentos se escribieron. Commit de `data/canales.json`, `data/apper_gasto.json`, `data/meta_conjuntos_mes.json`,
    `meta/datos/meta-ads/canales/<hoy>.json` y `partes/`; push a `main`. Sin aviso en Slack.
 
 ## Lo que hay que saber al leerlo
@@ -56,6 +63,10 @@ ni escribir en `dash/settings` ni `dash/certification`.
   si no suman los generados del canal).
 - **Toda campaña de Awareness suma en Redes Sociales**, también las de Boxer Taller; "Provincias
   Visitadas" es Meta Ads (Joana, 29/12/2026). En el Monitor, Awareness Boxer Taller no cambió.
+- **El gasto de Agente Apper sale de su panel** (Joana, 29/12/2026) con la misma cuenta: búsqueda en
+  Maps e Instagram + WhatsApp que ya salieron a US$ 0,06 (estimado). El Monitor no lo tiene: el
+  total de acá es el del Monitor más Apper. Si su panel cambia el precio o las esperas, actualizar
+  `APPER_PRECIO_MSG` y `APPER_ESPERAS` en `growth/canales.py`.
 - **Agente Apper es un canal aparte** y las tarjetas no llevan gráfico por mes (Joana, 29/12/2026).
 - **Google Ads + SEO + GEO es un solo canal** (Joana, 28/12/2026): entran todos los orígenes GA más
   Web Boxer y Blog - Newsletter. No separar por UTM ni volver a proponerlo. Su CPL reparte la pauta
@@ -63,7 +74,7 @@ ni escribir en `dash/settings` ni `dash/certification`.
 - "Visitas presenciales - Lu" y "- Santi" van a Viajes Comerciales (Joana, 28/12/2026).
 - **Meta Ads da menos que en el Monitor**: acá la pauta de webinars, lead magnets, redes y viajes va
   a esos canales (regla de Joana: cada campaña es costo del canal al que le trae leads). El total es
-  el mismo y cada tarjeta lista qué campañas suman. Una campaña nueva de un canal que no sea Meta Ads
+  el mismo (más Apper) y cada tarjeta lista qué campañas suman. Una campaña nueva de un canal que no sea Meta Ads
   se reconoce por el texto de su nombre en `gasto_meta` de `config/canales_panel.yaml`: revisarlo.
 - La inversión es **solo pauta**. Embajadores, ferias y viajantes dicen «Sin dato», nunca US$ 0.
 - Google Ads sale del SPA 1052: si la carga de inversión está atrasada, el panel también.
