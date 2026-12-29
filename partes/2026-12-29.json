@@ -137,6 +137,44 @@
         }
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:00",
+      "resumen": "Metricool volvió (fallaba desde el 23/12). Cuentas al 28/12: Gestión 6.337 seguidores IG (+24 en 7 días), engagement orgánico 4,4%; Taller 162 (+0), 4,2%. Leads de redes del Q4: 13. Panel de redes actualizado.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "cuentas_al": "2026-12-28",
+        "metricas": {
+          "boxer_gestion": {
+            "seguidores_ig": 6337,
+            "seguidores_7d": 24,
+            "alcance_7d": 42994,
+            "alcance_organico_7d": 1946,
+            "alcance_pauta_7d": 41048,
+            "engagement_organico": "4.4%"
+          },
+          "boxer_taller": {
+            "seguidores_ig": 162,
+            "seguidores_7d": 0,
+            "alcance_7d": 12036,
+            "alcance_organico_7d": 48,
+            "alcance_pauta_7d": 11988,
+            "engagement_organico": "4.2%"
+          }
+        },
+        "leads_q4": 13,
+        "panel": {
+          "version": "1798542048-9173"
+        },
+        "nota": "Metricool volvió a cargar hoy (fallaba desde el 23/12); números de las cuentas al día."
+      },
+      "para": []
     }
   },
   "preparacion": {
