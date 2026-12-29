@@ -41,6 +41,9 @@ gasto_meta:
     "Demo en VIVO": webinars
     "Campaña Presencialidad": viajes
   campanas:                                # texto que contiene el nombre de la campaña
+    # Toda campaña de Awareness va a Redes, también las de Boxer Taller (Joana, 29/12/2026).
+    # Provincias Visitadas es Meta Ads (ella lo confirmó el mismo día).
+    "Awareness": redes
     "Lead Magnet": leadmagnets
     "Webinar": webinars
     "Workshop": webinars

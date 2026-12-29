@@ -108,7 +108,7 @@
   "meta_2026-07": {
    "canal": "meta",
    "mes": "2026-07",
-   "inversion": 564.63,
+   "inversion": 550.88,
    "generados": 89,
    "noCalifican": 9,
    "derivados": 31,
@@ -121,7 +121,6 @@
     "2026-07": 25
    },
    "campanas": {
-    "JY | Awareness Boxer Taller": 13.76,
     "Yamil | Campaña de Formularios - CENTRO Argentina": 128.36,
     "7. Clientes potenciales - formulario - Copia": 143.18,
     "JY | Conversiones": 122.17,
@@ -136,7 +135,7 @@
   "meta_2026-08": {
    "canal": "meta",
    "mes": "2026-08",
-   "inversion": 465.85,
+   "inversion": 431.34,
    "generados": 135,
    "noCalifican": 23,
    "derivados": 20,
@@ -150,7 +149,6 @@
    },
    "campanas": {
     "JY | Interaccion Boxer Taller": 5.98,
-    "JY | Awareness Boxer Taller": 34.52,
     "JY | Conversiones": 145.39,
     "7. Clientes potenciales - formulario - Copia": 53.08,
     "JY | Conversiones - Copia - Boton a WhatsApp": 102.5,
@@ -164,7 +162,7 @@
   "meta_2026-09": {
    "canal": "meta",
    "mes": "2026-09",
-   "inversion": 363.92,
+   "inversion": 323.65,
    "generados": 92,
    "noCalifican": 9,
    "derivados": 34,
@@ -177,8 +175,6 @@
     "2026-09": 23
    },
    "campanas": {
-    "JY | Awareness Boxer Taller (AGENTE META)": 18.51,
-    "JY | Awareness Boxer Taller": 21.75,
     "JY | Conversiones": 213.55,
     "JY | Conversiones - Copia - Boton a WhatsApp": 6.03,
     "JY | Remarketing": 104.07
@@ -191,7 +187,7 @@
   "meta_2026-10": {
    "canal": "meta",
    "mes": "2026-10",
-   "inversion": 661.13,
+   "inversion": 599.79,
    "generados": 190,
    "noCalifican": 35,
    "derivados": 36,
@@ -203,7 +199,6 @@
     "2026-10": 22
    },
    "campanas": {
-    "JY | Awareness Boxer Taller (AGENTE META)": 61.34,
     "JY | Provincias Visitadas (AGENTE META)": 97.1,
     "JY | Conversiones": 400.35,
     "JY | Remarketing": 102.33
@@ -216,7 +211,7 @@
   "meta_2026-11": {
    "canal": "meta",
    "mes": "2026-11",
-   "inversion": 728.66,
+   "inversion": 668.22,
    "generados": 209,
    "noCalifican": 17,
    "derivados": 39,
@@ -230,7 +225,6 @@
    "campanas": {
     "JY | Clientes potenciales Boxer Taller (AGENTE META)": 19.77,
     "JY | Conversiones": 410.02,
-    "JY | Awareness Boxer Taller (AGENTE META)": 60.44,
     "JY | Conversiones Entre Rios (AGENTE META)": 16.29,
     "JY | Provincias Visitadas (AGENTE META)": 122.98,
     "JY | Remarketing": 99.16
@@ -242,7 +236,7 @@
   "meta_2026-12": {
    "canal": "meta",
    "mes": "2026-12",
-   "inversion": 557.26,
+   "inversion": 502.92,
    "generados": 177,
    "noCalifican": 9,
    "derivados": 24,
@@ -259,7 +253,6 @@
     "JY | Remarketing": 91.93,
     "JY | Clientes potenciales Boxer Taller (AGENTE META)": 35.75,
     "JY | Conversiones": 370.61,
-    "JY | Awareness Boxer Taller (AGENTE META)": 54.34,
     "JY | Provincias Visitadas (AGENTE META)": 4.63
    },
    "origenes": {
@@ -1282,7 +1275,7 @@
   "redes_2026-07": {
    "canal": "redes",
    "mes": "2026-07",
-   "inversion": 39.37,
+   "inversion": 53.13,
    "generados": 12,
    "noCalifican": 2,
    "derivados": 10,
@@ -1294,6 +1287,7 @@
     "2026-07": 7
    },
    "campanas": {
+    "JY | Awareness Boxer Taller": 13.76,
     "JY | Awareness": 39.37
    },
    "origenes": {
@@ -1303,7 +1297,7 @@
   "redes_2026-08": {
    "canal": "redes",
    "mes": "2026-08",
-   "inversion": 51.91,
+   "inversion": 86.42,
    "generados": 8,
    "noCalifican": 0,
    "derivados": 6,
@@ -1314,6 +1308,7 @@
     "2026-08": 6
    },
    "campanas": {
+    "JY | Awareness Boxer Taller": 34.52,
     "JY | Awareness": 51.91
    },
    "origenes": {
@@ -1323,7 +1318,7 @@
   "redes_2026-09": {
    "canal": "redes",
    "mes": "2026-09",
-   "inversion": 50.16,
+   "inversion": 90.43,
    "generados": 7,
    "noCalifican": 0,
    "derivados": 5,
@@ -1334,6 +1329,8 @@
     "2026-09": 5
    },
    "campanas": {
+    "JY | Awareness Boxer Taller (AGENTE META)": 18.51,
+    "JY | Awareness Boxer Taller": 21.75,
     "JY | Awareness": 50.16
    },
    "origenes": {
@@ -1343,7 +1340,7 @@
   "redes_2026-10": {
    "canal": "redes",
    "mes": "2026-10",
-   "inversion": 51.02,
+   "inversion": 112.36,
    "generados": 6,
    "noCalifican": 0,
    "derivados": 8,
@@ -1355,6 +1352,7 @@
     "2026-10": 4
    },
    "campanas": {
+    "JY | Awareness Boxer Taller (AGENTE META)": 61.34,
     "JY | Awareness": 51.02
    },
    "origenes": {
@@ -1364,7 +1362,7 @@
   "redes_2026-11": {
    "canal": "redes",
    "mes": "2026-11",
-   "inversion": 50.58,
+   "inversion": 111.03,
    "generados": 3,
    "noCalifican": 0,
    "derivados": 4,
@@ -1376,6 +1374,7 @@
     "2026-11": 2
    },
    "campanas": {
+    "JY | Awareness Boxer Taller (AGENTE META)": 60.44,
     "JY | Awareness": 50.58
    },
    "origenes": {
@@ -1385,7 +1384,7 @@
   "redes_2026-12": {
    "canal": "redes",
    "mes": "2026-12",
-   "inversion": 75.4,
+   "inversion": 129.75,
    "generados": 4,
    "noCalifican": 0,
    "derivados": 4,
@@ -1396,7 +1395,8 @@
     "2026-12": 3
    },
    "campanas": {
-    "JY | Awareness": 75.4
+    "JY | Awareness": 75.4,
+    "JY | Awareness Boxer Taller (AGENTE META)": 54.34
    },
    "origenes": {
     "Redes": 4

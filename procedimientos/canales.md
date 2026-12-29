@@ -54,6 +54,8 @@ ni escribir en `dash/settings` ni `dash/certification`.
 - **Cada tarjeta muestra abiertas dos listas** (Joana, 29/12/2026): de qué campañas de Meta sale la
   inversión y de qué orígenes de Bitrix vienen los generados (`origenes` de cada mes; `armar` falla
   si no suman los generados del canal).
+- **Toda campaña de Awareness suma en Redes Sociales**, también las de Boxer Taller; "Provincias
+  Visitadas" es Meta Ads (Joana, 29/12/2026). En el Monitor, Awareness Boxer Taller no cambió.
 - **Google Ads + SEO + GEO es un solo canal** (Joana, 28/12/2026): entran todos los orígenes GA más
   Web Boxer y Blog - Newsletter. No separar por UTM ni volver a proponerlo. Su CPL reparte la pauta
   de Google entre todos esos leads.
