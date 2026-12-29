@@ -14,12 +14,12 @@
    "viajantes": "sin_dato",
    "redes": "medida",
    "viajes": "parcial",
+   "apper": "sin_dato",
    "otros": "sin_dato"
   }
  },
  "otros": {
   "Indefinido": 68,
-  "Agente Apper": 14,
   "Base Fria": 2,
   "Revistas Digitales": 1,
   "Comunidad WhatsApp": 1,
@@ -1574,6 +1574,140 @@
    "campanas": {},
    "origenes": {}
   },
+  "apper_2026-04": {
+   "canal": "apper",
+   "mes": "2026-04",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
+  "apper_2026-05": {
+   "canal": "apper",
+   "mes": "2026-05",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
+  "apper_2026-06": {
+   "canal": "apper",
+   "mes": "2026-06",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
+  "apper_2026-07": {
+   "canal": "apper",
+   "mes": "2026-07",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
+  "apper_2026-08": {
+   "canal": "apper",
+   "mes": "2026-08",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
+  "apper_2026-09": {
+   "canal": "apper",
+   "mes": "2026-09",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
+  "apper_2026-10": {
+   "canal": "apper",
+   "mes": "2026-10",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
+  "apper_2026-11": {
+   "canal": "apper",
+   "mes": "2026-11",
+   "inversion": 0,
+   "generados": 12,
+   "noCalifican": 0,
+   "derivados": 3,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {
+    "2026-11": 3
+   },
+   "campanas": {},
+   "origenes": {
+    "Agente Apper": 12
+   }
+  },
+  "apper_2026-12": {
+   "canal": "apper",
+   "mes": "2026-12",
+   "inversion": 0,
+   "generados": 2,
+   "noCalifican": 0,
+   "derivados": 1,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {
+    "2026-12": 1
+   },
+   "campanas": {},
+   "origenes": {
+    "Agente Apper": 2
+   }
+  },
   "otros_2026-04": {
    "canal": "otros",
    "mes": "2026-04",
@@ -1701,37 +1835,32 @@
    "canal": "otros",
    "mes": "2026-11",
    "inversion": 0,
-   "generados": 12,
+   "generados": 0,
    "noCalifican": 0,
-   "derivados": 5,
+   "derivados": 2,
    "presupuestados": 0,
    "cerrados": 1,
    "mrr": 240.0,
-   "derivadosAlta": {
-    "2026-11": 3
-   },
+   "derivadosAlta": {},
    "campanas": {},
-   "origenes": {
-    "Agente Apper": 12
-   }
+   "origenes": {}
   },
   "otros_2026-12": {
    "canal": "otros",
    "mes": "2026-12",
    "inversion": 0,
-   "generados": 9,
+   "generados": 7,
    "noCalifican": 1,
-   "derivados": 5,
+   "derivados": 4,
    "presupuestados": 3,
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {
-    "2026-12": 3
+    "2026-12": 2
    },
    "campanas": {},
    "origenes": {
     "Indefinido": 6,
-    "Agente Apper": 2,
     "Sin origen": 1
    }
   }

@@ -143,9 +143,6 @@
 .cx-tar-camp li { display: flex; justify-content: space-between; gap: 12px; color: var(--color-fg-muted); }
 .cx-tar-camp li span { min-width: 0; overflow-wrap: anywhere; }
 .cx-tar-camp li b { flex: none; color: var(--color-fg); font-weight: 600; font-variant-numeric: tabular-nums; }
-.cx-tar-graf svg { display: block; width: 100%; height: auto; overflow: visible; }
-.cx-tar-graf text { font-size: 11px; fill: var(--color-fg-muted); text-anchor: middle; font-variant-numeric: tabular-nums; }
-.cx-tar-graf p { margin: 0 0 6px; }
 .cx-tar-pie { margin-top: auto; }
 .cx-tar-pie .cx-preset { white-space: nowrap; }
 
@@ -451,6 +448,7 @@
     },
     ICONO_IR: [P('M7 17L17 7'), P('M8 7h9v9')],
     ICONO_CANAL: {
+      apper: [P('M5 8.5h14v10H5z'), P('M12 8.5V5'), C(12, 4, 1), C(9.5, 13, 0.8), C(14.5, 13, 0.8), P('M2.5 12v3'), P('M21.5 12v3')],
       meta: [P('M4 10v4a1 1 0 0 0 1 1h2l6 4V5L7 9H5a1 1 0 0 0-1 1z'), P('M17 9a4 4 0 0 1 0 6')],
       google: [C(11, 11, 6.5), P('M20 20l-4.4-4.4')],
       seo: [C(12, 12, 8.5), P('M3.5 12h17'), P('M12 3.5c2.4 2.6 3.6 5.4 3.6 8.5s-1.2 5.9-3.6 8.5c-2.4-2.6-3.6-5.4-3.6-8.5s1.2-5.9 3.6-8.5z')],
@@ -851,37 +849,11 @@ function cxVerPanel(r, texto) {
   return a;
 }
 
-// Generados por mes de un canal: los últimos 12 meses, con el período elegido en color pleno
-function cxMensual(r, base) {
-  const p = dash.params();
-  const filas = base.filter((x) => x.canal === r.canal).slice(-12);
-  const caja = cxNodo('div', 'cx-tar-graf');
-  caja.append(cxNodo('p', 'cx-muted', 'Generados por mes'));
-  const w = 320, h = 92, arriba = 16, abajo = 18, max = d3.max(filas, (x) => x.generados) || 1;
-  const x = d3.scaleBand(filas.map((f) => f.mes), [0, w]).paddingInner(0.28).paddingOuter(0.05);
-  const y = d3.scaleLinear([0, max], [h - abajo, arriba]);
-  const nombreMes = (m) => cx.MESES[Number(m.slice(5)) - 1];
-  const svg = d3.create('svg').attr('viewBox', '0 0 ' + w + ' ' + h).attr('role', 'img')
-    .attr('aria-label', 'Generados por mes de ' + r.nombre + ': ' + filas.map((f) => nombreMes(f.mes) + ' ' + f.generados).join(', '));
-  svg.node().dataset.source = 'base';
-  svg.append('line').attr('x1', 0).attr('x2', w).attr('y1', h - abajo + 0.5).attr('y2', h - abajo + 0.5).style('stroke', 'var(--color-border-line)');
-  const g = svg.selectAll('g').data(filas).join('g').attr('transform', (f) => 'translate(' + x(f.mes) + ',0)');
-  g.append('rect').attr('width', x.bandwidth()).attr('rx', 3)
-    .attr('y', (f) => (f.generados ? Math.min(y(f.generados), h - abajo - 2) : h - abajo))
-    .attr('height', (f) => (f.generados ? Math.max(2, h - abajo - y(f.generados)) : 0))
-    .style('fill', cx.colorCanal(r.canal))
-    .style('fill-opacity', (f) => (f.mes >= p.desde && f.mes <= p.hasta ? 1 : 0.3));
-  g.append('text').attr('x', x.bandwidth() / 2).attr('y', (f) => Math.min(y(f.generados), h - abajo - 2) - 4).text((f) => cx.fmt('generados', f.generados));
-  g.append('text').attr('x', x.bandwidth() / 2).attr('y', h - 4).text((f) => nombreMes(f.mes));
-  caja.append(svg.node());
-  return caja;
-}
-
 // Una tarjeta por canal, en el orden del catálogo
 dash.draw('tarjetas', (el) => {
-  const d = dash.data('porCanal'), b = dash.data('base');
-  if (d.status === 'error' || b.status === 'error') { el.replaceChildren(cxNodo('p', 'cx-note cx-err', 'No se pudieron cargar los canales.')); return; }
-  if (d.status !== 'ok' || b.status !== 'ok') { el.replaceChildren(); return; }
+  const d = dash.data('porCanal');
+  if (d.status === 'error') { el.replaceChildren(cxNodo('p', 'cx-note cx-err', 'No se pudieron cargar los canales.')); return; }
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
   const filtrado = !!dash.params().canal;
   el.replaceChildren(...d.data.map((r) => {
     const t = cxNodo('article', 'cx-card cx-tarjeta' + (filtrado ? ' cx-solo' : ''));
@@ -949,7 +921,7 @@ dash.draw('tarjetas', (el) => {
     };
     lista('De qué campañas sale la inversión', r.campanas.map((c) => [c.nombre, cx.fmt('inversion', c.usd)]));
     lista('De qué orígenes vienen los generados', r.origenes.map((o) => [o.nombre, cx.fmt('generados', o.n)]));
-    t.append(cxMensual(r, b.data), pie);
+    t.append(pie);
     return t;
   }));
 });

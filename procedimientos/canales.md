@@ -56,6 +56,7 @@ ni escribir en `dash/settings` ni `dash/certification`.
   si no suman los generados del canal).
 - **Toda campaña de Awareness suma en Redes Sociales**, también las de Boxer Taller; "Provincias
   Visitadas" es Meta Ads (Joana, 29/12/2026). En el Monitor, Awareness Boxer Taller no cambió.
+- **Agente Apper es un canal aparte** y las tarjetas no llevan gráfico por mes (Joana, 29/12/2026).
 - **Google Ads + SEO + GEO es un solo canal** (Joana, 28/12/2026): entran todos los orígenes GA más
   Web Boxer y Blog - Newsletter. No separar por UTM ni volver a proponerlo. Su CPL reparte la pauta
   de Google entre todos esos leads.
