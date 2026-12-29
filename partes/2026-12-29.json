@@ -604,6 +604,51 @@
         ]
       },
       "para": []
+    },
+    "canales": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:07",
+      "resumen": "Panel Canales de adquisición al día (CRM 29/12, Meta 28/12, Google 20/12 por la carga de inversión atrasada). 7 documentos escritos en la base, verificado con un segundo diff vacío. Sin orígenes nuevos en Otros.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__claude-artifacts__db_list",
+        "mcp__claude-artifacts__db_write_files"
+      ],
+      "artefacto": "https://claude.ai/artifact/P6vF98zsbo4g6XD8QRHkJG",
+      "datos": {
+        "estado": {
+          "crm": "2026-12-29",
+          "meta": "2026-12-28",
+          "google": "2026-12-20",
+          "desde": "2026-04",
+          "inversion": {
+            "meta": "medida",
+            "google": "medida",
+            "embajadores": "sin_dato",
+            "ferias": "sin_dato",
+            "webinars": "medida",
+            "leadmagnets": "medida",
+            "viajantes": "sin_dato",
+            "redes": "medida",
+            "viajes": "parcial",
+            "otros": "sin_dato"
+          }
+        },
+        "otros": {
+          "Indefinido": 68,
+          "Agente Apper": 14,
+          "Base Fria": 2,
+          "Revistas Digitales": 1,
+          "Comunidad WhatsApp": 1,
+          "None": 1
+        },
+        "documentos_escritos": 7,
+        "verificacion": "segundo diff = []",
+        "gasto_meta": "2026-11 1.512.959 ARS (+0 vs. cuenta), 2026-12 1.532.695 ARS (+49 vs. cuenta)"
+      },
+      "para": []
     }
   },
   "preparacion": {

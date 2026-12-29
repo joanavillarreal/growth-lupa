@@ -583,11 +583,25 @@
     "ars": 39483.41
    },
    {
+    "id": "120255185335230427",
+    "conjunto": "Conversión - LAL Vieron videos producto 2% (AGENTE META)",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 192658.28
+   },
+   {
     "id": "120254402437330427",
     "conjunto": "Mecanicos-Intereses + LAL Seguidores IG",
     "campana_id": "120254402425170427",
     "campana": "JY | Awareness Boxer Taller (AGENTE META)",
     "ars": 90667.12
+   },
+   {
+    "id": "120252699641350427",
+    "conjunto": "Conversión segmentación similar",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 409995.62
    },
    {
     "id": "120255552534680427",
@@ -609,20 +623,6 @@
     "campana_id": "120254876324870427",
     "campana": "JY | Provincias Visitadas (AGENTE META)",
     "ars": 54806.37
-   },
-   {
-    "id": "120255185335230427",
-    "conjunto": "Conversión - LAL Vieron videos producto 2% (AGENTE META)",
-    "campana_id": "120252699641360427",
-    "campana": "JY | Conversiones",
-    "ars": 192658.28
-   },
-   {
-    "id": "120252699641350427",
-    "conjunto": "Conversión segmentación similar",
-    "campana_id": "120252699641360427",
-    "campana": "JY | Conversiones",
-    "ars": 409995.62
    },
    {
     "id": "120255656523380427",
@@ -746,53 +746,81 @@
   ],
   "2026-12": [
    {
+    "id": "120256022886860427",
+    "conjunto": "RMK B | Tibio | Prueba",
+    "campana_id": "120252700778930427",
+    "campana": "JY | Remarketing",
+    "ars": 1603.61
+   },
+   {
+    "id": "120256022861020427",
+    "conjunto": "RMK A | Caliente | Oferta",
+    "campana_id": "120252700778930427",
+    "campana": "JY | Remarketing",
+    "ars": 1418.56
+   },
+   {
     "id": "120255961614490427",
     "conjunto": "Frio calculadora - LAL 1% interaccion Instagram",
     "campana_id": "120255364860950427",
     "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
-    "ars": 41120.38
+    "ars": 45060.13
    },
    {
     "id": "120255892992810427",
     "conjunto": "Frio rubro - Intereses gestion + autopartes",
     "campana_id": "120252699394270427",
     "campana": "JY | Awareness",
-    "ars": 20117.26
+    "ars": 21641.49
    },
    {
     "id": "120255892991980427",
     "conjunto": "Frio rubro - Similar clientes + autopartes",
     "campana_id": "120252699394270427",
     "campana": "JY | Awareness",
-    "ars": 17739.27
+    "ars": 19229.16
    },
    {
     "id": "120255770084520427",
     "conjunto": "Frio formularios - LAL envio y apertura + intereses",
     "campana_id": "120255364860950427",
     "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
-    "ars": 43231.39
+    "ars": 47063.92
    },
    {
     "id": "120255409590810427",
     "conjunto": "LAL Vieron reels Sorteo + Expo - Taller",
     "campana_id": "120255330571790427",
     "campana": "JY | Clientes potenciales Boxer Taller (AGENTE META)",
-    "ars": 51790.08
+    "ars": 53624.25
    },
    {
     "id": "120255364867800427",
     "conjunto": "Frio repuesteras - LAL CRM + intereses",
     "campana_id": "120255364860950427",
     "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
-    "ars": 138739.33
+    "ars": 146308.45
+   },
+   {
+    "id": "120255185335230427",
+    "conjunto": "Conversión - LAL Vieron videos producto 2% (AGENTE META)",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 256277.16
    },
    {
     "id": "120254402437330427",
     "conjunto": "Mecanicos-Intereses + LAL Seguidores IG",
     "campana_id": "120254402425170427",
     "campana": "JY | Awareness Boxer Taller (AGENTE META)",
-    "ars": 77533.37
+    "ars": 81515.87
+   },
+   {
+    "id": "120252699641350427",
+    "conjunto": "Conversión segmentación similar",
+    "campana_id": "120252699641360427",
+    "campana": "JY | Conversiones",
+    "ars": 299630.5
    },
    {
     "id": "120254957791190427",
@@ -800,20 +828,6 @@
     "campana_id": "120254876324870427",
     "campana": "JY | Provincias Visitadas (AGENTE META)",
     "ars": 6947.44
-   },
-   {
-    "id": "120255185335230427",
-    "conjunto": "Conversión - LAL Vieron videos producto 2% (AGENTE META)",
-    "campana_id": "120252699641360427",
-    "campana": "JY | Conversiones",
-    "ars": 245757.85
-   },
-   {
-    "id": "120252699641350427",
-    "conjunto": "Conversión segmentación similar",
-    "campana_id": "120252699641360427",
-    "campana": "JY | Conversiones",
-    "ars": 290037.43
    },
    {
     "id": "120255734280310427",
@@ -834,14 +848,14 @@
     "conjunto": "WEB-2812 | Similares",
     "campana_id": "120255731146230427",
     "campana": "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812",
-    "ars": 27291.16
+    "ars": 28007.88
    },
    {
     "id": "120255731148610427",
     "conjunto": "WEB-2812 | Público probado",
     "campana_id": "120255731146230427",
     "campana": "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812",
-    "ars": 25656.32
+    "ars": 27691.43
    },
    {
     "id": "120255714135690427",
@@ -883,14 +897,14 @@
     "conjunto": "Remarketing",
     "campana_id": "120252700778930427",
     "campana": "JY | Remarketing",
-    "ars": 132173.29
+    "ars": 134875.28
    },
    {
     "id": "120252699394260427",
     "conjunto": "Redirección al perfil de Instagram - Segmentación manual",
     "campana_id": "120252699394270427",
     "campana": "JY | Awareness",
-    "ars": 69951.55
+    "ars": 72234.74
    }
   ]
  }

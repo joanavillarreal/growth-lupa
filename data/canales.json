@@ -1,7 +1,7 @@
 {
  "estado": {
-  "crm": "2026-12-28",
-  "meta": "2026-12-27",
+  "crm": "2026-12-29",
+  "meta": "2026-12-28",
   "google": "2026-12-20",
   "desde": "2026-04",
   "inversion": {
@@ -201,34 +201,35 @@
    },
    "campanas": {
     "JY | Clientes potenciales Boxer Taller (AGENTE META)": 19.77,
+    "JY | Conversiones": 410.02,
     "JY | Awareness Boxer Taller (AGENTE META)": 60.44,
     "JY | Conversiones Entre Rios (AGENTE META)": 16.29,
     "JY | Provincias Visitadas (AGENTE META)": 122.98,
-    "JY | Conversiones": 410.02,
     "JY | Remarketing": 99.16
    }
   },
   "meta_2026-12": {
    "canal": "meta",
    "mes": "2026-12",
-   "inversion": 536.16,
-   "generados": 160,
-   "noCalifican": 6,
-   "derivados": 22,
+   "inversion": 557.26,
+   "generados": 177,
+   "noCalifican": 9,
+   "derivados": 24,
    "presupuestados": 16,
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {
     "2026-04": 1,
+    "2026-10": 1,
     "2026-11": 2,
     "2026-12": 13
    },
    "campanas": {
-    "JY | Clientes potenciales Boxer Taller (AGENTE META)": 34.53,
-    "JY | Awareness Boxer Taller (AGENTE META)": 51.69,
-    "JY | Provincias Visitadas (AGENTE META)": 4.63,
-    "JY | Conversiones": 357.2,
-    "JY | Remarketing": 88.12
+    "JY | Remarketing": 91.93,
+    "JY | Clientes potenciales Boxer Taller (AGENTE META)": 35.75,
+    "JY | Conversiones": 370.61,
+    "JY | Awareness Boxer Taller (AGENTE META)": 54.34,
+    "JY | Provincias Visitadas (AGENTE META)": 4.63
    }
   },
   "google_2026-04": {
@@ -359,16 +360,16 @@
    "canal": "google",
    "mes": "2026-12",
    "inversion": 131.68,
-   "generados": 24,
-   "noCalifican": 2,
-   "derivados": 14,
-   "presupuestados": 11,
+   "generados": 25,
+   "noCalifican": 3,
+   "derivados": 15,
+   "presupuestados": 12,
    "cerrados": 1,
    "mrr": 315.0,
    "derivadosAlta": {
     "2026-08": 1,
     "2026-11": 1,
-    "2026-12": 11
+    "2026-12": 12
    },
    "campanas": {}
   },
@@ -775,8 +776,8 @@
   "webinars_2026-12": {
    "canal": "webinars",
    "mes": "2026-12",
-   "inversion": 228.34,
-   "generados": 60,
+   "inversion": 230.18,
+   "generados": 63,
    "noCalifican": 3,
    "derivados": 12,
    "presupuestados": 0,
@@ -785,11 +786,11 @@
    "derivadosAlta": {
     "2026-08": 1,
     "2026-10": 1,
-    "2026-12": 10
+    "2026-12": 11
    },
    "campanas": {
     "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 17 DIC 2026 (AGENTE META)": 53.33,
-    "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812": 35.3,
+    "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812": 37.13,
     "JY | Workshop IA Casas de Repuestos (AGENTE META)": 105.63,
     "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)": 34.09
    }
@@ -912,9 +913,9 @@
   "leadmagnets_2026-12": {
    "canal": "leadmagnets",
    "mes": "2026-12",
-   "inversion": 148.73,
-   "generados": 35,
-   "noCalifican": 0,
+   "inversion": 158.96,
+   "generados": 42,
+   "noCalifican": 1,
    "derivados": 2,
    "presupuestados": 0,
    "cerrados": 0,
@@ -923,7 +924,7 @@
     "2026-12": 1
    },
    "campanas": {
-    "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 148.73
+    "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 158.96
    }
   },
   "viajantes_2026-04": {
@@ -1187,8 +1188,8 @@
   "redes_2026-12": {
    "canal": "redes",
    "mes": "2026-12",
-   "inversion": 71.87,
-   "generados": 3,
+   "inversion": 75.4,
+   "generados": 4,
    "noCalifican": 0,
    "derivados": 4,
    "presupuestados": 7,
@@ -1198,7 +1199,7 @@
     "2026-12": 3
    },
    "campanas": {
-    "JY | Awareness": 71.87
+    "JY | Awareness": 75.4
    }
   },
   "viajes_2026-04": {
