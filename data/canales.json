@@ -48,6 +48,10 @@
     "Trafico Boxer web": 10.67,
     "Interacción Contenido - Feed": 4.02,
     "7. Clientes potenciales - formulario - Copia": 294.98
+   },
+   "origenes": {
+    "Meta Ads Formulario": 178,
+    "Meta Ads": 14
    }
   },
   "meta_2026-05": {
@@ -69,6 +73,10 @@
     "2. Campaña de Conversiones - Copia": 35.75,
     "5. Campaña de Seguidores": 33.79,
     "7. Clientes potenciales - formulario - Copia": 412.51
+   },
+   "origenes": {
+    "Meta Ads Formulario": 128,
+    "Meta Ads": 8
    }
   },
   "meta_2026-06": {
@@ -91,6 +99,10 @@
     "2. Campaña de Conversiones - Copia": 1.07,
     "5. Campaña de Seguidores": 56.39,
     "7. Clientes potenciales - formulario - Copia": 401.19
+   },
+   "origenes": {
+    "Meta Ads": 8,
+    "Meta Ads Formulario": 115
    }
   },
   "meta_2026-07": {
@@ -115,6 +127,10 @@
     "JY | Conversiones": 122.17,
     "JY | Conversiones - Copia - Boton a WhatsApp": 62.53,
     "JY | Remarketing": 94.64
+   },
+   "origenes": {
+    "Meta Ads Formulario": 80,
+    "Meta Ads": 9
    }
   },
   "meta_2026-08": {
@@ -139,6 +155,10 @@
     "7. Clientes potenciales - formulario - Copia": 53.08,
     "JY | Conversiones - Copia - Boton a WhatsApp": 102.5,
     "JY | Remarketing": 124.39
+   },
+   "origenes": {
+    "Meta Ads Formulario": 75,
+    "Meta Ads": 60
    }
   },
   "meta_2026-09": {
@@ -162,6 +182,10 @@
     "JY | Conversiones": 213.55,
     "JY | Conversiones - Copia - Boton a WhatsApp": 6.03,
     "JY | Remarketing": 104.07
+   },
+   "origenes": {
+    "Meta Ads Formulario": 84,
+    "Meta Ads": 8
    }
   },
   "meta_2026-10": {
@@ -183,6 +207,10 @@
     "JY | Provincias Visitadas (AGENTE META)": 97.1,
     "JY | Conversiones": 400.35,
     "JY | Remarketing": 102.33
+   },
+   "origenes": {
+    "Meta Ads Formulario": 184,
+    "Meta Ads": 6
    }
   },
   "meta_2026-11": {
@@ -206,6 +234,9 @@
     "JY | Conversiones Entre Rios (AGENTE META)": 16.29,
     "JY | Provincias Visitadas (AGENTE META)": 122.98,
     "JY | Remarketing": 99.16
+   },
+   "origenes": {
+    "Meta Ads Formulario": 209
    }
   },
   "meta_2026-12": {
@@ -230,6 +261,9 @@
     "JY | Conversiones": 370.61,
     "JY | Awareness Boxer Taller (AGENTE META)": 54.34,
     "JY | Provincias Visitadas (AGENTE META)": 4.63
+   },
+   "origenes": {
+    "Meta Ads Formulario": 177
    }
   },
   "google_2026-04": {
@@ -245,7 +279,11 @@
    "derivadosAlta": {
     "2026-04": 16
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Google Ads": 63,
+    "Blog - Newsletter": 16
+   }
   },
   "google_2026-05": {
    "canal": "google",
@@ -261,7 +299,12 @@
     "2026-04": 2,
     "2026-05": 9
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Google Ads": 34,
+    "Blog - Newsletter": 21,
+    "GA FORM": 2
+   }
   },
   "google_2026-06": {
    "canal": "google",
@@ -276,7 +319,10 @@
    "derivadosAlta": {
     "2026-06": 4
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Google Ads": 18
+   }
   },
   "google_2026-07": {
    "canal": "google",
@@ -291,7 +337,11 @@
    "derivadosAlta": {
     "2026-07": 7
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Google Ads": 16,
+    "GA FORM": 9
+   }
   },
   "google_2026-08": {
    "canal": "google",
@@ -307,7 +357,11 @@
     "2026-07": 2,
     "2026-08": 10
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "GA FORM": 19,
+    "Google Ads": 4
+   }
   },
   "google_2026-09": {
    "canal": "google",
@@ -322,7 +376,11 @@
    "derivadosAlta": {
     "2026-09": 13
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Google Ads": 8,
+    "GA FORM": 31
+   }
   },
   "google_2026-10": {
    "canal": "google",
@@ -337,7 +395,11 @@
    "derivadosAlta": {
     "2026-10": 11
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "GA FORM": 17,
+    "Google Ads": 1
+   }
   },
   "google_2026-11": {
    "canal": "google",
@@ -354,7 +416,11 @@
     "2026-10": 2,
     "2026-11": 12
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "GA FORM": 26,
+    "Google Ads": 2
+   }
   },
   "google_2026-12": {
    "canal": "google",
@@ -371,7 +437,11 @@
     "2026-11": 1,
     "2026-12": 12
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Google Ads": 3,
+    "GA FORM": 22
+   }
   },
   "embajadores_2026-04": {
    "canal": "embajadores",
@@ -386,7 +456,10 @@
    "derivadosAlta": {
     "2026-04": 3
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Lead de Embajador - Referido": 3
+   }
   },
   "embajadores_2026-05": {
    "canal": "embajadores",
@@ -399,7 +472,8 @@
    "cerrados": 1,
    "mrr": 195.5,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "embajadores_2026-06": {
    "canal": "embajadores",
@@ -414,7 +488,11 @@
    "derivadosAlta": {
     "2026-06": 3
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Lead de Embajador - Referido": 1,
+    "Referido": 2
+   }
   },
   "embajadores_2026-07": {
    "canal": "embajadores",
@@ -427,7 +505,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "embajadores_2026-08": {
    "canal": "embajadores",
@@ -442,7 +521,11 @@
    "derivadosAlta": {
     "2026-08": 3
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Referido": 1,
+    "Lead de Embajador - Referido": 2
+   }
   },
   "embajadores_2026-09": {
    "canal": "embajadores",
@@ -457,7 +540,11 @@
    "derivadosAlta": {
     "2026-09": 3
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Lead de Embajador - Referido": 2,
+    "Referido": 1
+   }
   },
   "embajadores_2026-10": {
    "canal": "embajadores",
@@ -472,7 +559,11 @@
    "derivadosAlta": {
     "2026-10": 2
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Referido": 1,
+    "Lead de Embajador - Referido": 1
+   }
   },
   "embajadores_2026-11": {
    "canal": "embajadores",
@@ -485,7 +576,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "embajadores_2026-12": {
    "canal": "embajadores",
@@ -500,7 +592,10 @@
    "derivadosAlta": {
     "2026-12": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Lead de Embajador - Referido": 1
+   }
   },
   "ferias_2026-04": {
    "canal": "ferias",
@@ -515,7 +610,10 @@
    "derivadosAlta": {
     "2026-04": 14
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Automechanika 2026": 260
+   }
   },
   "ferias_2026-05": {
    "canal": "ferias",
@@ -530,7 +628,10 @@
    "derivadosAlta": {
     "2026-04": 15
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Automechanika 2026": 1
+   }
   },
   "ferias_2026-06": {
    "canal": "ferias",
@@ -543,7 +644,10 @@
    "cerrados": 3,
    "mrr": 640.0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Automechanika 2026": 1
+   }
   },
   "ferias_2026-07": {
    "canal": "ferias",
@@ -558,7 +662,8 @@
    "derivadosAlta": {
     "2026-04": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "ferias_2026-08": {
    "canal": "ferias",
@@ -573,7 +678,8 @@
    "derivadosAlta": {
     "2026-04": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "ferias_2026-09": {
    "canal": "ferias",
@@ -588,7 +694,8 @@
    "derivadosAlta": {
     "2026-04": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "ferias_2026-10": {
    "canal": "ferias",
@@ -603,7 +710,11 @@
    "derivadosAlta": {
     "2026-10": 2
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Automechanika 2026": 5,
+    "Expomecanico": 1
+   }
   },
   "ferias_2026-11": {
    "canal": "ferias",
@@ -618,7 +729,8 @@
    "derivadosAlta": {
     "2026-04": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "ferias_2026-12": {
    "canal": "ferias",
@@ -631,7 +743,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "webinars_2026-04": {
    "canal": "webinars",
@@ -644,7 +757,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "webinars_2026-05": {
    "canal": "webinars",
@@ -661,6 +775,9 @@
    },
    "campanas": {
     "Campaña Webinar Marketing": 23.56
+   },
+   "origenes": {
+    "Webinar Mkt con IA": 33
    }
   },
   "webinars_2026-06": {
@@ -674,7 +791,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "webinars_2026-07": {
    "canal": "webinars",
@@ -694,6 +812,9 @@
     "Campaña Demo Masiva - Santiago - 13 AGO": 6.32,
     "Clases de IA en vivo - Joa y Pri": 8.36,
     "Campaña Demo Masiva - Luciana - 30JUL": 55.27
+   },
+   "origenes": {
+    "Demo masiva en vivo": 25
    }
   },
   "webinars_2026-08": {
@@ -714,6 +835,11 @@
     "Demo en VIVO Presencial": 15.37,
     "Campaña Demo Masiva - Santiago - 13 AGO": 37.37,
     "Clases de IA en vivo - Joa y Pri": 39.54
+   },
+   "origenes": {
+    "Demo masiva en vivo": 4,
+    "Curso en vivo IA": 37,
+    "Desayuno CERAC": 2
    }
   },
   "webinars_2026-09": {
@@ -732,6 +858,9 @@
    "campanas": {
     "JY | Cursos y Webinars (AGENTE META)": 2.57,
     "JY | Webinar Mostrador - 17 SEPT 2026": 35.26
+   },
+   "origenes": {
+    "Webinar Mostrador 2026": 7
    }
   },
   "webinars_2026-10": {
@@ -750,6 +879,9 @@
    "campanas": {
     "JY | Webinar Orden Stock (AGENTE META)": 48.01,
     "JY | Cursos y Webinars (AGENTE META)": 28.33
+   },
+   "origenes": {
+    "Webinar Ordenar Stock": 20
    }
   },
   "webinars_2026-11": {
@@ -771,6 +903,9 @@
    "campanas": {
     "JY | Workshop IA Casas de Repuestos (AGENTE META)": 4.38,
     "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)": 55.01
+   },
+   "origenes": {
+    "Webinar - Decisiones usando IA": 6
    }
   },
   "webinars_2026-12": {
@@ -793,6 +928,12 @@
     "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812": 37.13,
     "JY | Workshop IA Casas de Repuestos (AGENTE META)": 105.63,
     "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)": 34.09
+   },
+   "origenes": {
+    "Webinar - Marketing con IA": 22,
+    "Workshop IA Casas de Repuestos": 16,
+    "Webinar - Rutinas, GitHub y buenas prácticas": 18,
+    "Webinar - Cuenta corriente con IA": 7
    }
   },
   "leadmagnets_2026-04": {
@@ -808,7 +949,8 @@
    "derivadosAlta": {},
    "campanas": {
     "Lead Magnet": 9.15
-   }
+   },
+   "origenes": {}
   },
   "leadmagnets_2026-05": {
    "canal": "leadmagnets",
@@ -823,6 +965,9 @@
    "derivadosAlta": {},
    "campanas": {
     "Lead Magnet": 85.89
+   },
+   "origenes": {
+    "Lead Magnet": 1
    }
   },
   "leadmagnets_2026-06": {
@@ -838,7 +983,8 @@
    "derivadosAlta": {},
    "campanas": {
     "Lead Magnet": 19.52
-   }
+   },
+   "origenes": {}
   },
   "leadmagnets_2026-07": {
    "canal": "leadmagnets",
@@ -851,7 +997,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "leadmagnets_2026-08": {
    "canal": "leadmagnets",
@@ -867,7 +1014,10 @@
     "2026-05": 1,
     "2026-08": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Lead Magnet": 1
+   }
   },
   "leadmagnets_2026-09": {
    "canal": "leadmagnets",
@@ -880,7 +1030,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "leadmagnets_2026-10": {
    "canal": "leadmagnets",
@@ -893,7 +1044,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "leadmagnets_2026-11": {
    "canal": "leadmagnets",
@@ -908,6 +1060,9 @@
    "derivadosAlta": {},
    "campanas": {
     "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 26.32
+   },
+   "origenes": {
+    "Lead Magnet": 5
    }
   },
   "leadmagnets_2026-12": {
@@ -925,6 +1080,9 @@
    },
    "campanas": {
     "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 158.96
+   },
+   "origenes": {
+    "Lead Magnet": 42
    }
   },
   "viajantes_2026-04": {
@@ -938,7 +1096,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "viajantes_2026-05": {
    "canal": "viajantes",
@@ -951,7 +1110,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "viajantes_2026-06": {
    "canal": "viajantes",
@@ -964,7 +1124,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "viajantes_2026-07": {
    "canal": "viajantes",
@@ -977,7 +1138,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "viajantes_2026-08": {
    "canal": "viajantes",
@@ -992,7 +1154,10 @@
    "derivadosAlta": {
     "2026-08": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Lead de Vendedor - Referido": 1
+   }
   },
   "viajantes_2026-09": {
    "canal": "viajantes",
@@ -1007,7 +1172,10 @@
    "derivadosAlta": {
     "2026-09": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Lead de Vendedor - Referido": 1
+   }
   },
   "viajantes_2026-10": {
    "canal": "viajantes",
@@ -1022,7 +1190,10 @@
    "derivadosAlta": {
     "2026-10": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Lead de Vendedor - Referido": 1
+   }
   },
   "viajantes_2026-11": {
    "canal": "viajantes",
@@ -1035,7 +1206,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "viajantes_2026-12": {
    "canal": "viajantes",
@@ -1048,7 +1220,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "redes_2026-04": {
    "canal": "redes",
@@ -1063,7 +1236,10 @@
    "derivadosAlta": {
     "2026-04": 15
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Redes": 29
+   }
   },
   "redes_2026-05": {
    "canal": "redes",
@@ -1079,7 +1255,10 @@
     "2026-04": 1,
     "2026-05": 13
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Redes": 24
+   }
   },
   "redes_2026-06": {
    "canal": "redes",
@@ -1095,7 +1274,10 @@
     "2026-04": 1,
     "2026-06": 5
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Redes": 11
+   }
   },
   "redes_2026-07": {
    "canal": "redes",
@@ -1113,6 +1295,9 @@
    },
    "campanas": {
     "JY | Awareness": 39.37
+   },
+   "origenes": {
+    "Redes": 12
    }
   },
   "redes_2026-08": {
@@ -1130,6 +1315,9 @@
    },
    "campanas": {
     "JY | Awareness": 51.91
+   },
+   "origenes": {
+    "Redes": 8
    }
   },
   "redes_2026-09": {
@@ -1147,6 +1335,9 @@
    },
    "campanas": {
     "JY | Awareness": 50.16
+   },
+   "origenes": {
+    "Redes": 7
    }
   },
   "redes_2026-10": {
@@ -1165,6 +1356,9 @@
    },
    "campanas": {
     "JY | Awareness": 51.02
+   },
+   "origenes": {
+    "Redes": 6
    }
   },
   "redes_2026-11": {
@@ -1183,6 +1377,9 @@
    },
    "campanas": {
     "JY | Awareness": 50.58
+   },
+   "origenes": {
+    "Redes": 3
    }
   },
   "redes_2026-12": {
@@ -1200,6 +1397,9 @@
    },
    "campanas": {
     "JY | Awareness": 75.4
+   },
+   "origenes": {
+    "Redes": 4
    }
   },
   "viajes_2026-04": {
@@ -1213,7 +1413,10 @@
    "cerrados": 1,
    "mrr": 200.0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Visita Presencial - Córdoba - 2026": 1
+   }
   },
   "viajes_2026-05": {
    "canal": "viajes",
@@ -1226,7 +1429,8 @@
    "cerrados": 1,
    "mrr": 0.0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "viajes_2026-06": {
    "canal": "viajes",
@@ -1239,7 +1443,8 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "viajes_2026-07": {
    "canal": "viajes",
@@ -1257,6 +1462,10 @@
    "campanas": {
     "Campaña Presencialidad Rosario": 21.12,
     "Campaña Presencialidad Cordoba": 41.07
+   },
+   "origenes": {
+    "Visita Presencial - Córdoba - 2026": 7,
+    "Visita Presencial - Rosario - 2026": 4
    }
   },
   "viajes_2026-08": {
@@ -1274,6 +1483,9 @@
    },
    "campanas": {
     "Campaña Presencialidad Neuquen": 21.52
+   },
+   "origenes": {
+    "Visita Presencial - Neuquén - 2026": 4
    }
   },
   "viajes_2026-09": {
@@ -1292,6 +1504,11 @@
    "campanas": {
     "JY | Viajes Presenciales Santiago": 0.93,
     "JY | Viajes Presenciales Luciana": 83.44
+   },
+   "origenes": {
+    "Visita Presencial - Mendoza - 2026": 11,
+    "Visita Presencial - San Juan - 2026": 15,
+    "Visita Presencial - Neuquén - 2026": 1
    }
   },
   "viajes_2026-10": {
@@ -1311,6 +1528,10 @@
    "campanas": {
     "JY | Viajes Presenciales Santiago": 6.87,
     "JY | Visitas a tu Local (AGENTE META)": 18.18
+   },
+   "origenes": {
+    "Visita Presencial - Bariloche - 2026": 1,
+    "Visitas presenciales - Lu": 1
    }
   },
   "viajes_2026-11": {
@@ -1330,6 +1551,11 @@
    "campanas": {
     "JY | Viajes Presenciales Luciana": 74.44,
     "JY | Visitas a tu Local (AGENTE META)": 69.24
+   },
+   "origenes": {
+    "Visitas presenciales - Santi": 3,
+    "Visitas presenciales - Lu": 5,
+    "Visita Presencial - Córdoba - 2026": 13
    }
   },
   "viajes_2026-12": {
@@ -1345,7 +1571,8 @@
    "derivadosAlta": {
     "2026-11": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {}
   },
   "otros_2026-04": {
    "canal": "otros",
@@ -1358,7 +1585,11 @@
    "cerrados": 1,
    "mrr": 131.0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Indefinido": 20,
+    "Revistas Digitales": 1
+   }
   },
   "otros_2026-05": {
    "canal": "otros",
@@ -1371,7 +1602,10 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Indefinido": 12
+   }
   },
   "otros_2026-06": {
    "canal": "otros",
@@ -1386,7 +1620,10 @@
    "derivadosAlta": {
     "2026-06": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Indefinido": 4
+   }
   },
   "otros_2026-07": {
    "canal": "otros",
@@ -1401,7 +1638,10 @@
    "derivadosAlta": {
     "2026-07": 3
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Indefinido": 7
+   }
   },
   "otros_2026-08": {
    "canal": "otros",
@@ -1416,7 +1656,11 @@
    "derivadosAlta": {
     "2026-08": 2
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Indefinido": 12,
+    "Comunidad WhatsApp": 1
+   }
   },
   "otros_2026-09": {
    "canal": "otros",
@@ -1429,7 +1673,11 @@
    "cerrados": 1,
    "mrr": 172.5,
    "derivadosAlta": {},
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Indefinido": 5,
+    "Base Fria": 2
+   }
   },
   "otros_2026-10": {
    "canal": "otros",
@@ -1444,7 +1692,10 @@
    "derivadosAlta": {
     "2026-10": 1
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Indefinido": 2
+   }
   },
   "otros_2026-11": {
    "canal": "otros",
@@ -1459,7 +1710,10 @@
    "derivadosAlta": {
     "2026-11": 3
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Agente Apper": 12
+   }
   },
   "otros_2026-12": {
    "canal": "otros",
@@ -1474,7 +1728,12 @@
    "derivadosAlta": {
     "2026-12": 3
    },
-   "campanas": {}
+   "campanas": {},
+   "origenes": {
+    "Indefinido": 6,
+    "Agente Apper": 2,
+    "Sin origen": 1
+   }
   }
  }
 }

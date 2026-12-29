@@ -51,6 +51,9 @@ ni escribir en `dash/settings` ni `dash/certification`.
   embudo «Aliados Boxer» (21/12), que no son ventas y no llevan prospecto.
 - **Win rate no coincide con el Monitor**: acá es cerrados / presupuestados (la definición que traía
   el panel); en el Monitor, cerrados / generados.
+- **Cada tarjeta muestra abiertas dos listas** (Joana, 29/12/2026): de qué campañas de Meta sale la
+  inversión y de qué orígenes de Bitrix vienen los generados (`origenes` de cada mes; `armar` falla
+  si no suman los generados del canal).
 - **Google Ads + SEO + GEO es un solo canal** (Joana, 28/12/2026): entran todos los orígenes GA más
   Web Boxer y Blog - Newsletter. No separar por UTM ni volver a proponerlo. Su CPL reparte la pauta
   de Google entre todos esos leads.

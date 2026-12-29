@@ -491,7 +491,7 @@ dash.calc('base', {
         canal: String(r.canal), mes: String(r.mes),
         inversion: n(r.inversion), generados: n(r.generados ?? r.leads), noCalifican: n(r.noCalifican),
         derivados: n(r.derivados), presupuestados: n(r.presupuestados), cerrados: n(r.cerrados ?? r.ventas), mrr: n(r.mrr),
-        derivadosAlta: obj(r.derivadosAlta), campanas: obj(r.campanas),
+        derivadosAlta: obj(r.derivadosAlta), campanas: obj(r.campanas), origenes: obj(r.origenes),
       });
     };
     // Cada canal guarda sus meses en una lista, que puede llegar como texto
@@ -522,6 +522,10 @@ dash.calc('porCanal', {
       const camp = {};
       enRango.forEach((r) => Object.entries(r.campanas).forEach(([k, v]) => { camp[k] = (camp[k] || 0) + v; }));
       s.campanas = Object.entries(camp).map(([nombre, usd]) => ({nombre, usd})).sort((a, b) => b.usd - a.usd);
+      // Orígenes de Bitrix de los leads generados en el período
+      const ori = {};
+      enRango.forEach((r) => Object.entries(r.origenes).forEach(([k, v]) => { ori[k] = (ori[k] || 0) + v; }));
+      s.origenes = Object.entries(ori).map(([nombre, n]) => ({nombre, n})).sort((a, b) => b.n - a.n);
       // Un canal con costos que nadie carga no tiene inversión 0: no tiene dato
       if (c.medicion === 'sin_dato' && !s.inversion) s.inversion = null;
       return {
@@ -929,19 +933,22 @@ dash.draw('tarjetas', (el) => {
     }
     if (typeof r.nota === 'string' && r.nota) t.append(cxNodo('p', 'cx-tar-nota', r.nota));
     t.append(datos);
-    if (r.campanas.length) {
+    const lista = (titulo, items) => {
+      if (!items.length) return;
       const det = cxNodo('details', 'cx-tar-camp');
-      det.open = filtrado;
-      det.append(cxNodo('summary', '', 'Campañas de Meta que suman (' + r.campanas.length + ')'));
+      det.open = true;
+      det.append(cxNodo('summary', '', titulo));
       const ul = cxNodo('ul');
-      r.campanas.forEach((c) => {
+      items.forEach(([nombre, valor]) => {
         const li = cxNodo('li');
-        li.append(cxNodo('span', '', c.nombre), cxNodo('b', '', cx.fmt('inversion', c.usd)));
+        li.append(cxNodo('span', '', nombre), cxNodo('b', '', valor));
         ul.append(li);
       });
       det.append(ul);
       t.append(det);
-    }
+    };
+    lista('De qué campañas sale la inversión', r.campanas.map((c) => [c.nombre, cx.fmt('inversion', c.usd)]));
+    lista('De qué orígenes vienen los generados', r.origenes.map((o) => [o.nombre, cx.fmt('generados', o.n)]));
     t.append(cxMensual(r, b.data), pie);
     return t;
   }));

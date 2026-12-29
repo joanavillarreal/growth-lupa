@@ -116,7 +116,7 @@ def armar(cfg: Config | None = None) -> dict:
     hasta, f, g = snap["ventana"]["hasta"], cfg["funnel"], cfg["gasto"]
     canal_de = _mapa_origenes(cfg, conf)
     meses = [m for m, _, _ in metrics.meses(conf["inicio"] + "-01", hasta)]
-    filas = {(c, m): {**dict.fromkeys(CAMPOS, 0), "derivadosAlta": {}, "campanas": {}} for c in conf["canales"] for m in meses}
+    filas = {(c, m): {**dict.fromkeys(CAMPOS, 0), "derivadosAlta": {}, "campanas": {}, "origenes": {}} for c in conf["canales"] for m in meses}
     otros = defaultdict(int)
 
     def sumar(origen, fecha, campo, n=1):
@@ -127,6 +127,10 @@ def armar(cfg: Config | None = None) -> dict:
     for l in snap["prospectos"]:
         s, d = l.get("SOURCE_ID"), l.get("DATE_CREATE")
         sumar(s, d, "generados")
+        k = (canal_de(s), metrics._dia(d)[:7])
+        if k in filas and metrics._dia(d) <= hasta:     # de qué origen de Bitrix viene cada generado
+            nombre = snap["catalogo_origenes"].get(str(s), str(s)) if s else "Sin origen"
+            filas[k]["origenes"][nombre] = filas[k]["origenes"].get(nombre, 0) + 1
         if l.get("STATUS_ID") == "JUNK":
             sumar(s, d, "noCalifican")
         if l.get("STATUS_ID") == f["derivado"]["status_convertido"]:
@@ -174,6 +178,8 @@ def armar(cfg: Config | None = None) -> dict:
         v["inversion"], v["mrr"] = round(v["inversion"], 2), round(v["mrr"], 2)
         v["campanas"] = {k: round(n, 2) for k, n in v["campanas"].items()}
         docs[f"{c}_{m}"] = {"canal": c, "mes": m, **v}
+        if sum(v["origenes"].values()) != v["generados"]:
+            raise NoCuadra(f"{c} {m}: los orígenes no suman los generados")
 
     # El total del panel tiene que ser el del CRM y el de la cuenta de Meta, sin perder nada.
     base = metrics.calcular(snap, cfg, conf["inicio"] + "-01", hasta)["general"]
