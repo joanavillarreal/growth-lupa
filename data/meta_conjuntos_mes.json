@@ -746,81 +746,95 @@
   ],
   "2026-12": [
    {
+    "id": "120256134924490427",
+    "conjunto": "Frio - LAL CRM + Negociaciones + intereses",
+    "campana_id": "120256134922460427",
+    "campana": "JY | Captación Catálogo + Gestión (AGENTE META)",
+    "ars": 1831.97
+   },
+   {
+    "id": "120256134916870427",
+    "conjunto": "Tibio - Vieron o interactuaron con Boxer Gestión",
+    "campana_id": "120256134905790427",
+    "campana": "JY | Interacción Catálogo Boxer (AGENTE META)",
+    "ars": 1032.99
+   },
+   {
     "id": "120256022886860427",
     "conjunto": "RMK B | Tibio | Prueba",
     "campana_id": "120252700778930427",
     "campana": "JY | Remarketing",
-    "ars": 1603.61
+    "ars": 3901.26
    },
    {
     "id": "120256022861020427",
     "conjunto": "RMK A | Caliente | Oferta",
     "campana_id": "120252700778930427",
     "campana": "JY | Remarketing",
-    "ars": 1418.56
+    "ars": 4337.17
    },
    {
     "id": "120255961614490427",
     "conjunto": "Frio calculadora - LAL 1% interaccion Instagram",
     "campana_id": "120255364860950427",
     "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
-    "ars": 45060.13
+    "ars": 48538.31
    },
    {
     "id": "120255892992810427",
     "conjunto": "Frio rubro - Intereses gestion + autopartes",
     "campana_id": "120252699394270427",
     "campana": "JY | Awareness",
-    "ars": 21641.49
+    "ars": 24463.97
    },
    {
     "id": "120255892991980427",
     "conjunto": "Frio rubro - Similar clientes + autopartes",
     "campana_id": "120252699394270427",
     "campana": "JY | Awareness",
-    "ars": 19229.16
+    "ars": 21652.25
    },
    {
     "id": "120255770084520427",
     "conjunto": "Frio formularios - LAL envio y apertura + intereses",
     "campana_id": "120255364860950427",
     "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
-    "ars": 47063.92
+    "ars": 50909.37
    },
    {
     "id": "120255409590810427",
     "conjunto": "LAL Vieron reels Sorteo + Expo - Taller",
     "campana_id": "120255330571790427",
     "campana": "JY | Clientes potenciales Boxer Taller (AGENTE META)",
-    "ars": 53624.25
+    "ars": 55752.93
    },
    {
     "id": "120255364867800427",
     "conjunto": "Frio repuesteras - LAL CRM + intereses",
     "campana_id": "120255364860950427",
     "campana": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
-    "ars": 146308.45
+    "ars": 156288.67
    },
    {
     "id": "120255185335230427",
     "conjunto": "Conversión - LAL Vieron videos producto 2% (AGENTE META)",
     "campana_id": "120252699641360427",
     "campana": "JY | Conversiones",
-    "ars": 256277.16
+    "ars": 266397.94
    },
    {
     "id": "120254402437330427",
     "conjunto": "Mecanicos-Intereses + LAL Seguidores IG",
     "campana_id": "120254402425170427",
     "campana": "JY | Awareness Boxer Taller (AGENTE META)",
-    "ars": 81515.87
+    "ars": 84398.45
    },
    {
     "id": "120252699641350427",
     "conjunto": "Conversión segmentación similar",
     "campana_id": "120252699641360427",
     "campana": "JY | Conversiones",
-    "ars": 299630.5
+    "ars": 309132.57
    },
    {
     "id": "120254957791190427",
@@ -897,7 +911,7 @@
     "conjunto": "Remarketing",
     "campana_id": "120252700778930427",
     "campana": "JY | Remarketing",
-    "ars": 134875.28
+    "ars": 134879.18
    },
    {
     "id": "120252699394260427",
