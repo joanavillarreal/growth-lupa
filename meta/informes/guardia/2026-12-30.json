@@ -1,0 +1,111 @@
+{
+  "corrida": "2026-12-30",
+  "datos_hasta": "2026-12-29",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 798883.65,
+      "gasto_total": 798883.65,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 798887.34,
+      "gasto_total": 798887.34,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 55009.77,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-23": 4,
+      "2026-12-24": 3,
+      "2026-12-25": 4,
+      "2026-12-26": 8,
+      "2026-12-27": 6,
+      "2026-12-28": 10,
+      "2026-12-29": 12
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-23": 3,
+        "2026-12-24": 0,
+        "2026-12-25": 2,
+        "2026-12-26": 6,
+        "2026-12-27": 3,
+        "2026-12-28": 17,
+        "2026-12-29": 8
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-23": 0,
+      "2026-12-24": 0,
+      "2026-12-25": 0,
+      "2026-12-26": 1,
+      "2026-12-27": 2,
+      "2026-12-28": 3,
+      "2026-12-29": 2
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120255961614530427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255961614530427",
+      "entidad": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11: 23.359 ARS en 8 dias sin un solo resultado (8 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio calculadora - LAL 1% interaccion Instagram. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 8,
+      "primer_aviso": "2026-12-26",
+      "motivo_aviso": "ya avisada"
+    },
+    {
+      "clave": "G2:120255770084560427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255770084560427",
+      "entidad": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11: 7.581 ARS en 3 dias sin un solo resultado (3 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio formularios - LAL envio y apertura + intereses. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 3,
+      "primer_aviso": "2026-12-29",
+      "motivo_aviso": "ya avisada"
+    },
+    {
+      "clave": "G3:cpl:120255364860950427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120255364860950427",
+      "entidad": "JY | Lead Magnet Calculadora Fiado (AGENTE META)",
+      "titulo": "JY | Lead Magnet Calculadora Fiado (AGENTE META): el costo por resultado sube hace 1 dia",
+      "detalle": "De 2.569 a 4.300 ARS de un dia para el otro. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-30"
+    }
+  ],
+  "se_mandan": [
+    "G3:cpl:120255364860950427"
+  ],
+  "silenciadas": [
+    {
+      "clave": "G2:120255961614530427",
+      "motivo": "ya avisada"
+    },
+    {
+      "clave": "G2:120255770084560427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G2:120255577772090427"
+  ]
+}
