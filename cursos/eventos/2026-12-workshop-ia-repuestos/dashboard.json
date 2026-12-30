@@ -73,8 +73,8 @@
     "meta_leads": 26,
     "derivaciones": 4,
     "cierres": 0,
-    "prospectos_abiertos": 11,
-    "leads_prospecto": 16,
+    "prospectos_abiertos": 12,
+    "leads_prospecto": 17,
     "leads_negociacion": 4,
     "reactivaciones": 17,
     "nuevos": 10,
@@ -247,6 +247,10 @@
     },
     {
       "nombre": "Prospecto inactivo",
+      "n": 1
+    },
+    {
+      "nombre": "Formularios Meta",
       "n": 1
     }
   ],

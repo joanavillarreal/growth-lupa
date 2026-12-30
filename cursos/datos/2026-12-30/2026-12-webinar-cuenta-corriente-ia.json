@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-webinar-cuenta-corriente-ia",
+  "nombre": "Webinar: ¿Quién te debe y a quién cobrarle primero? La cuenta corriente con IA",
+  "estado": "realizado",
+  "fecha": "2026-12-30",
+  "evento": [
+    "2026-12-28"
+  ],
+  "stats": {
+    "total": 9,
+    "clientes_si": 2,
+    "clientes_no": 7,
+    "asistentes": 0,
+    "meta_leads": 7,
+    "derivaciones": 1,
+    "cierres": 0,
+    "leads_prospecto": 6,
+    "leads_negociacion": 2,
+    "prospectos_abiertos": 6
+  },
+  "inversion_total": 55699.31,
+  "inversion_detalle": [
+    {
+      "id": "120255731146230427",
+      "nombre": "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812",
+      "gasto": 55699.31
+    }
+  ],
+  "signups_por_dia": [
+    {
+      "fecha": "2026-12-21",
+      "nuevos": 2,
+      "acumulado": 2
+    },
+    {
+      "fecha": "2026-12-22",
+      "nuevos": 4,
+      "acumulado": 6
+    },
+    {
+      "fecha": "2026-12-23",
+      "nuevos": 3,
+      "acumulado": 9
+    }
+  ],
+  "etapas_crm": [
+    {
+      "nombre": "Webinars",
+      "n": 5
+    },
+    {
+      "nombre": "Convertido",
+      "n": 1
+    },
+    {
+      "nombre": "Prospecto inactivo",
+      "n": 1
+    }
+  ],
+  "composicion": {
+    "estado_crm": {
+      "Nuevo — creado en CRM": 6,
+      "Existente — reactivación": 1,
+      "Cliente Boxer": 2
+    },
+    "tipo_bitrix": {
+      "Prospecto": 6,
+      "Negociación": 2,
+      "Negociación cerrada": 1
+    },
+    "fuente": {
+      "Meta": 7,
+      "ClickUp": 2
+    },
+    "asistentes_por_estado_crm": {}
+  },
+  "bitrix": {
+    "prospectos": 7,
+    "negociaciones": 1,
+    "derivaciones": 1,
+    "prospectos_abiertos": 6,
+    "cierres": 0
+  },
+  "ritmo": null,
+  "alertas": [
+    "el evento pasó y «Asistió» está vacía: sin eso no hay show rate ni cosecha",
+    "1 prospecto(s) con el origen del evento en Bitrix que no están en la planilla (IDs 6622): entraron por otro lado; avisar, no tocar",
+    "planilla: la columna A dice «N» y la plantilla madre dice «Timestamp»"
+  ],
+  "filas_prueba_excluidas": 1,
+  "cambios": [
+    "etapas_crm: actualizado"
+  ]
+}
