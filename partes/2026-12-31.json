@@ -1,7 +1,79 @@
 {
   "fecha": "2026-12-31",
   "modo": "oficial",
-  "analisis": {},
+  "analisis": {
+    "funnel": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:53",
+      "resumen": "Snapshot 2026-12-31: 2476 prospectos, 1688 negociaciones. Monitor actualizado. Alarma calculada (no enviada): Google Ads sin prospectos 29 y 30/12, y SPA de inversión con 10 días de atraso (último 20/12).",
+      "error": null,
+      "herramientas": [],
+      "artefacto": "https://claude.ai/artifact/3G7z5oWCzP6hjALXubjU1Y",
+      "datos": {
+        "snapshot": "2026-12-31",
+        "alarma": "**Agente Growth · Alarma de adquisición** — 31 de diciembre\n\n🔴 **Google Ads sin prospectos 2 días seguidos**\nSin un solo prospecto entre 2026-12-29 y 2026-12-30.\n_→ Revisar si la campaña está activa y si el formulario sigue enviando a Bitrix._\n\n🔴 **La inversión del SPA tiene más de 7 días sin cargar**\nMeta Ads: último día cargado 2026-12-20 (10 días de atraso) · Google Ads: último día cargado 2026-12-20 (10 días de atraso). Mientras falte, el CPL y el CAC salen más baratos de lo real.\n_→ Correr la carga de inversión (skill boxer-carga-inversion) con el export de Google Ads._",
+        "alarma_enviada": false,
+        "origenes_a_decidir": [
+          {
+            "id": "AGENTE_APPER",
+            "nombre": "Agente Apper",
+            "prospectos": 14
+          },
+          {
+            "id": "UC_8CUC9U",
+            "nombre": "Webinar - Marketing con IA",
+            "prospectos": 22
+          },
+          {
+            "id": "UC_AQMO17",
+            "nombre": "Itca 2026",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_CCDPGU",
+            "nombre": "Expomecanico",
+            "prospectos": 1
+          },
+          {
+            "id": "UC_ERP4TY",
+            "nombre": "Visitas presenciales - Lu",
+            "prospectos": 6
+          },
+          {
+            "id": "UC_G0J52G",
+            "nombre": "Webinar - Rutinas, GitHub y buenas prácticas",
+            "prospectos": 18
+          },
+          {
+            "id": "UC_KWTGAF",
+            "nombre": "Webinar - Cuenta corriente con IA",
+            "prospectos": 7
+          },
+          {
+            "id": "UC_NCC84N",
+            "nombre": "Visitas presenciales - Santi",
+            "prospectos": 3
+          },
+          {
+            "id": "UC_QHFX79",
+            "nombre": "Webinar - IA avanzada 14/01",
+            "prospectos": 0
+          },
+          {
+            "id": "UC_TI2G28",
+            "nombre": "Workshop IA Casas de Repuestos",
+            "prospectos": 17
+          }
+        ],
+        "origenes_automaticos": [],
+        "panel": {
+          "version": "1798714422-bb5e"
+        }
+      },
+      "para": []
+    }
+  },
   "preparacion": {
     "gasto_meta": {
       "estado": "ok",
