@@ -1,0 +1,109 @@
+{
+  "corrida": "2026-12-31",
+  "datos_hasta": "2026-12-30",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 801903.41,
+      "gasto_total": 801903.41,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 801902.27,
+      "gasto_total": 801902.27,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 59556.03,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-24": 3,
+      "2026-12-25": 4,
+      "2026-12-26": 8,
+      "2026-12-27": 6,
+      "2026-12-28": 10,
+      "2026-12-29": 12,
+      "2026-12-30": 12
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-24": 0,
+        "2026-12-25": 2,
+        "2026-12-26": 6,
+        "2026-12-27": 3,
+        "2026-12-28": 17,
+        "2026-12-29": 8,
+        "2026-12-30": 9
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-24": 0,
+      "2026-12-25": 0,
+      "2026-12-26": 1,
+      "2026-12-27": 2,
+      "2026-12-28": 3,
+      "2026-12-29": 2,
+      "2026-12-30": 2
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120256135110230427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120256135110230427",
+      "entidad": "Catalogo-Juntos | Img | Frio-Repuesteras | v2 | 2026-12",
+      "titulo": "Catalogo-Juntos | Img | Frio-Repuesteras | v2 | 2026-12: 5.728 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+      "detalle": "Campana JY | Captación Catálogo + Gestión (AGENTE META) · conjunto Frio - LAL CRM + Negociaciones + intereses. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 2,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-31"
+    },
+    {
+      "clave": "G2:120255961614530427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255961614530427",
+      "entidad": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11: 26.160 ARS en 9 dias sin un solo resultado (9 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio calculadora - LAL 1% interaccion Instagram. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 9,
+      "primer_aviso": "2026-12-26",
+      "motivo_aviso": "ya avisada"
+    },
+    {
+      "clave": "G3:cpl:120255330571790427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120255330571790427",
+      "entidad": "JY | Clientes potenciales Boxer Taller (AGENTE META)",
+      "titulo": "JY | Clientes potenciales Boxer Taller (AGENTE META): el costo por resultado sube hace 1 dia",
+      "detalle": "De 711 a 2.104 ARS de un dia para el otro. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2026-12-31"
+    }
+  ],
+  "se_mandan": [
+    "G2:120256135110230427",
+    "G3:cpl:120255330571790427"
+  ],
+  "silenciadas": [
+    {
+      "clave": "G2:120255961614530427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G2:120255770084560427",
+    "G3:cpl:120255364860950427"
+  ]
+}
