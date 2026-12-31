@@ -632,6 +632,40 @@
         ]
       },
       "para": []
+    },
+    "canales": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "08:03",
+      "resumen": "Canales de adquisición actualizado: CRM al 31/12, Meta al 30/12, Google al 20/12 (sigue la carga del SPA trabada), Apper al 31/12. 9 documentos escritos; segundo diff vacío. Sin orígenes nuevos sin canal.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__claude-artifacts__db_list",
+        "mcp__claude-artifacts__db_write_files"
+      ],
+      "artefacto": "https://claude.ai/artifact/P6vF98zsbo4g6XD8QRHkJG",
+      "datos": {
+        "estado": {
+          "crm": "2026-12-31",
+          "meta": "2026-12-30",
+          "google": "2026-12-20",
+          "apper": "2026-12-31",
+          "desde": "2026-04"
+        },
+        "otros": {
+          "Indefinido": 68,
+          "Base Fria": 2,
+          "Revistas Digitales": 1,
+          "Comunidad WhatsApp": 1,
+          "None": 1
+        },
+        "documentos_escritos": 9,
+        "verificacion": "segundo diff = []",
+        "gasto_meta": "2026-11 1.512.959 ARS (+0 vs. cuenta), 2026-12 1.647.872 ARS (+18 vs. cuenta)",
+        "apper": "búsqueda US$ 4.50 + 763 WhatsApp US$ 45.78 = US$ 50.28"
+      },
+      "para": []
     }
   },
   "preparacion": {

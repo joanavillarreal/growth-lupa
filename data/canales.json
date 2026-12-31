@@ -1,9 +1,9 @@
 {
  "estado": {
-  "crm": "2026-12-30",
-  "meta": "2026-12-29",
+  "crm": "2026-12-31",
+  "meta": "2026-12-30",
   "google": "2026-12-20",
-  "apper": "2026-12-30",
+  "apper": "2026-12-31",
   "desde": "2026-04",
   "inversion": {
    "meta": "medida",
@@ -237,29 +237,29 @@
   "meta_2026-12": {
    "canal": "meta",
    "mes": "2026-12",
-   "inversion": 522.81,
-   "generados": 184,
-   "noCalifican": 11,
-   "derivados": 27,
-   "presupuestados": 17,
+   "inversion": 545.65,
+   "generados": 193,
+   "noCalifican": 13,
+   "derivados": 29,
+   "presupuestados": 19,
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {
     "2026-04": 1,
     "2026-10": 1,
     "2026-11": 2,
-    "2026-12": 15
+    "2026-12": 16
    },
    "campanas": {
-    "JY | Captación Catálogo + Gestión (AGENTE META)": 1.22,
-    "JY | Interacción Catálogo Boxer (AGENTE META)": 0.69,
-    "JY | Remarketing": 95.41,
-    "JY | Clientes potenciales Boxer Taller (AGENTE META)": 37.17,
-    "JY | Conversiones": 383.69,
+    "JY | Captación Catálogo + Gestión (AGENTE META)": 3.82,
+    "JY | Interacción Catálogo Boxer (AGENTE META)": 1.99,
+    "JY | Remarketing": 98.6,
+    "JY | Clientes potenciales Boxer Taller (AGENTE META)": 38.58,
+    "JY | Conversiones": 398.04,
     "JY | Provincias Visitadas (AGENTE META)": 4.63
    },
    "origenes": {
-    "Meta Ads Formulario": 184
+    "Meta Ads Formulario": 193
    }
   },
   "google_2026-04": {
@@ -426,8 +426,8 @@
    "noCalifican": 2,
    "derivados": 17,
    "presupuestados": 13,
-   "cerrados": 1,
-   "mrr": 315.0,
+   "cerrados": 2,
+   "mrr": 552.5,
    "derivadosAlta": {
     "2026-08": 1,
     "2026-11": 1,
@@ -1064,8 +1064,8 @@
   "leadmagnets_2026-12": {
    "canal": "leadmagnets",
    "mes": "2026-12",
-   "inversion": 170.49,
-   "generados": 47,
+   "inversion": 180.6,
+   "generados": 49,
    "noCalifican": 1,
    "derivados": 2,
    "presupuestados": 0,
@@ -1075,10 +1075,10 @@
     "2026-12": 1
    },
    "campanas": {
-    "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 170.49
+    "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 180.6
    },
    "origenes": {
-    "Lead Magnet": 47
+    "Lead Magnet": 49
    }
   },
   "viajantes_2026-04": {
@@ -1387,19 +1387,19 @@
   "redes_2026-12": {
    "canal": "redes",
    "mes": "2026-12",
-   "inversion": 135.17,
+   "inversion": 142.15,
    "generados": 4,
    "noCalifican": 0,
    "derivados": 4,
    "presupuestados": 7,
-   "cerrados": 0,
-   "mrr": 0,
+   "cerrados": 1,
+   "mrr": 237.0,
    "derivadosAlta": {
     "2026-12": 3
    },
    "campanas": {
-    "JY | Awareness": 78.9,
-    "JY | Awareness Boxer Taller (AGENTE META)": 56.27
+    "JY | Awareness": 83.89,
+    "JY | Awareness Boxer Taller (AGENTE META)": 58.25
    },
    "origenes": {
     "Redes": 4
@@ -1701,7 +1701,7 @@
   "apper_2026-12": {
    "canal": "apper",
    "mes": "2026-12",
-   "inversion": 17.73,
+   "inversion": 20.91,
    "generados": 2,
    "noCalifican": 0,
    "derivados": 1,
@@ -1713,7 +1713,7 @@
    },
    "campanas": {
     "Semana 49 · San Rafael": 5.64,
-    "Semana 52 · Neuquén + Cipolletti + Plottier": 7.41,
+    "Semana 52 · Neuquén + Cipolletti + Plottier": 10.59,
     "Semana 48 · Gran Mendoza + Interior de San Juan": 4.68
    },
    "origenes": {
@@ -1864,7 +1864,7 @@
    "generados": 7,
    "noCalifican": 1,
    "derivados": 4,
-   "presupuestados": 3,
+   "presupuestados": 4,
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {
