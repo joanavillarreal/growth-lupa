@@ -154,6 +154,43 @@
         }
       },
       "para": []
+    },
+    "redes_general": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:59",
+      "resumen": "Cuentas al 30/12: Boxer Gestión 6366 seguidores IG (+50 en 7 días), alcance 7d 43.488; Boxer Taller 163 (+1), alcance 7d 13.671. Leads de redes Q4: 13. Panel de redes actualizado.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Metricool__getAnalyticsDataByMetrics"
+      ],
+      "artefacto": "https://claude.ai/artifact/7CvY69B57dbuAACEgjHwr9",
+      "datos": {
+        "cuentas_al": "2026-12-30",
+        "metricas": {
+          "boxer_gestion": {
+            "seguidores_ig": 6366,
+            "seguidores_7d": 50,
+            "alcance_7d": 43488,
+            "alcance_organico_7d": 2049,
+            "alcance_pauta_7d": 41439,
+            "engagement_organico": "3.6%"
+          },
+          "boxer_taller": {
+            "seguidores_ig": 163,
+            "seguidores_7d": 1,
+            "alcance_7d": 13671,
+            "alcance_organico_7d": 43,
+            "alcance_pauta_7d": 13628,
+            "engagement_organico": "7.0%"
+          }
+        },
+        "leads_q4": 13,
+        "panel": {
+          "version": "1798714745-ca5f"
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {
