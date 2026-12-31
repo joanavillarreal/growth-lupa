@@ -77,12 +77,12 @@
   "agenda": [],
   "etapas_crm": [
     {
-      "nombre": "Webinars",
-      "n": 12
+      "nombre": "Prospecto inactivo",
+      "n": 14
     },
     {
-      "nombre": "Prospecto inactivo",
-      "n": 4
+      "nombre": "Webinars",
+      "n": 2
     },
     {
       "nombre": "Prospecto no útil",

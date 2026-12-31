@@ -235,7 +235,11 @@
   "etapas_crm": [
     {
       "nombre": "Webinars",
-      "n": 10
+      "n": 7
+    },
+    {
+      "nombre": "Prospecto inactivo",
+      "n": 4
     },
     {
       "nombre": "Convertido",
@@ -243,10 +247,6 @@
     },
     {
       "nombre": "Prospecto no útil",
-      "n": 1
-    },
-    {
-      "nombre": "Prospecto inactivo",
       "n": 1
     },
     {
