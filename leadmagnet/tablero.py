@@ -89,7 +89,7 @@ def resultados(r):
 
 def medir_meta(hasta):
     dias = {}  # (ad_id, fecha) -> fila, gana la guardia más nueva
-    carpetas = sorted(glob.glob(os.path.join(RAIZ, "meta/datos/meta-ads/guardia/2026-*/mcp/anuncio-diario.json")))
+    carpetas = sorted(glob.glob(os.path.join(RAIZ, "meta/datos/meta-ads/guardia/20[0-9][0-9]-*/mcp/anuncio-diario.json")))
     for ruta in carpetas:
         for r in entidades(ruta):
             if r.get("campaign_name") != CAMPANA or r["date_start"] < DESDE or r["date_start"] > hasta:
