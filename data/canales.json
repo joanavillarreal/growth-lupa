@@ -1,9 +1,9 @@
 {
  "estado": {
-  "crm": "2026-12-31",
-  "meta": "2026-12-30",
+  "crm": "2027-01-01",
+  "meta": "2026-12-31",
   "google": "2026-12-20",
-  "apper": "2026-12-31",
+  "apper": "2027-01-01",
   "desde": "2026-04",
   "inversion": {
    "meta": "medida",
@@ -237,8 +237,8 @@
   "meta_2026-12": {
    "canal": "meta",
    "mes": "2026-12",
-   "inversion": 545.65,
-   "generados": 193,
+   "inversion": 565.85,
+   "generados": 200,
    "noCalifican": 13,
    "derivados": 29,
    "presupuestados": 19,
@@ -251,16 +251,30 @@
     "2026-12": 16
    },
    "campanas": {
-    "JY | Captación Catálogo + Gestión (AGENTE META)": 3.82,
-    "JY | Interacción Catálogo Boxer (AGENTE META)": 1.99,
-    "JY | Remarketing": 98.6,
-    "JY | Clientes potenciales Boxer Taller (AGENTE META)": 38.58,
-    "JY | Conversiones": 398.04,
+    "JY | Captación Catálogo + Gestión (AGENTE META)": 6.05,
+    "JY | Interacción Catálogo Boxer (AGENTE META)": 3.01,
+    "JY | Remarketing": 101.58,
+    "JY | Clientes potenciales Boxer Taller (AGENTE META)": 39.76,
+    "JY | Conversiones": 410.82,
     "JY | Provincias Visitadas (AGENTE META)": 4.63
    },
    "origenes": {
-    "Meta Ads Formulario": 193
+    "Meta Ads Formulario": 200
    }
+  },
+  "meta_2027-01": {
+   "canal": "meta",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
   },
   "google_2026-04": {
    "canal": "google",
@@ -439,6 +453,20 @@
     "GA FORM": 22
    }
   },
+  "google_2027-01": {
+   "canal": "google",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
   "embajadores_2026-04": {
    "canal": "embajadores",
    "mes": "2026-04",
@@ -593,6 +621,20 @@
     "Lead de Embajador - Referido": 1
    }
   },
+  "embajadores_2027-01": {
+   "canal": "embajadores",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
   "ferias_2026-04": {
    "canal": "ferias",
    "mes": "2026-04",
@@ -736,6 +778,20 @@
    "noCalifican": 0,
    "derivados": 3,
    "presupuestados": 1,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
+  "ferias_2027-01": {
+   "canal": "ferias",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
@@ -932,6 +988,20 @@
     "Webinar - Cuenta corriente con IA": 7
    }
   },
+  "webinars_2027-01": {
+   "canal": "webinars",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
   "leadmagnets_2026-04": {
    "canal": "leadmagnets",
    "mes": "2026-04",
@@ -1064,8 +1134,8 @@
   "leadmagnets_2026-12": {
    "canal": "leadmagnets",
    "mes": "2026-12",
-   "inversion": 180.6,
-   "generados": 49,
+   "inversion": 187.49,
+   "generados": 51,
    "noCalifican": 1,
    "derivados": 2,
    "presupuestados": 0,
@@ -1075,11 +1145,25 @@
     "2026-12": 1
    },
    "campanas": {
-    "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 180.6
+    "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 187.49
    },
    "origenes": {
-    "Lead Magnet": 49
+    "Lead Magnet": 51
    }
+  },
+  "leadmagnets_2027-01": {
+   "canal": "leadmagnets",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
   },
   "viajantes_2026-04": {
    "canal": "viajantes",
@@ -1208,6 +1292,20 @@
   "viajantes_2026-12": {
    "canal": "viajantes",
    "mes": "2026-12",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
+  "viajantes_2027-01": {
+   "canal": "viajantes",
+   "mes": "2027-01",
    "inversion": 0,
    "generados": 0,
    "noCalifican": 0,
@@ -1387,7 +1485,7 @@
   "redes_2026-12": {
    "canal": "redes",
    "mes": "2026-12",
-   "inversion": 142.15,
+   "inversion": 147.38,
    "generados": 4,
    "noCalifican": 0,
    "derivados": 4,
@@ -1398,12 +1496,26 @@
     "2026-12": 3
    },
    "campanas": {
-    "JY | Awareness": 83.89,
-    "JY | Awareness Boxer Taller (AGENTE META)": 58.25
+    "JY | Awareness": 87.41,
+    "JY | Awareness Boxer Taller (AGENTE META)": 59.97
    },
    "origenes": {
     "Redes": 4
    }
+  },
+  "redes_2027-01": {
+   "canal": "redes",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
   },
   "viajes_2026-04": {
    "canal": "viajes",
@@ -1577,6 +1689,20 @@
    "campanas": {},
    "origenes": {}
   },
+  "viajes_2027-01": {
+   "canal": "viajes",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
+  },
   "apper_2026-04": {
    "canal": "apper",
    "mes": "2026-04",
@@ -1719,6 +1845,20 @@
    "origenes": {
     "Agente Apper": 2
    }
+  },
+  "apper_2027-01": {
+   "canal": "apper",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
   },
   "otros_2026-04": {
    "canal": "otros",
@@ -1875,6 +2015,20 @@
     "Indefinido": 6,
     "Sin origen": 1
    }
+  },
+  "otros_2027-01": {
+   "canal": "otros",
+   "mes": "2027-01",
+   "inversion": 0,
+   "generados": 0,
+   "noCalifican": 0,
+   "derivados": 0,
+   "presupuestados": 0,
+   "cerrados": 0,
+   "mrr": 0,
+   "derivadosAlta": {},
+   "campanas": {},
+   "origenes": {}
   }
  }
 }
