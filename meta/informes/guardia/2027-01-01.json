@@ -1,0 +1,122 @@
+{
+  "corrida": "2027-01-01",
+  "datos_hasta": "2026-12-31",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 794097.45,
+      "gasto_total": 794097.45,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 794097.45,
+      "gasto_total": 794097.45,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 48258.86,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-25": 4,
+      "2026-12-26": 8,
+      "2026-12-27": 6,
+      "2026-12-28": 10,
+      "2026-12-29": 12,
+      "2026-12-30": 12,
+      "2026-12-31": 9
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-25": 2,
+        "2026-12-26": 6,
+        "2026-12-27": 3,
+        "2026-12-28": 17,
+        "2026-12-29": 8,
+        "2026-12-30": 9,
+        "2026-12-31": 8
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-25": 0,
+      "2026-12-26": 1,
+      "2026-12-27": 2,
+      "2026-12-28": 3,
+      "2026-12-29": 2,
+      "2026-12-30": 2,
+      "2026-12-31": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120256053172140427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120256053172140427",
+      "entidad": "Testimonio | Video | RMK-Tibio | CasaOpticas | v1 | 2026-12",
+      "titulo": "Testimonio | Video | RMK-Tibio | CasaOpticas | v1 | 2026-12: 3.048 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+      "detalle": "Campana JY | Remarketing · conjunto RMK B | Tibio | Prueba. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 2,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2027-01-01"
+    },
+    {
+      "clave": "G2:120256118430350427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120256118430350427",
+      "entidad": "CapacitacionesIA | Placa | RMK-Caliente | v1 | 2026-12",
+      "titulo": "CapacitacionesIA | Placa | RMK-Caliente | v1 | 2026-12: 5.601 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+      "detalle": "Campana JY | Remarketing · conjunto RMK A | Caliente | Oferta. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 2,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2027-01-01"
+    },
+    {
+      "clave": "G2:120255577772090427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255577772090427",
+      "entidad": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11: 4.801 ARS en 2 dias sin un solo resultado (2 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio repuesteras - LAL CRM + intereses. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 2,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2027-01-01"
+    },
+    {
+      "clave": "G2:120255961614530427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255961614530427",
+      "entidad": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Costo | Img | Frio-Repuesteras | v1 | 2026-11: 28.972 ARS en 10 dias sin un solo resultado (10 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio calculadora - LAL 1% interaccion Instagram. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 10,
+      "primer_aviso": "2026-12-26",
+      "motivo_aviso": "ya avisada"
+    }
+  ],
+  "se_mandan": [
+    "G2:120256053172140427",
+    "G2:120256118430350427",
+    "G2:120255577772090427"
+  ],
+  "silenciadas": [
+    {
+      "clave": "G2:120255961614530427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G2:120256135110230427",
+    "G3:cpl:120255330571790427"
+  ]
+}
