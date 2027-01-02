@@ -1,0 +1,24 @@
+{
+  "fecha": "2027-01-02",
+  "modo": "oficial",
+  "analisis": {},
+  "preparacion": {
+    "gasto_meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:51",
+      "resumen": "Gasto de Meta al 01/01 (30 y 31/12 corregidos +10,98 y +244,03 ARS)",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities"
+      ],
+      "artefacto": null,
+      "datos": {
+        "meta_spend_hasta": "2027-01-01",
+        "meta_adsets_hasta": "2027-01-01",
+        "nota": "conjunto 120254694684840427 devolvió [] (sin entrega), igual que el 31/12 y el 01/01"
+      },
+      "para": []
+    }
+  }
+}
