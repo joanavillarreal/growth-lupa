@@ -1,9 +1,9 @@
 {
  "estado": {
-  "crm": "2027-01-01",
-  "meta": "2026-12-31",
+  "crm": "2027-01-02",
+  "meta": "2027-01-01",
   "google": "2026-12-20",
-  "apper": "2027-01-01",
+  "apper": "2027-01-02",
   "desde": "2026-04",
   "inversion": {
    "meta": "medida",
@@ -237,7 +237,7 @@
   "meta_2026-12": {
    "canal": "meta",
    "mes": "2026-12",
-   "inversion": 565.85,
+   "inversion": 565.97,
    "generados": 200,
    "noCalifican": 13,
    "derivados": 29,
@@ -253,9 +253,9 @@
    "campanas": {
     "JY | Captación Catálogo + Gestión (AGENTE META)": 6.05,
     "JY | Interacción Catálogo Boxer (AGENTE META)": 3.01,
-    "JY | Remarketing": 101.58,
+    "JY | Remarketing": 101.63,
     "JY | Clientes potenciales Boxer Taller (AGENTE META)": 39.76,
-    "JY | Conversiones": 410.82,
+    "JY | Conversiones": 410.88,
     "JY | Provincias Visitadas (AGENTE META)": 4.63
    },
    "origenes": {
@@ -265,16 +265,24 @@
   "meta_2027-01": {
    "canal": "meta",
    "mes": "2027-01",
-   "inversion": 0,
-   "generados": 0,
+   "inversion": 24.14,
+   "generados": 4,
    "noCalifican": 0,
    "derivados": 0,
    "presupuestados": 0,
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {},
-   "origenes": {}
+   "campanas": {
+    "JY | Captación Catálogo + Gestión (AGENTE META)": 3.25,
+    "JY | Interacción Catálogo Boxer (AGENTE META)": 1.62,
+    "JY | Remarketing": 3.43,
+    "JY | Clientes potenciales Boxer Taller (AGENTE META)": 1.48,
+    "JY | Conversiones": 14.35
+   },
+   "origenes": {
+    "Meta Ads Formulario": 4
+   }
   },
   "google_2026-04": {
    "canal": "google",
@@ -1134,7 +1142,7 @@
   "leadmagnets_2026-12": {
    "canal": "leadmagnets",
    "mes": "2026-12",
-   "inversion": 187.49,
+   "inversion": 187.54,
    "generados": 51,
    "noCalifican": 1,
    "derivados": 2,
@@ -1145,7 +1153,7 @@
     "2026-12": 1
    },
    "campanas": {
-    "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 187.49
+    "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 187.54
    },
    "origenes": {
     "Lead Magnet": 51
@@ -1154,16 +1162,20 @@
   "leadmagnets_2027-01": {
    "canal": "leadmagnets",
    "mes": "2027-01",
-   "inversion": 0,
-   "generados": 0,
+   "inversion": 6.5,
+   "generados": 2,
    "noCalifican": 0,
    "derivados": 0,
    "presupuestados": 0,
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {},
-   "origenes": {}
+   "campanas": {
+    "JY | Lead Magnet Calculadora Fiado (AGENTE META)": 6.5
+   },
+   "origenes": {
+    "Lead Magnet": 2
+   }
   },
   "viajantes_2026-04": {
    "canal": "viajantes",
@@ -1506,7 +1518,7 @@
   "redes_2027-01": {
    "canal": "redes",
    "mes": "2027-01",
-   "inversion": 0,
+   "inversion": 5.65,
    "generados": 0,
    "noCalifican": 0,
    "derivados": 0,
@@ -1514,7 +1526,10 @@
    "cerrados": 0,
    "mrr": 0,
    "derivadosAlta": {},
-   "campanas": {},
+   "campanas": {
+    "JY | Awareness": 3.36,
+    "JY | Awareness Boxer Taller (AGENTE META)": 2.29
+   },
    "origenes": {}
   },
   "viajes_2026-04": {
