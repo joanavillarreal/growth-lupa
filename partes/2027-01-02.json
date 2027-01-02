@@ -72,6 +72,74 @@
         }
       },
       "para": []
+    },
+    "meta": {
+      "estado": "ok",
+      "intentos": 1,
+      "hora": "07:56",
+      "resumen": "Panel Meta Ads actualizado con datos al 01/01, ya en el Q1 2027 (1 día: gasto 54.413 ARS, 7 resultados en Meta, 2 leads pagos en el CRM + 1 re-ingreso). Guardia corrida sin enviar: 3 alertas nuevas (Remarketing y Conversiones con costo por resultado en alza, CTR de Meme reel - IA en baja), 3 ya avisadas, 1 resuelta. Conciliación 01/01: Meta 7, CRM 2, Slack 1, faltan 4. Sin cambios de personas en la cuenta desde el 29/12. 5 campañas siguen a confirmar.",
+      "error": null,
+      "herramientas": [
+        "mcp__MCP-Meta__ads_get_ad_entities",
+        "mcp__MCP-Meta__ads_get_errors",
+        "mcp__MCP-Meta__ads_get_creatives",
+        "mcp__MCP-Meta__ads_get_ad_accounts",
+        "mcp__MCP-Meta__ads_account_get_activity_logs",
+        "mcp__Slack__slack_read_channel"
+      ],
+      "artefacto": "https://claude.ai/artifact/GVEEa9pDVDPmV6Yzn7gS12",
+      "datos": {
+        "guardia": "3 alertas nuevas (no enviadas) + 3 ya avisadas; 1 resuelta",
+        "alertas_no_enviadas": [
+          "JY | Remarketing: el costo por resultado sube hace 3 dias (30/12 a 01/01 sin leads, contra 4.522 ARS/lead los 7 días previos)",
+          "JY | Conversiones: el costo por resultado sube hace 1 dia (de 2.395 a 7.173 ARS)",
+          "Meme reel - IA: el CTR cae hace 1 dia (de 7.60% a 5.36%)"
+        ],
+        "silenciadas": [
+          {
+            "clave": "G2:120256053172140427",
+            "motivo": "ya avisada"
+          },
+          {
+            "clave": "G2:120256118430350427",
+            "motivo": "ya avisada"
+          },
+          {
+            "clave": "G2:120255577772090427",
+            "motivo": "ya avisada"
+          }
+        ],
+        "resueltas": [
+          "G2:120255961614530427"
+        ],
+        "gasto_ayer_ars": 54413,
+        "conciliacion": {
+          "fecha": "2027-01-01",
+          "meta": 7,
+          "crm": 2,
+          "slack": 1,
+          "faltan": 4
+        },
+        "campanas_a_confirmar": [
+          "JY | Webinar Decidí mejor con IA - 19 NOV 2026 (AGENTE META)",
+          "JY | Workshop IA Casas de Repuestos (AGENTE META)",
+          "JY | Webinar Marketing con IA para casas de repuestos - 10 DIC 2026 (AGENTE META)",
+          "JY | Webinar Cuenta corriente con IA - 28 DIC 2026 (AGENTE META) | WEB-2812",
+          "JY | Webinar Aprendé IA avanzada: GitHub, rutinas y buenas prácticas para el uso de Claude - 14 ENE 2027 (AGENTE META)"
+        ],
+        "cambios_actividad": "0 nuevos: el registro desde el 28/12 (4 páginas, hasta el 29/12 17:08) solo trae facturación, saldo y entregas de Meta; sin cambios de personas desde el 29/12 17:06.",
+        "reingresos_01_01": 1,
+        "panel": {
+          "version": "1798887353-68ec",
+          "q": "2027-Q1",
+          "dias_con_datos": 1,
+          "gasto_q_ars": 54413,
+          "meta_crm": "43%",
+          "cpl_real_q": 16884,
+          "nota": "primer día del Q1 con datos: un solo día, los porcentajes todavía no son representativos"
+        }
+      },
+      "para": []
     }
   },
   "preparacion": {

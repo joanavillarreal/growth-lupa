@@ -1,0 +1,9 @@
+{
+  "desde": "2027-01-01",
+  "hasta": "2027-01-01",
+  "por_dia": {
+    "2027-01-01": 1
+  },
+  "fuente": "Avisos '*RE-INGRESO DE LEAD EXISTENTE*' de Botrix en #adqui-automatizaciones (C0BRW04QSUF) con 'Vino de: Formulario Boxer Gestión', por día en hora argentina. Lupa sumó el 02/01 el 2027-01-01 (lectura del canal del 01/01): 01/01 = Gaaby86 15:02 (contacto 19234, responsable Yamila Sampedro), 'Vino de: Formulario Boxer Gestión'; no consta que sea una prueba del equipo. No hubo otros mensajes ese día.",
+  "nota": "Sin pruebas internas (contactos del equipo probando el formulario). Si una persona completa dos veces el mismo día cuenta dos: Meta también cobra los dos envíos. Llega hasta ayer, como los datos de Meta. Es un techo: el aviso no dice si el formulario fue de Meta o de la web."
+}

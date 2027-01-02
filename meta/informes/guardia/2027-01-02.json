@@ -1,0 +1,153 @@
+{
+  "corrida": "2027-01-02",
+  "datos_hasta": "2027-01-01",
+  "ventana_dias": 14,
+  "controles": {
+    "anuncio": {
+      "gasto_diario_sumado": 796498.1,
+      "gasto_total": 796498.1,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "campana": {
+      "gasto_diario_sumado": 796498.1,
+      "gasto_total": 796498.1,
+      "diferencia_pct": 0.0,
+      "cuadra": true
+    },
+    "gasto_de_ayer": 54413.37,
+    "errores": {
+      "errores_leidos": 50,
+      "sobre_entidades_vivas": 0
+    },
+    "resultados_que_van_al_crm": {
+      "2026-12-26": 8,
+      "2026-12-27": 6,
+      "2026-12-28": 10,
+      "2026-12-29": 12,
+      "2026-12-30": 12,
+      "2026-12-31": 9,
+      "2027-01-01": 7
+    },
+    "crm": {
+      "leads_por_dia": {
+        "2026-12-26": 6,
+        "2026-12-27": 3,
+        "2026-12-28": 17,
+        "2026-12-29": 8,
+        "2026-12-30": 9,
+        "2026-12-31": 8,
+        "2027-01-01": 2
+      },
+      "origenes": [
+        "Meta Ads Formulario",
+        "Meta Ads"
+      ]
+    },
+    "avisos_slack": {
+      "2026-12-26": 1,
+      "2026-12-27": 2,
+      "2026-12-28": 3,
+      "2026-12-29": 2,
+      "2026-12-30": 2,
+      "2026-12-31": 1,
+      "2027-01-01": 1
+    }
+  },
+  "alertas_que_disparan": [
+    {
+      "clave": "G2:120256053172140427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120256053172140427",
+      "entidad": "Testimonio | Video | RMK-Tibio | CasaOpticas | v1 | 2026-12",
+      "titulo": "Testimonio | Video | RMK-Tibio | CasaOpticas | v1 | 2026-12: 5.090 ARS en 3 dias sin un solo resultado (3 dias seguidos)",
+      "detalle": "Campana JY | Remarketing · conjunto RMK B | Tibio | Prueba. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 3,
+      "primer_aviso": "2027-01-01",
+      "motivo_aviso": "ya avisada"
+    },
+    {
+      "clave": "G2:120256118430350427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120256118430350427",
+      "entidad": "CapacitacionesIA | Placa | RMK-Caliente | v1 | 2026-12",
+      "titulo": "CapacitacionesIA | Placa | RMK-Caliente | v1 | 2026-12: 8.560 ARS en 3 dias sin un solo resultado (3 dias seguidos)",
+      "detalle": "Campana JY | Remarketing · conjunto RMK A | Caliente | Oferta. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 3,
+      "primer_aviso": "2027-01-01",
+      "motivo_aviso": "ya avisada"
+    },
+    {
+      "clave": "G2:120255577772090427",
+      "tipo": "sin_resultados",
+      "nivel": "anuncio",
+      "entidad_id": "120255577772090427",
+      "entidad": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11",
+      "titulo": "CalcFiado-Pregunta | Img | Frio-Repuesteras | v1 | 2026-11: 7.489 ARS en 3 dias sin un solo resultado (3 dias seguidos)",
+      "detalle": "Campana JY | Lead Magnet Calculadora Fiado (AGENTE META) · conjunto Frio repuesteras - LAL CRM + intereses. Ojo: puede ser que el lead haya entrado al CRM y Meta no lo atribuya — el cruce real es el del lunes.",
+      "valor": 3,
+      "primer_aviso": "2027-01-01",
+      "motivo_aviso": "ya avisada"
+    },
+    {
+      "clave": "G3:ctr:120254403027580427",
+      "tipo": "ctr_cayendo",
+      "nivel": "anuncio",
+      "entidad_id": "120254403027580427",
+      "entidad": "Meme reel - IA",
+      "titulo": "Meme reel - IA: el CTR cae hace 1 dia",
+      "detalle": "De 7.60% a 5.36% de un dia para el otro. Campana JY | Awareness Boxer Taller (AGENTE META). Suele ser fatiga de creativo: se confirma mirando la frecuencia del periodo, no subiendo el presupuesto.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2027-01-02"
+    },
+    {
+      "clave": "G3:cpl:120252700778930427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120252700778930427",
+      "entidad": "JY | Remarketing",
+      "titulo": "JY | Remarketing: el costo por resultado sube hace 3 dias",
+      "detalle": "2026-12-30: sin leads ese dia · 2026-12-31: sin leads ese dia · 2027-01-01: sin leads ese dia — contra un promedio de 4.522 ARS/lead en los 7 dias previos. Subio y no volvio a bajar. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 3,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2027-01-02"
+    },
+    {
+      "clave": "G3:cpl:120252699641360427",
+      "tipo": "cpl_subiendo",
+      "nivel": "campana",
+      "entidad_id": "120252699641360427",
+      "entidad": "JY | Conversiones",
+      "titulo": "JY | Conversiones: el costo por resultado sube hace 1 dia",
+      "detalle": "De 2.395 a 7.173 ARS de un dia para el otro. Este es el costo que reporta Meta, no el CPL real sobre leads que llegaron al CRM: el que gobierna se calcula el lunes.",
+      "valor": 1,
+      "motivo_aviso": "nueva",
+      "primer_aviso": "2027-01-02"
+    }
+  ],
+  "se_mandan": [
+    "G3:ctr:120254403027580427",
+    "G3:cpl:120252700778930427",
+    "G3:cpl:120252699641360427"
+  ],
+  "silenciadas": [
+    {
+      "clave": "G2:120256053172140427",
+      "motivo": "ya avisada"
+    },
+    {
+      "clave": "G2:120256118430350427",
+      "motivo": "ya avisada"
+    },
+    {
+      "clave": "G2:120255577772090427",
+      "motivo": "ya avisada"
+    }
+  ],
+  "resueltas": [
+    "G2:120255961614530427"
+  ]
+}
